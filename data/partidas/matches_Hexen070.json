@@ -29833,7 +29833,7 @@
                     "kill_time_in_round": 260990,
                     "kill_time_in_match": 291003,
                     "round": 0,
-                    "killer_puuid": "23afb85d-3d5d-4b81-a4e6-0609d959f6cf",
+                    "killer_puuid": "df10b61f-0669-4944-96a6-010ca3bb1a2e",
                     "killer_display_name": "Unknown",
                     "killer_team": "Unknown",
                     "victim_puuid": "3c1fcd79-d2fa-5d51-abf6-be61c57818b3",
@@ -31237,7 +31237,7 @@
                     "kill_time_in_round": 384772,
                     "kill_time_in_match": 414785,
                     "round": 0,
-                    "killer_puuid": "0e15422a-1a75-4608-8a82-bb9742c98d0d",
+                    "killer_puuid": "c28fe0a9-917b-4021-b92b-e091cda7df4c",
                     "killer_display_name": "Unknown",
                     "killer_team": "Unknown",
                     "victim_puuid": "3c1fcd79-d2fa-5d51-abf6-be61c57818b3",
@@ -31638,7 +31638,7 @@
                     "kill_time_in_round": 416281,
                     "kill_time_in_match": 446294,
                     "round": 0,
-                    "killer_puuid": "16f21e01-68b3-4ecf-a1e8-226de82091d4",
+                    "killer_puuid": "731796d1-bf9b-4f23-8131-8da1b58bb4ec",
                     "killer_display_name": "Unknown",
                     "killer_team": "Unknown",
                     "victim_puuid": "3c1fcd79-d2fa-5d51-abf6-be61c57818b3",
@@ -60321,7 +60321,7 @@
                     },
                     {
                         "puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                        "name": "Alfredass9",
+                        "name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin",
                         "tag": "FWMC",
                         "team": "Red",
                         "level": 264,
@@ -60907,7 +60907,7 @@
                 "red": [
                     {
                         "puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                        "name": "Alfredass9",
+                        "name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin",
                         "tag": "FWMC",
                         "team": "Red",
                         "level": 264,
@@ -61676,7 +61676,7 @@
                         "player_locations_on_plant": [
                             {
                                 "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                "player_display_name": "Alfredass9#FWMC",
+                                "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                 "player_team": "Red",
                                 "location": {
                                     "x": -3073,
@@ -61774,7 +61774,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -61814,7 +61814,7 @@
                                     "kill_time_in_round": 2277,
                                     "kill_time_in_match": 57342,
                                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "killer_display_name": "Alfredass9#FWMC",
+                                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "killer_team": "Red",
                                     "victim_puuid": "e5abbde1-0140-5f06-af46-cbc65368d28e",
                                     "victim_display_name": "Hexen070#EUW",
@@ -61833,7 +61833,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -2449,
@@ -61928,7 +61928,7 @@
                                     "kill_time_in_round": 30593,
                                     "kill_time_in_match": 85658,
                                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "killer_display_name": "Alfredass9#FWMC",
+                                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "killer_team": "Red",
                                     "victim_puuid": "0c92f5f9-b22b-5ec7-a3c2-fc9cc30a6907",
                                     "victim_display_name": "Tomellosero#TOME",
@@ -61947,7 +61947,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -2909,
@@ -62302,7 +62302,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 2,
                                     "headshots": 1,
@@ -62349,7 +62349,7 @@
                                     "killer_display_name": "grlkookie#7550",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "victim_display_name": "Alfredass9#FWMC",
+                                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -3522,
@@ -62627,7 +62627,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -3473,
@@ -62773,7 +62773,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "assistant_display_name": "Alfredass9#FWMC",
+                                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "assistant_team": "Red"
                                         },
                                         {
@@ -62971,7 +62971,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -62993,7 +62993,7 @@
                                     "kill_time_in_round": 34567,
                                     "kill_time_in_match": 199353,
                                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "killer_display_name": "Alfredass9#FWMC",
+                                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "killer_team": "Red",
                                     "victim_puuid": "e5abbde1-0140-5f06-af46-cbc65368d28e",
                                     "victim_display_name": "Hexen070#EUW",
@@ -63012,7 +63012,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4877,
@@ -63113,7 +63113,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -63133,7 +63133,7 @@
                                     "killer_display_name": "leooblitas#8274",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "victim_display_name": "Alfredass9#FWMC",
+                                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 4469,
@@ -63291,7 +63291,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 5458,
@@ -63531,7 +63531,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4291,
@@ -63645,7 +63645,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 5475,
@@ -63855,7 +63855,7 @@
                                         },
                                         {
                                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "assistant_display_name": "Alfredass9#FWMC",
+                                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -63900,7 +63900,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 2,
                                     "headshots": 2,
@@ -64058,7 +64058,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -64105,7 +64105,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -64134,7 +64134,7 @@
                                     "killer_display_name": "leooblitas#8274",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "victim_display_name": "Alfredass9#FWMC",
+                                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -4576,
@@ -64348,7 +64348,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -2499,
@@ -64820,7 +64820,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -4500,
@@ -64967,7 +64967,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -2591,
@@ -65227,7 +65227,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -65274,7 +65274,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -65422,7 +65422,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4582,
@@ -65494,7 +65494,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "assistant_display_name": "Alfredass9#FWMC",
+                                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -65618,7 +65618,7 @@
                                 },
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -65654,7 +65654,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4524,
@@ -65890,7 +65890,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4230,
@@ -66004,7 +66004,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4965,
@@ -66159,7 +66159,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 4,
                                     "headshots": 0,
@@ -66179,7 +66179,7 @@
                                     "killer_display_name": "Hexen070#EUW",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "victim_display_name": "Alfredass9#FWMC",
+                                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 5116,
@@ -66400,7 +66400,7 @@
                         "player_locations_on_plant": [
                             {
                                 "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                "player_display_name": "Alfredass9#FWMC",
+                                "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                 "player_team": "Red",
                                 "location": {
                                     "x": 3746,
@@ -66458,7 +66458,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -66541,7 +66541,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3555,
@@ -66716,7 +66716,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3690,
@@ -66909,7 +66909,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 74,
@@ -67013,7 +67013,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 750,
@@ -67107,7 +67107,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1494,
@@ -67253,7 +67253,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 229,
@@ -67435,7 +67435,7 @@
                                 },
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -67551,12 +67551,12 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -67600,7 +67600,7 @@
                                     "kill_time_in_round": 40979,
                                     "kill_time_in_match": 518307,
                                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "killer_display_name": "Alfredass9#FWMC",
+                                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "killer_team": "Red",
                                     "victim_puuid": "e5abbde1-0140-5f06-af46-cbc65368d28e",
                                     "victim_display_name": "Hexen070#EUW",
@@ -67619,7 +67619,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -3360,
@@ -67664,7 +67664,7 @@
                                     "kill_time_in_round": 43021,
                                     "kill_time_in_match": 520349,
                                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "killer_display_name": "Alfredass9#FWMC",
+                                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "killer_team": "Red",
                                     "victim_puuid": "0d8fb435-a195-50ca-a982-f5c52f82a351",
                                     "victim_display_name": "grlkookie#7550",
@@ -67683,7 +67683,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -3661,
@@ -67754,7 +67754,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -67774,7 +67774,7 @@
                                     "killer_display_name": "leooblitas#8274",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "victim_display_name": "Alfredass9#FWMC",
+                                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -3436,
@@ -67971,7 +67971,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -3357,
@@ -68160,7 +68160,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -3976,
@@ -68345,7 +68345,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -4332,
@@ -68449,7 +68449,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -3395,
@@ -68533,7 +68533,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -3360,
@@ -68730,7 +68730,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -69084,7 +69084,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 532,
@@ -69156,7 +69156,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "assistant_display_name": "Alfredass9#FWMC",
+                                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -69184,7 +69184,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 795,
@@ -69336,7 +69336,7 @@
                                 },
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -69372,7 +69372,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -4250,
@@ -69436,7 +69436,7 @@
                                     "killer_display_name": "Hexen070#EUW",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "victim_display_name": "Alfredass9#FWMC",
+                                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -4282,
@@ -69542,7 +69542,7 @@
                                 },
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 0,
@@ -69621,7 +69621,7 @@
                                 },
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -69666,7 +69666,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3221,
@@ -69780,7 +69780,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3778,
@@ -69884,7 +69884,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4709,
@@ -70027,7 +70027,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -70512,7 +70512,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -3095,
@@ -70795,7 +70795,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -70815,7 +70815,7 @@
                                     "killer_display_name": "Hexen070#EUW",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "victim_display_name": "Alfredass9#FWMC",
+                                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -4184,
@@ -71030,7 +71030,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -4752,
@@ -71166,7 +71166,7 @@
                         "player_locations_on_plant": [
                             {
                                 "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                "player_display_name": "Alfredass9#FWMC",
+                                "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                 "player_team": "Red",
                                 "location": {
                                     "x": 4154,
@@ -71274,7 +71274,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -71409,7 +71409,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3705,
@@ -71630,7 +71630,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3402,
@@ -71785,7 +71785,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2872,
@@ -71889,7 +71889,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2870,
@@ -72015,7 +72015,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "assistant_display_name": "Alfredass9#FWMC",
+                                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -72060,7 +72060,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 1,
@@ -72080,7 +72080,7 @@
                                     "killer_display_name": "Hexen070#EUW",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "victim_display_name": "Alfredass9#FWMC",
+                                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 3854,
@@ -72183,7 +72183,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 0,
@@ -72280,7 +72280,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4295,
@@ -72433,7 +72433,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -72455,7 +72455,7 @@
                                     "kill_time_in_round": 5664,
                                     "kill_time_in_match": 901534,
                                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "killer_display_name": "Alfredass9#FWMC",
+                                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "killer_team": "Red",
                                     "victim_puuid": "f432df13-cbe8-5711-a8f2-ae61252fa998",
                                     "victim_display_name": "Shadowyyy#077",
@@ -72474,7 +72474,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -147,
@@ -72641,7 +72641,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -3075,
@@ -72816,7 +72816,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -1569,
@@ -72953,7 +72953,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -3931,
@@ -73173,7 +73173,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -1862,
@@ -73302,7 +73302,7 @@
                                 },
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -73338,7 +73338,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -3014,
@@ -73426,7 +73426,7 @@
                                     "killer_display_name": "Tomellosero#TOME",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "victim_display_name": "Alfredass9#FWMC",
+                                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -2919,
@@ -73513,7 +73513,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -73587,7 +73587,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -73627,7 +73627,7 @@
                                     "kill_time_in_round": 29170,
                                     "kill_time_in_match": 1033440,
                                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "killer_display_name": "Alfredass9#FWMC",
+                                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "killer_team": "Red",
                                     "victim_puuid": "f432df13-cbe8-5711-a8f2-ae61252fa998",
                                     "victim_display_name": "Shadowyyy#077",
@@ -73646,7 +73646,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -538,
@@ -73731,7 +73731,7 @@
                                     "kill_time_in_round": 35330,
                                     "kill_time_in_match": 1039600,
                                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "killer_display_name": "Alfredass9#FWMC",
+                                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "killer_team": "Red",
                                     "victim_puuid": "0c92f5f9-b22b-5ec7-a3c2-fc9cc30a6907",
                                     "victim_display_name": "Tomellosero#TOME",
@@ -73750,7 +73750,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -593,
@@ -73951,7 +73951,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "assistant_display_name": "Alfredass9#FWMC",
+                                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -74223,7 +74223,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -727,
@@ -74354,7 +74354,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -74383,7 +74383,7 @@
                                     "killer_display_name": "Hexen070#EUW",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "victim_display_name": "Alfredass9#FWMC",
+                                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -312,
@@ -74575,7 +74575,7 @@
                                 },
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -74611,7 +74611,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -497,
@@ -74731,7 +74731,7 @@
                                 },
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -74805,7 +74805,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -74836,7 +74836,7 @@
                                     "kill_time_in_round": 10445,
                                     "kill_time_in_match": 1106122,
                                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "killer_display_name": "Alfredass9#FWMC",
+                                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "killer_team": "Red",
                                     "victim_puuid": "0c92f5f9-b22b-5ec7-a3c2-fc9cc30a6907",
                                     "victim_display_name": "Tomellosero#TOME",
@@ -74855,7 +74855,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1199,
@@ -75233,7 +75233,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "assistant_display_name": "Alfredass9#FWMC",
+                                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "assistant_team": "Red"
                                         },
                                         {
@@ -75283,7 +75283,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 1,
@@ -75321,7 +75321,7 @@
                                     "killer_display_name": "grlkookie#7550",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "victim_display_name": "Alfredass9#FWMC",
+                                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 1708,
@@ -76017,7 +76017,7 @@
                         "player_locations_on_plant": [
                             {
                                 "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                "player_display_name": "Alfredass9#FWMC",
+                                "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                 "player_team": "Red",
                                 "location": {
                                     "x": 2707,
@@ -76131,7 +76131,7 @@
                         "player_locations_on_defuse": [
                             {
                                 "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                "player_display_name": "Alfredass9#FWMC",
+                                "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                 "player_team": "Red",
                                 "location": {
                                     "x": 3961,
@@ -76180,7 +76180,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -76211,7 +76211,7 @@
                                     "kill_time_in_round": 24689,
                                     "kill_time_in_match": 1237675,
                                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "killer_display_name": "Alfredass9#FWMC",
+                                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "killer_team": "Red",
                                     "victim_puuid": "0c92f5f9-b22b-5ec7-a3c2-fc9cc30a6907",
                                     "victim_display_name": "Tomellosero#TOME",
@@ -76230,7 +76230,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3211,
@@ -76496,7 +76496,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3381,
@@ -76649,7 +76649,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4860,
@@ -76782,7 +76782,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4990,
@@ -76829,7 +76829,7 @@
                                         },
                                         {
                                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "assistant_display_name": "Alfredass9#FWMC",
+                                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "assistant_team": "Red"
                                         },
                                         {
@@ -76933,7 +76933,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3221,
@@ -77053,7 +77053,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3774,
@@ -77215,7 +77215,7 @@
                                 },
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -77341,7 +77341,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -77372,7 +77372,7 @@
                                     "kill_time_in_round": 18326,
                                     "kill_time_in_match": 1306346,
                                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "killer_display_name": "Alfredass9#FWMC",
+                                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "killer_team": "Red",
                                     "victim_puuid": "f432df13-cbe8-5711-a8f2-ae61252fa998",
                                     "victim_display_name": "Shadowyyy#077",
@@ -77391,7 +77391,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 842,
@@ -77677,7 +77677,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 191,
@@ -77787,7 +77787,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 855,
@@ -78036,7 +78036,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 422,
@@ -78130,7 +78130,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1553,
@@ -78182,7 +78182,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "assistant_display_name": "Alfredass9#FWMC",
+                                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -78269,7 +78269,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 0,
@@ -78470,7 +78470,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -78975,7 +78975,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "assistant_display_name": "Alfredass9#FWMC",
+                                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -79020,7 +79020,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 3,
                                     "headshots": 1,
@@ -79049,7 +79049,7 @@
                                     "killer_display_name": "grlkookie#7550",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "victim_display_name": "Alfredass9#FWMC",
+                                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -2672,
@@ -79623,7 +79623,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -4375,
@@ -79776,7 +79776,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -79807,7 +79807,7 @@
                                     "kill_time_in_round": 22100,
                                     "kill_time_in_match": 1498015,
                                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "killer_display_name": "Alfredass9#FWMC",
+                                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "killer_team": "Red",
                                     "victim_puuid": "512155d0-f806-58f7-8a69-0662974a505a",
                                     "victim_display_name": "leooblitas#8274",
@@ -79826,7 +79826,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -708,
@@ -79943,7 +79943,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -80040,7 +80040,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 10,
@@ -80146,7 +80146,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "assistant_display_name": "Alfredass9#FWMC",
+                                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -80320,7 +80320,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -3297,
@@ -80434,7 +80434,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -200,
@@ -80690,7 +80690,7 @@
                                 },
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -80726,7 +80726,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -3130,
@@ -80814,7 +80814,7 @@
                                     "killer_display_name": "Shadowyyy#077",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "victim_display_name": "Alfredass9#FWMC",
+                                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -135,
@@ -80958,7 +80958,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -81211,7 +81211,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 276,
@@ -81321,7 +81321,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 165,
@@ -81966,7 +81966,7 @@
                                 },
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -82002,7 +82002,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -4653,
@@ -82100,7 +82100,7 @@
                                     "killer_display_name": "Shadowyyy#077",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "victim_display_name": "Alfredass9#FWMC",
+                                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 192,
@@ -82239,7 +82239,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -82288,7 +82288,7 @@
                                     "kill_time_in_round": 21775,
                                     "kill_time_in_match": 1657175,
                                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "killer_display_name": "Alfredass9#FWMC",
+                                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "killer_team": "Red",
                                     "victim_puuid": "512155d0-f806-58f7-8a69-0662974a505a",
                                     "victim_display_name": "leooblitas#8274",
@@ -82307,7 +82307,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -2588,
@@ -82434,7 +82434,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -82812,7 +82812,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -2449,
@@ -83173,7 +83173,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "assistant_display_name": "Alfredass9#FWMC",
+                                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -83302,7 +83302,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -83322,7 +83322,7 @@
                                     "killer_display_name": "Tomellosero#TOME",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "victim_display_name": "Alfredass9#FWMC",
+                                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -2857,
@@ -83491,7 +83491,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -2608,
@@ -83644,7 +83644,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -83769,7 +83769,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -2226,
@@ -83950,7 +83950,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -375,
@@ -84464,7 +84464,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "receiver_display_name": "Alfredass9#FWMC",
+                                    "receiver_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -84484,7 +84484,7 @@
                                     "killer_display_name": "Hexen070#EUW",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "victim_display_name": "Alfredass9#FWMC",
+                                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -1237,
@@ -84717,7 +84717,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -84748,7 +84748,7 @@
                                     "kill_time_in_round": 8907,
                                     "kill_time_in_match": 1817743,
                                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "killer_display_name": "Alfredass9#FWMC",
+                                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "killer_team": "Red",
                                     "victim_puuid": "f432df13-cbe8-5711-a8f2-ae61252fa998",
                                     "victim_display_name": "Shadowyyy#077",
@@ -84767,7 +84767,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -345,
@@ -85110,7 +85110,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -735,
@@ -85172,7 +85172,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "assistant_display_name": "Alfredass9#FWMC",
+                                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -85200,7 +85200,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -621,
@@ -85280,7 +85280,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -711,
@@ -85397,7 +85397,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 275,
@@ -85489,7 +85489,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "assistant_display_name": "Alfredass9#FWMC",
+                                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -85664,7 +85664,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 354,
@@ -85813,7 +85813,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -85835,7 +85835,7 @@
                                     "kill_time_in_round": 23639,
                                     "kill_time_in_match": 1907048,
                                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                    "killer_display_name": "Alfredass9#FWMC",
+                                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                     "killer_team": "Red",
                                     "victim_puuid": "0d8fb435-a195-50ca-a982-f5c52f82a351",
                                     "victim_display_name": "grlkookie#7550",
@@ -85854,7 +85854,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -2870,
@@ -86063,7 +86063,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -2911,
@@ -86312,7 +86312,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -2877,
@@ -86426,7 +86426,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -3585,
@@ -86500,7 +86500,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1233,
@@ -86664,7 +86664,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -2932,
@@ -86877,7 +86877,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -213,
@@ -86941,7 +86941,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                                            "player_display_name": "Alfredass9#FWMC",
+                                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 140,
@@ -87008,7 +87008,7 @@
                     "kill_time_in_match": 57342,
                     "round": 0,
                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "killer_display_name": "Alfredass9#FWMC",
+                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "killer_team": "Red",
                     "victim_puuid": "e5abbde1-0140-5f06-af46-cbc65368d28e",
                     "victim_display_name": "Hexen070#EUW",
@@ -87027,7 +87027,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -2449,
@@ -87142,7 +87142,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -3473,
@@ -87228,7 +87228,7 @@
                     "kill_time_in_match": 85658,
                     "round": 0,
                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "killer_display_name": "Alfredass9#FWMC",
+                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "killer_team": "Red",
                     "victim_puuid": "0c92f5f9-b22b-5ec7-a3c2-fc9cc30a6907",
                     "victim_display_name": "Tomellosero#TOME",
@@ -87247,7 +87247,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -2909,
@@ -87326,7 +87326,7 @@
                     "killer_display_name": "grlkookie#7550",
                     "killer_team": "Blue",
                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "victim_display_name": "Alfredass9#FWMC",
+                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -3522,
@@ -87544,7 +87544,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "assistant_display_name": "Alfredass9#FWMC",
+                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "assistant_team": "Red"
                         },
                         {
@@ -87678,7 +87678,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 4291,
@@ -87793,7 +87793,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 5475,
@@ -87904,7 +87904,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 5458,
@@ -87980,7 +87980,7 @@
                     "kill_time_in_match": 199353,
                     "round": 1,
                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "killer_display_name": "Alfredass9#FWMC",
+                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "killer_team": "Red",
                     "victim_puuid": "e5abbde1-0140-5f06-af46-cbc65368d28e",
                     "victim_display_name": "Hexen070#EUW",
@@ -87999,7 +87999,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 4877,
@@ -88068,7 +88068,7 @@
                     "killer_display_name": "leooblitas#8274",
                     "killer_team": "Blue",
                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "victim_display_name": "Alfredass9#FWMC",
+                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 4469,
@@ -88212,7 +88212,7 @@
                         },
                         {
                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "assistant_display_name": "Alfredass9#FWMC",
+                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "assistant_team": "Red"
                         }
                     ]
@@ -88241,7 +88241,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -2591,
@@ -88356,7 +88356,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -2499,
@@ -88461,7 +88461,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -4500,
@@ -88540,7 +88540,7 @@
                     "killer_display_name": "leooblitas#8274",
                     "killer_team": "Blue",
                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "victim_display_name": "Alfredass9#FWMC",
+                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -4576,
@@ -88848,7 +88848,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 4230,
@@ -88963,7 +88963,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 4524,
@@ -89068,7 +89068,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 4582,
@@ -89140,7 +89140,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "assistant_display_name": "Alfredass9#FWMC",
+                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "assistant_team": "Red"
                         }
                     ]
@@ -89169,7 +89169,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 4965,
@@ -89238,7 +89238,7 @@
                     "killer_display_name": "Hexen070#EUW",
                     "killer_team": "Blue",
                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "victim_display_name": "Alfredass9#FWMC",
+                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 5116,
@@ -89466,7 +89466,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 229,
@@ -89581,7 +89581,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 74,
@@ -89686,7 +89686,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 750,
@@ -89781,7 +89781,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 1494,
@@ -89866,7 +89866,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 3555,
@@ -89947,7 +89947,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 3690,
@@ -90018,7 +90018,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -3976,
@@ -90133,7 +90133,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -4332,
@@ -90238,7 +90238,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -3357,
@@ -90333,7 +90333,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -3395,
@@ -90418,7 +90418,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -3360,
@@ -90474,7 +90474,7 @@
                     "kill_time_in_match": 518307,
                     "round": 5,
                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "killer_display_name": "Alfredass9#FWMC",
+                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "killer_team": "Red",
                     "victim_puuid": "e5abbde1-0140-5f06-af46-cbc65368d28e",
                     "victim_display_name": "Hexen070#EUW",
@@ -90493,7 +90493,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -3360,
@@ -90539,7 +90539,7 @@
                     "kill_time_in_match": 520349,
                     "round": 5,
                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "killer_display_name": "Alfredass9#FWMC",
+                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "killer_team": "Red",
                     "victim_puuid": "0d8fb435-a195-50ca-a982-f5c52f82a351",
                     "victim_display_name": "grlkookie#7550",
@@ -90558,7 +90558,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -3661,
@@ -90597,7 +90597,7 @@
                     "killer_display_name": "leooblitas#8274",
                     "killer_team": "Blue",
                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "victim_display_name": "Alfredass9#FWMC",
+                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -3436,
@@ -90658,7 +90658,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 3221,
@@ -90773,7 +90773,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 3778,
@@ -90878,7 +90878,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 4709,
@@ -90983,7 +90983,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 532,
@@ -91055,7 +91055,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "assistant_display_name": "Alfredass9#FWMC",
+                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "assistant_team": "Red"
                         }
                     ]
@@ -91084,7 +91084,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 795,
@@ -91169,7 +91169,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -4250,
@@ -91234,7 +91234,7 @@
                     "killer_display_name": "Hexen070#EUW",
                     "killer_team": "Blue",
                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "victim_display_name": "Alfredass9#FWMC",
+                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -4282,
@@ -91370,7 +91370,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -3095,
@@ -91485,7 +91485,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -4752,
@@ -91580,7 +91580,7 @@
                     "killer_display_name": "Hexen070#EUW",
                     "killer_team": "Blue",
                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "victim_display_name": "Alfredass9#FWMC",
+                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -4184,
@@ -91977,7 +91977,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 4295,
@@ -92092,7 +92092,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 2872,
@@ -92197,7 +92197,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 2870,
@@ -92292,7 +92292,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 3402,
@@ -92377,7 +92377,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 3705,
@@ -92436,7 +92436,7 @@
                     "killer_display_name": "Hexen070#EUW",
                     "killer_team": "Blue",
                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "victim_display_name": "Alfredass9#FWMC",
+                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 3854,
@@ -92555,7 +92555,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "assistant_display_name": "Alfredass9#FWMC",
+                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "assistant_team": "Red"
                         }
                     ]
@@ -92565,7 +92565,7 @@
                     "kill_time_in_match": 901534,
                     "round": 9,
                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "killer_display_name": "Alfredass9#FWMC",
+                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "killer_team": "Red",
                     "victim_puuid": "f432df13-cbe8-5711-a8f2-ae61252fa998",
                     "victim_display_name": "Shadowyyy#077",
@@ -92584,7 +92584,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -147,
@@ -92699,7 +92699,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -3014,
@@ -92804,7 +92804,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -1862,
@@ -92899,7 +92899,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -1569,
@@ -92984,7 +92984,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -3075,
@@ -93065,7 +93065,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -3931,
@@ -93114,7 +93114,7 @@
                     "killer_display_name": "Tomellosero#TOME",
                     "killer_team": "Blue",
                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "victim_display_name": "Alfredass9#FWMC",
+                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -2919,
@@ -93185,7 +93185,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -727,
@@ -93281,7 +93281,7 @@
                     "kill_time_in_match": 1033440,
                     "round": 10,
                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "killer_display_name": "Alfredass9#FWMC",
+                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "killer_team": "Red",
                     "victim_puuid": "f432df13-cbe8-5711-a8f2-ae61252fa998",
                     "victim_display_name": "Shadowyyy#077",
@@ -93300,7 +93300,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -538,
@@ -93405,7 +93405,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -497,
@@ -93481,7 +93481,7 @@
                     "kill_time_in_match": 1039600,
                     "round": 10,
                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "killer_display_name": "Alfredass9#FWMC",
+                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "killer_team": "Red",
                     "victim_puuid": "0c92f5f9-b22b-5ec7-a3c2-fc9cc30a6907",
                     "victim_display_name": "Tomellosero#TOME",
@@ -93500,7 +93500,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -593,
@@ -93569,7 +93569,7 @@
                     "killer_display_name": "Hexen070#EUW",
                     "killer_team": "Blue",
                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "victim_display_name": "Alfredass9#FWMC",
+                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -312,
@@ -93814,7 +93814,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "assistant_display_name": "Alfredass9#FWMC",
+                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "assistant_team": "Red"
                         }
                     ]
@@ -93824,7 +93824,7 @@
                     "kill_time_in_match": 1106122,
                     "round": 11,
                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "killer_display_name": "Alfredass9#FWMC",
+                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "killer_team": "Red",
                     "victim_puuid": "0c92f5f9-b22b-5ec7-a3c2-fc9cc30a6907",
                     "victim_display_name": "Tomellosero#TOME",
@@ -93843,7 +93843,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 1199,
@@ -93942,7 +93942,7 @@
                     "killer_display_name": "grlkookie#7550",
                     "killer_team": "Blue",
                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "victim_display_name": "Alfredass9#FWMC",
+                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 1708,
@@ -94421,7 +94421,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "assistant_display_name": "Alfredass9#FWMC",
+                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "assistant_team": "Red"
                         },
                         {
@@ -94506,7 +94506,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 3221,
@@ -94608,7 +94608,7 @@
                     "kill_time_in_match": 1237675,
                     "round": 12,
                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "killer_display_name": "Alfredass9#FWMC",
+                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "killer_team": "Red",
                     "victim_puuid": "0c92f5f9-b22b-5ec7-a3c2-fc9cc30a6907",
                     "victim_display_name": "Tomellosero#TOME",
@@ -94627,7 +94627,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 3211,
@@ -94738,7 +94738,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 3381,
@@ -94839,7 +94839,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 3774,
@@ -94924,7 +94924,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 4860,
@@ -95005,7 +95005,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 4990,
@@ -95052,7 +95052,7 @@
                         },
                         {
                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "assistant_display_name": "Alfredass9#FWMC",
+                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "assistant_team": "Red"
                         },
                         {
@@ -95067,7 +95067,7 @@
                     "kill_time_in_match": 1306346,
                     "round": 13,
                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "killer_display_name": "Alfredass9#FWMC",
+                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "killer_team": "Red",
                     "victim_puuid": "f432df13-cbe8-5711-a8f2-ae61252fa998",
                     "victim_display_name": "Shadowyyy#077",
@@ -95086,7 +95086,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 842,
@@ -95207,7 +95207,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 191,
@@ -95318,7 +95318,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 422,
@@ -95413,7 +95413,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 855,
@@ -95498,7 +95498,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 1553,
@@ -95550,7 +95550,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "assistant_display_name": "Alfredass9#FWMC",
+                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "assistant_team": "Red"
                         }
                     ]
@@ -95579,7 +95579,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -4375,
@@ -95678,7 +95678,7 @@
                     "killer_display_name": "grlkookie#7550",
                     "killer_team": "Blue",
                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "victim_display_name": "Alfredass9#FWMC",
+                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -2672,
@@ -96043,7 +96043,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "assistant_display_name": "Alfredass9#FWMC",
+                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "assistant_team": "Red"
                         }
                     ]
@@ -96290,7 +96290,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -3297,
@@ -96405,7 +96405,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -3130,
@@ -96491,7 +96491,7 @@
                     "kill_time_in_match": 1498015,
                     "round": 15,
                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "killer_display_name": "Alfredass9#FWMC",
+                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "killer_team": "Red",
                     "victim_puuid": "512155d0-f806-58f7-8a69-0662974a505a",
                     "victim_display_name": "leooblitas#8274",
@@ -96510,7 +96510,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -708,
@@ -96611,7 +96611,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -200,
@@ -96696,7 +96696,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 10,
@@ -96755,7 +96755,7 @@
                     "killer_display_name": "Shadowyyy#077",
                     "killer_team": "Blue",
                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "victim_display_name": "Alfredass9#FWMC",
+                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -135,
@@ -96868,7 +96868,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "assistant_display_name": "Alfredass9#FWMC",
+                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "assistant_team": "Red"
                         }
                     ]
@@ -96897,7 +96897,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -4653,
@@ -97012,7 +97012,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 276,
@@ -97123,7 +97123,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 165,
@@ -97208,7 +97208,7 @@
                     "killer_display_name": "Shadowyyy#077",
                     "killer_team": "Blue",
                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "victim_display_name": "Alfredass9#FWMC",
+                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 192,
@@ -97601,7 +97601,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -2449,
@@ -97727,7 +97727,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -2608,
@@ -97823,7 +97823,7 @@
                     "kill_time_in_match": 1657175,
                     "round": 17,
                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "killer_display_name": "Alfredass9#FWMC",
+                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "killer_team": "Red",
                     "victim_puuid": "512155d0-f806-58f7-8a69-0662974a505a",
                     "victim_display_name": "leooblitas#8274",
@@ -97842,7 +97842,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -2588,
@@ -97937,7 +97937,7 @@
                     "killer_display_name": "Tomellosero#TOME",
                     "killer_team": "Blue",
                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "victim_display_name": "Alfredass9#FWMC",
+                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -2857,
@@ -98391,7 +98391,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "assistant_display_name": "Alfredass9#FWMC",
+                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "assistant_team": "Red"
                         }
                     ]
@@ -98420,7 +98420,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -375,
@@ -98535,7 +98535,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -2226,
@@ -98630,7 +98630,7 @@
                     "killer_display_name": "Hexen070#EUW",
                     "killer_team": "Blue",
                     "victim_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "victim_display_name": "Alfredass9#FWMC",
+                    "victim_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -1237,
@@ -98972,7 +98972,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 275,
@@ -99064,7 +99064,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "assistant_display_name": "Alfredass9#FWMC",
+                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "assistant_team": "Red"
                         }
                     ]
@@ -99093,7 +99093,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 354,
@@ -99185,7 +99185,7 @@
                     "kill_time_in_match": 1817743,
                     "round": 19,
                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "killer_display_name": "Alfredass9#FWMC",
+                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "killer_team": "Red",
                     "victim_puuid": "f432df13-cbe8-5711-a8f2-ae61252fa998",
                     "victim_display_name": "Shadowyyy#077",
@@ -99204,7 +99204,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -345,
@@ -99299,7 +99299,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -735,
@@ -99361,7 +99361,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "assistant_display_name": "Alfredass9#FWMC",
+                            "assistant_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "assistant_team": "Red"
                         }
                     ]
@@ -99390,7 +99390,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -621,
@@ -99471,7 +99471,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -711,
@@ -99536,7 +99536,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -2877,
@@ -99632,7 +99632,7 @@
                     "kill_time_in_match": 1907048,
                     "round": 20,
                     "killer_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                    "killer_display_name": "Alfredass9#FWMC",
+                    "killer_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                     "killer_team": "Red",
                     "victim_puuid": "0d8fb435-a195-50ca-a982-f5c52f82a351",
                     "victim_display_name": "grlkookie#7550",
@@ -99651,7 +99651,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -2870,
@@ -99756,7 +99756,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -2911,
@@ -99851,7 +99851,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -2932,
@@ -99942,7 +99942,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -3585,
@@ -100017,7 +100017,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": -213,
@@ -100082,7 +100082,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 140,
@@ -100137,7 +100137,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9bd6c8b8-e546-59fe-adde-7c9ca65fc7f5",
-                            "player_display_name": "Alfredass9#FWMC",
+                            "player_display_name": "P\u0430\u0440i \u0420\u043e\u043c\u0440\u043e\u043c\u0440urin#FWMC",
                             "player_team": "Red",
                             "location": {
                                 "x": 1233,

@@ -2221,9 +2221,9 @@
             "nombre": "LefazoC\u00f3smico",
             "tag": "Boca",
             "region": "eu",
-            "apariciones": 113,
+            "apariciones": 115,
             "amigo_desde": "2026-08-24",
-            "ultima_vez": "2026-11-25"
+            "ultima_vez": "2026-11-29"
         },
         {
             "nombre": "C4volp",
@@ -3849,9 +3849,9 @@
             "nombre": "Uiste",
             "tag": "8653",
             "region": "eu",
-            "apariciones": 142,
+            "apariciones": 144,
             "amigo_desde": "2026-08-24",
-            "ultima_vez": "2026-11-28"
+            "ultima_vez": "2026-11-29"
         },
         {
             "nombre": "Kingsthroat00",
@@ -4167,9 +4167,9 @@
             "nombre": "LefazoEstelar",
             "tag": "cara",
             "region": "eu",
-            "apariciones": 35,
+            "apariciones": 37,
             "amigo_desde": "2026-08-26",
-            "ultima_vez": "2026-09-27"
+            "ultima_vez": "2026-11-29"
         },
         {
             "nombre": "KEKSIKmg",
@@ -4328,7 +4328,7 @@
             "nombre": "0rumble",
             "tag": "2000",
             "region": "eu",
-            "apariciones": 76,
+            "apariciones": 79,
             "amigo_desde": "2026-08-28",
             "ultima_vez": "2026-11-28"
         },
@@ -4451,7 +4451,7 @@
             "nombre": "aspirateur",
             "tag": "5450",
             "region": "eu",
-            "apariciones": 84,
+            "apariciones": 87,
             "amigo_desde": "2026-08-31",
             "ultima_vez": "2026-11-28"
         },
@@ -6548,7 +6548,7 @@
             "nombre": "Bachira",
             "tag": "Kami",
             "region": "eu",
-            "apariciones": 12,
+            "apariciones": 13,
             "amigo_desde": "2026-10-23",
             "ultima_vez": "2026-11-28"
         },
@@ -7200,7 +7200,7 @@
             "nombre": "DP Neqa",
             "tag": "SEFIR",
             "region": "eu",
-            "apariciones": 11,
+            "apariciones": 12,
             "amigo_desde": "2026-11-18",
             "ultima_vez": "2026-11-28"
         },
@@ -7251,9 +7251,9 @@
             "nombre": "Still loving you",
             "tag": "Asy",
             "region": "eu",
-            "apariciones": 16,
+            "apariciones": 18,
             "amigo_desde": "2026-11-19",
-            "ultima_vez": "2026-11-28"
+            "ultima_vez": "2026-11-29"
         },
         {
             "nombre": "Hammo1",
@@ -7434,8 +7434,9 @@
             "nombre": "indecent lover",
             "tag": "solo",
             "region": "eu",
-            "apariciones": 5,
-            "amigo_desde": "2026-11-28"
+            "apariciones": 7,
+            "amigo_desde": "2026-11-28",
+            "ultima_vez": "2026-11-29"
         },
         {
             "nombre": "elo egoist",
@@ -7443,6 +7444,13 @@
             "region": "eu",
             "apariciones": 3,
             "amigo_desde": "2026-11-28"
+        },
+        {
+            "nombre": "Mordecai",
+            "tag": "0550",
+            "region": "eu",
+            "apariciones": 3,
+            "amigo_desde": "2026-11-29"
         }
     ]
 }
