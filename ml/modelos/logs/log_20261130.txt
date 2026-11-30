@@ -1,0 +1,78 @@
+Log de entrenamiento - 20261130
+==================================================
+Dataset: 20261130 | Tamaño: 12596
+
+========================================
+  Regresión Lineal
+========================================
+  [rondas_ganadas] MAE: 2.12
+  [rondas_ganadas] RMSE: 2.57
+  [rondas_ganadas] R²: 0.4618
+  CV R² (5-fold): 0.5139 ± 0.0181
+Muestras totales: 12596 | Train: 8817 | Test: 3779
+Split: random (sin fecha disponible)
+  [rondas_perdidas] MAE: 1.85
+  [rondas_perdidas] RMSE: 2.24
+  [rondas_perdidas] R²: 0.5790
+  CV R² (5-fold): 0.5139 ± 0.0181
+Muestras totales: 12596 | Train: 8817 | Test: 3779
+Split: random (sin fecha disponible)
+
+========================================
+  Árbol de Decisión
+========================================
+  [rondas_ganadas] MAE: 2.24
+  [rondas_ganadas] RMSE: 2.87
+  [rondas_ganadas] R²: 0.3305
+  CV R² (5-fold): 0.4775 ± 0.0111
+Muestras totales: 12596 | Train: 8817 | Test: 3779
+Split: random (sin fecha disponible)
+  [rondas_perdidas] MAE: 1.69
+  [rondas_perdidas] RMSE: 2.17
+  [rondas_perdidas] R²: 0.6047
+  CV R² (5-fold): 0.4775 ± 0.0111
+Muestras totales: 12596 | Train: 8817 | Test: 3779
+Split: random (sin fecha disponible)
+
+========================================
+  Random Forest
+========================================
+  [rondas_ganadas] MAE: 2.18
+  [rondas_ganadas] RMSE: 2.75
+  [rondas_ganadas] R²: 0.3842
+  CV R² (5-fold): 0.5137 ± 0.0131
+Muestras totales: 12596 | Train: 8817 | Test: 3779
+Split: random (sin fecha disponible)
+  [rondas_perdidas] MAE: 1.64
+  [rondas_perdidas] RMSE: 2.10
+  [rondas_perdidas] R²: 0.6321
+  CV R² (5-fold): 0.5137 ± 0.0131
+Muestras totales: 12596 | Train: 8817 | Test: 3779
+Split: random (sin fecha disponible)
+
+  Feature Importances:
+    muertes: 68.70%
+    kills: 24.19%
+    asistencias: 6.14%
+    acs: 0.90%
+    fb: 0.03%
+    headshots: 0.01%
+    mapa_Bind: 0.01%
+    mapa_Lotus: 0.00%
+    mapa_Split: 0.00%
+    subrango: 0.00%
+    es_main: 0.00%
+    mapa_Pearl: 0.00%
+    fd: 0.00%
+    rango: 0.00%
+    mapa_Ascent: 0.00%
+    desconocidos: 0.00%
+    mapa_Abyss: 0.00%
+    mapa_Breeze: 0.00%
+    mapa_Corrode: 0.00%
+    mapa_Fracture: 0.00%
+    mapa_Haven: 0.00%
+    mapa_Icebox: 0.00%
+    mapa_Sunset: 0.00%
+    mapa_Summit: 0.00%
+    num_amigos: 0.00%
