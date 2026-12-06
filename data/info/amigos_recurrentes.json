@@ -5812,7 +5812,7 @@
             "nombre": "Int",
             "tag": "1000",
             "region": "eu",
-            "apariciones": 28,
+            "apariciones": 29,
             "amigo_desde": "2026-10-04",
             "ultima_vez": "2026-12-05"
         },
@@ -6952,9 +6952,9 @@
             "nombre": "\u30a4\u30bf\u30c1\u30a4\u30bf\u30c1",
             "tag": "999",
             "region": "eu",
-            "apariciones": 20,
+            "apariciones": 24,
             "amigo_desde": "2026-11-01",
-            "ultima_vez": "2026-12-05"
+            "ultima_vez": "2026-12-06"
         },
         {
             "nombre": "tortilladepatata",
@@ -7012,7 +7012,7 @@
             "nombre": "555",
             "tag": "ALBA",
             "region": "eu",
-            "apariciones": 39,
+            "apariciones": 41,
             "amigo_desde": "2026-11-06",
             "ultima_vez": "2026-12-05"
         },
@@ -7111,9 +7111,9 @@
             "nombre": "\u30e4\u30ae\u30d5\u30e9\u30f3",
             "tag": "p3ne",
             "region": "eu",
-            "apariciones": 12,
+            "apariciones": 13,
             "amigo_desde": "2026-11-11",
-            "ultima_vez": "2026-12-02"
+            "ultima_vez": "2026-12-06"
         },
         {
             "nombre": "MrEnder",
@@ -7340,7 +7340,7 @@
             "nombre": "palyaco",
             "tag": "1337",
             "region": "eu",
-            "apariciones": 10,
+            "apariciones": 11,
             "amigo_desde": "2026-11-24",
             "ultima_vez": "2026-12-05"
         },
@@ -7421,9 +7421,9 @@
             "nombre": "PCF envex",
             "tag": "1st",
             "region": "eu",
-            "apariciones": 5,
+            "apariciones": 6,
             "amigo_desde": "2026-11-28",
-            "ultima_vez": "2026-12-03"
+            "ultima_vez": "2026-12-06"
         },
         {
             "nombre": "LilFresitas",
@@ -7532,8 +7532,9 @@
             "nombre": "Dex",
             "tag": "Mb12",
             "region": "eu",
-            "apariciones": 3,
-            "amigo_desde": "2026-12-03"
+            "apariciones": 4,
+            "amigo_desde": "2026-12-03",
+            "ultima_vez": "2026-12-06"
         },
         {
             "nombre": "BBL oroni",
@@ -7567,9 +7568,9 @@
             "nombre": "indecent lover",
             "tag": "alone",
             "region": "eu",
-            "apariciones": 7,
+            "apariciones": 13,
             "amigo_desde": "2026-12-03",
-            "ultima_vez": "2026-12-05"
+            "ultima_vez": "2026-12-06"
         },
         {
             "nombre": "Mam\u00e1 soy Camello",
@@ -7597,7 +7598,7 @@
             "nombre": "zoh4rt",
             "tag": "KLK",
             "region": "eu",
-            "apariciones": 6,
+            "apariciones": 8,
             "amigo_desde": "2026-12-05",
             "ultima_vez": "2026-12-05"
         },
@@ -7619,8 +7620,23 @@
             "nombre": "yothuel10",
             "tag": "EUW",
             "region": "eu",
+            "apariciones": 9,
+            "amigo_desde": "2026-12-05",
+            "ultima_vez": "2026-12-06"
+        },
+        {
+            "nombre": "demone",
+            "tag": "srt",
+            "region": "eu",
             "apariciones": 3,
-            "amigo_desde": "2026-12-05"
+            "amigo_desde": "2026-12-06"
+        },
+        {
+            "nombre": "indecent lover",
+            "tag": "zzz",
+            "region": "eu",
+            "apariciones": 6,
+            "amigo_desde": "2026-12-06"
         }
     ]
 }
