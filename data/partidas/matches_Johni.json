@@ -39490,8 +39490,8 @@
                     },
                     {
                         "puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                        "name": "aliuka",
-                        "tag": "mp3",
+                        "name": "seeyuh",
+                        "tag": "D4V",
                         "team": "Red",
                         "level": 66,
                         "character": "Reyna",
@@ -39564,7 +39564,7 @@
                     {
                         "puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
                         "name": "Patroclo",
-                        "tag": "BANED",
+                        "tag": "4LE",
                         "team": "Red",
                         "level": 58,
                         "character": "Harbor",
@@ -40003,8 +40003,8 @@
                     },
                     {
                         "puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                        "name": "aliuka",
-                        "tag": "mp3",
+                        "name": "seeyuh",
+                        "tag": "D4V",
                         "team": "Red",
                         "level": 66,
                         "character": "Reyna",
@@ -40077,7 +40077,7 @@
                     {
                         "puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
                         "name": "Patroclo",
-                        "tag": "BANED",
+                        "tag": "4LE",
                         "team": "Red",
                         "level": 58,
                         "character": "Harbor",
@@ -40608,7 +40608,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -40630,7 +40630,7 @@
                                     "kill_time_in_round": 22295,
                                     "kill_time_in_match": 80524,
                                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "killer_display_name": "aliuka#mp3",
+                                    "killer_display_name": "seeyuh#D4V",
                                     "killer_team": "Red",
                                     "victim_puuid": "93a045c2-f04b-5e0e-b10c-47f89fefbbae",
                                     "victim_display_name": "MOHAGATO#006",
@@ -40659,7 +40659,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6558,
@@ -40669,7 +40669,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 5984,
@@ -40746,7 +40746,7 @@
                                         },
                                         {
                                             "assistant_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "assistant_display_name": "Patroclo#BANED",
+                                            "assistant_display_name": "Patroclo#4LE",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -40786,7 +40786,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -40903,7 +40903,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "receiver_display_name": "Patroclo#BANED",
+                                    "receiver_display_name": "Patroclo#4LE",
                                     "receiver_team": "Red",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -40923,7 +40923,7 @@
                                     "killer_display_name": "Johni#2009",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "victim_display_name": "Patroclo#BANED",
+                                    "victim_display_name": "Patroclo#4LE",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 5665,
@@ -40949,7 +40949,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6094,
@@ -41066,7 +41066,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "receiver_display_name": "Patroclo#BANED",
+                                    "receiver_display_name": "Patroclo#4LE",
                                     "receiver_team": "Red",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -41075,7 +41075,7 @@
                                 },
                                 {
                                     "receiver_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "receiver_display_name": "aliuka#mp3",
+                                    "receiver_display_name": "seeyuh#D4V",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -41122,7 +41122,7 @@
                                     "killer_display_name": "patbot89#9378",
                                     "killer_team": "Blue",
                                     "victim_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "victim_display_name": "aliuka#mp3",
+                                    "victim_display_name": "seeyuh#D4V",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 5272,
@@ -41656,7 +41656,7 @@
                         },
                         "planted_by": {
                             "puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "display_name": "Patroclo#BANED",
+                            "display_name": "Patroclo#4LE",
                             "team": "Red"
                         },
                         "plant_site": "B",
@@ -41664,7 +41664,7 @@
                         "player_locations_on_plant": [
                             {
                                 "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                "player_display_name": "Patroclo#BANED",
+                                "player_display_name": "Patroclo#4LE",
                                 "player_team": "Red",
                                 "location": {
                                     "x": -2353,
@@ -41783,7 +41783,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6890,
@@ -41793,7 +41793,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1740,
@@ -41885,7 +41885,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -41916,7 +41916,7 @@
                                     "kill_time_in_round": 21956,
                                     "kill_time_in_match": 160908,
                                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "killer_display_name": "aliuka#mp3",
+                                    "killer_display_name": "seeyuh#D4V",
                                     "killer_team": "Red",
                                     "victim_puuid": "93a045c2-f04b-5e0e-b10c-47f89fefbbae",
                                     "victim_display_name": "MOHAGATO#006",
@@ -41945,7 +41945,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 5892,
@@ -41955,7 +41955,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2057,
@@ -42030,7 +42030,7 @@
                                     "kill_time_in_round": 35888,
                                     "kill_time_in_match": 174840,
                                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "killer_display_name": "aliuka#mp3",
+                                    "killer_display_name": "seeyuh#D4V",
                                     "killer_team": "Red",
                                     "victim_puuid": "e1cfe122-08cf-5517-841f-731efddbf496",
                                     "victim_display_name": "Zetl#DCOPN",
@@ -42049,7 +42049,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 7057,
@@ -42059,7 +42059,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 929,
@@ -42151,7 +42151,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -42173,7 +42173,7 @@
                                     "kill_time_in_round": 30253,
                                     "kill_time_in_match": 169205,
                                     "killer_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "killer_display_name": "Patroclo#BANED",
+                                    "killer_display_name": "Patroclo#4LE",
                                     "killer_team": "Red",
                                     "victim_puuid": "529e328e-9f68-5637-8329-e0103070d971",
                                     "victim_display_name": "MrEnder#27440",
@@ -42202,7 +42202,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6679,
@@ -42212,7 +42212,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1740,
@@ -42349,7 +42349,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -711,
@@ -42430,7 +42430,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "receiver_display_name": "aliuka#mp3",
+                                    "receiver_display_name": "seeyuh#D4V",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -42459,7 +42459,7 @@
                                     "killer_display_name": "Johni#2009",
                                     "killer_team": "Blue",
                                     "victim_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "victim_display_name": "aliuka#mp3",
+                                    "victim_display_name": "seeyuh#D4V",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 6955,
@@ -42475,7 +42475,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 835,
@@ -42581,7 +42581,7 @@
                                 },
                                 {
                                     "receiver_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "receiver_display_name": "aliuka#mp3",
+                                    "receiver_display_name": "seeyuh#D4V",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -42626,7 +42626,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -710,
@@ -42703,7 +42703,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "receiver_display_name": "Patroclo#BANED",
+                                    "receiver_display_name": "Patroclo#4LE",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -42902,7 +42902,7 @@
                         },
                         "planted_by": {
                             "puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "display_name": "Patroclo#BANED",
+                            "display_name": "Patroclo#4LE",
                             "team": "Red"
                         },
                         "plant_site": "A",
@@ -42920,7 +42920,7 @@
                             },
                             {
                                 "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                "player_display_name": "aliuka#mp3",
+                                "player_display_name": "seeyuh#D4V",
                                 "player_team": "Red",
                                 "location": {
                                     "x": 7057,
@@ -42930,7 +42930,7 @@
                             },
                             {
                                 "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                "player_display_name": "Patroclo#BANED",
+                                "player_display_name": "Patroclo#4LE",
                                 "player_team": "Red",
                                 "location": {
                                     "x": 6279,
@@ -43079,7 +43079,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -43110,7 +43110,7 @@
                                     "kill_time_in_round": 4007,
                                     "kill_time_in_match": 275255,
                                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "killer_display_name": "aliuka#mp3",
+                                    "killer_display_name": "seeyuh#D4V",
                                     "killer_team": "Red",
                                     "victim_puuid": "529e328e-9f68-5637-8329-e0103070d971",
                                     "victim_display_name": "MrEnder#27440",
@@ -43139,7 +43139,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4373,
@@ -43149,7 +43149,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4578,
@@ -43224,7 +43224,7 @@
                                     "kill_time_in_round": 49025,
                                     "kill_time_in_match": 320273,
                                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "killer_display_name": "aliuka#mp3",
+                                    "killer_display_name": "seeyuh#D4V",
                                     "killer_team": "Red",
                                     "victim_puuid": "cedf1558-04b9-5ff1-8336-597d65941756",
                                     "victim_display_name": "patbot89#9378",
@@ -43243,7 +43243,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6597,
@@ -43253,7 +43253,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6014,
@@ -43275,7 +43275,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "assistant_display_name": "Patroclo#BANED",
+                                            "assistant_display_name": "Patroclo#4LE",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -43315,7 +43315,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -43418,7 +43418,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6945,
@@ -43428,7 +43428,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6382,
@@ -43607,7 +43607,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6388,
@@ -43617,7 +43617,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6831,
@@ -43688,7 +43688,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "receiver_display_name": "aliuka#mp3",
+                                    "receiver_display_name": "seeyuh#D4V",
                                     "receiver_team": "Red",
                                     "bodyshots": 4,
                                     "headshots": 0,
@@ -43786,7 +43786,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 7055,
@@ -43796,7 +43796,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6451,
@@ -43984,7 +43984,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 7055,
@@ -43994,7 +43994,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6451,
@@ -44058,7 +44058,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 7057,
@@ -44068,7 +44068,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6825,
@@ -44297,7 +44297,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -44319,7 +44319,7 @@
                                     "kill_time_in_round": 12302,
                                     "kill_time_in_match": 369587,
                                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "killer_display_name": "aliuka#mp3",
+                                    "killer_display_name": "seeyuh#D4V",
                                     "killer_team": "Red",
                                     "victim_puuid": "529e328e-9f68-5637-8329-e0103070d971",
                                     "victim_display_name": "MrEnder#27440",
@@ -44348,7 +44348,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 5288,
@@ -44358,7 +44358,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 199,
@@ -44470,7 +44470,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -44621,7 +44621,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "receiver_display_name": "Patroclo#BANED",
+                                    "receiver_display_name": "Patroclo#4LE",
                                     "receiver_team": "Red",
                                     "bodyshots": 5,
                                     "headshots": 1,
@@ -44641,7 +44641,7 @@
                                     "killer_display_name": "patbot89#9378",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "victim_display_name": "Patroclo#BANED",
+                                    "victim_display_name": "Patroclo#4LE",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 1110,
@@ -44748,7 +44748,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "receiver_display_name": "aliuka#mp3",
+                                    "receiver_display_name": "seeyuh#D4V",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -44800,7 +44800,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "receiver_display_name": "aliuka#mp3",
+                                    "receiver_display_name": "seeyuh#D4V",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -44847,7 +44847,7 @@
                                     "killer_display_name": "MOHAGATO#006",
                                     "killer_team": "Blue",
                                     "victim_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "victim_display_name": "aliuka#mp3",
+                                    "victim_display_name": "seeyuh#D4V",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 6580,
@@ -44873,7 +44873,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -1371,
@@ -44977,7 +44977,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -980,
@@ -45077,7 +45077,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1167,
@@ -45271,7 +45271,7 @@
                         "player_locations_on_plant": [
                             {
                                 "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                "player_display_name": "aliuka#mp3",
+                                "player_display_name": "seeyuh#D4V",
                                 "player_team": "Red",
                                 "location": {
                                     "x": 7037,
@@ -45344,7 +45344,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "receiver_display_name": "aliuka#mp3",
+                                    "receiver_display_name": "seeyuh#D4V",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 0,
@@ -45362,7 +45362,7 @@
                                 },
                                 {
                                     "receiver_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "receiver_display_name": "Patroclo#BANED",
+                                    "receiver_display_name": "Patroclo#4LE",
                                     "receiver_team": "Red",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -45409,7 +45409,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -45440,7 +45440,7 @@
                                     "kill_time_in_round": 2766,
                                     "kill_time_in_match": 445765,
                                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "killer_display_name": "aliuka#mp3",
+                                    "killer_display_name": "seeyuh#D4V",
                                     "killer_team": "Red",
                                     "victim_puuid": "93a045c2-f04b-5e0e-b10c-47f89fefbbae",
                                     "victim_display_name": "MOHAGATO#006",
@@ -45469,7 +45469,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4342,
@@ -45479,7 +45479,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4582,
@@ -45554,7 +45554,7 @@
                                     "kill_time_in_round": 27131,
                                     "kill_time_in_match": 470130,
                                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "killer_display_name": "aliuka#mp3",
+                                    "killer_display_name": "seeyuh#D4V",
                                     "killer_team": "Red",
                                     "victim_puuid": "cedf1558-04b9-5ff1-8336-597d65941756",
                                     "victim_display_name": "patbot89#9378",
@@ -45583,7 +45583,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6888,
@@ -45685,7 +45685,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -45786,7 +45786,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6462,
@@ -45870,7 +45870,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6595,
@@ -45944,7 +45944,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 7057,
@@ -46067,7 +46067,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "receiver_display_name": "Patroclo#BANED",
+                                    "receiver_display_name": "Patroclo#4LE",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -46087,7 +46087,7 @@
                                     "killer_display_name": "patbot89#9378",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "victim_display_name": "Patroclo#BANED",
+                                    "victim_display_name": "Patroclo#4LE",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 5884,
@@ -46113,7 +46113,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6861,
@@ -46266,7 +46266,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 7056,
@@ -46500,7 +46500,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "receiver_display_name": "aliuka#mp3",
+                                    "receiver_display_name": "seeyuh#D4V",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -46520,7 +46520,7 @@
                                     "killer_display_name": "Zetl#DCOPN",
                                     "killer_team": "Blue",
                                     "victim_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "victim_display_name": "aliuka#mp3",
+                                    "victim_display_name": "seeyuh#D4V",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 4104,
@@ -46546,7 +46546,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2766,
@@ -46638,7 +46638,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -46660,7 +46660,7 @@
                                     "kill_time_in_round": 34169,
                                     "kill_time_in_match": 578560,
                                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "killer_display_name": "aliuka#mp3",
+                                    "killer_display_name": "seeyuh#D4V",
                                     "killer_team": "Red",
                                     "victim_puuid": "93a045c2-f04b-5e0e-b10c-47f89fefbbae",
                                     "victim_display_name": "MOHAGATO#006",
@@ -46689,7 +46689,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4104,
@@ -46699,7 +46699,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3058,
@@ -46785,7 +46785,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -46930,7 +46930,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4225,
@@ -46940,7 +46940,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2251,
@@ -47060,7 +47060,7 @@
                                 },
                                 {
                                     "receiver_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "receiver_display_name": "Patroclo#BANED",
+                                    "receiver_display_name": "Patroclo#4LE",
                                     "receiver_team": "Red",
                                     "bodyshots": 4,
                                     "headshots": 0,
@@ -47106,7 +47106,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1332,
@@ -47154,7 +47154,7 @@
                                     "killer_display_name": "patbot89#9378",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "victim_display_name": "Patroclo#BANED",
+                                    "victim_display_name": "Patroclo#4LE",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 3208,
@@ -47297,7 +47297,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4143,
@@ -47307,7 +47307,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1390,
@@ -47408,7 +47408,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "receiver_display_name": "aliuka#mp3",
+                                    "receiver_display_name": "seeyuh#D4V",
                                     "receiver_team": "Red",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -47628,7 +47628,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -47650,7 +47650,7 @@
                                     "kill_time_in_round": 11000,
                                     "kill_time_in_match": 671401,
                                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "killer_display_name": "aliuka#mp3",
+                                    "killer_display_name": "seeyuh#D4V",
                                     "killer_team": "Red",
                                     "victim_puuid": "529e328e-9f68-5637-8329-e0103070d971",
                                     "victim_display_name": "MrEnder#27440",
@@ -47679,7 +47679,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4759,
@@ -47689,7 +47689,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4483,
@@ -47795,7 +47795,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -47884,7 +47884,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "receiver_display_name": "aliuka#mp3",
+                                    "receiver_display_name": "seeyuh#D4V",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -47893,7 +47893,7 @@
                                 },
                                 {
                                     "receiver_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "receiver_display_name": "Patroclo#BANED",
+                                    "receiver_display_name": "Patroclo#4LE",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 1,
@@ -47940,7 +47940,7 @@
                                     "killer_display_name": "Johni#2009",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "victim_display_name": "Patroclo#BANED",
+                                    "victim_display_name": "Patroclo#4LE",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 4335,
@@ -47966,7 +47966,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4758,
@@ -48334,7 +48334,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "receiver_display_name": "aliuka#mp3",
+                                    "receiver_display_name": "seeyuh#D4V",
                                     "receiver_team": "Red",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -48386,7 +48386,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "receiver_display_name": "aliuka#mp3",
+                                    "receiver_display_name": "seeyuh#D4V",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -48415,7 +48415,7 @@
                                     "killer_display_name": "MOHAGATO#006",
                                     "killer_team": "Blue",
                                     "victim_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "victim_display_name": "aliuka#mp3",
+                                    "victim_display_name": "seeyuh#D4V",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 4581,
@@ -48728,7 +48728,7 @@
                         },
                         "planted_by": {
                             "puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "display_name": "Patroclo#BANED",
+                            "display_name": "Patroclo#4LE",
                             "team": "Red"
                         },
                         "plant_site": "B",
@@ -48746,7 +48746,7 @@
                             },
                             {
                                 "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                "player_display_name": "aliuka#mp3",
+                                "player_display_name": "seeyuh#D4V",
                                 "player_team": "Red",
                                 "location": {
                                     "x": -2039,
@@ -48756,7 +48756,7 @@
                             },
                             {
                                 "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                "player_display_name": "Patroclo#BANED",
+                                "player_display_name": "Patroclo#4LE",
                                 "player_team": "Red",
                                 "location": {
                                     "x": -3781,
@@ -48914,7 +48914,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -4292,
@@ -48924,7 +48924,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -4445,
@@ -49054,7 +49054,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -49076,7 +49076,7 @@
                                     "kill_time_in_round": 29687,
                                     "kill_time_in_match": 808871,
                                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "killer_display_name": "aliuka#mp3",
+                                    "killer_display_name": "seeyuh#D4V",
                                     "killer_team": "Red",
                                     "victim_puuid": "cedf1558-04b9-5ff1-8336-597d65941756",
                                     "victim_display_name": "patbot89#9378",
@@ -49105,7 +49105,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -3382,
@@ -49211,7 +49211,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -49319,7 +49319,7 @@
                                 },
                                 {
                                     "receiver_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "receiver_display_name": "Patroclo#BANED",
+                                    "receiver_display_name": "Patroclo#4LE",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -49328,7 +49328,7 @@
                                 },
                                 {
                                     "receiver_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "receiver_display_name": "aliuka#mp3",
+                                    "receiver_display_name": "seeyuh#D4V",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -49374,7 +49374,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -4498,
@@ -49384,7 +49384,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -4624,
@@ -49452,7 +49452,7 @@
                                     "killer_display_name": "Johni#2009",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "victim_display_name": "Patroclo#BANED",
+                                    "victim_display_name": "Patroclo#4LE",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -3382,
@@ -49478,7 +49478,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -4774,
@@ -49526,7 +49526,7 @@
                                     "killer_display_name": "Johni#2009",
                                     "killer_team": "Blue",
                                     "victim_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "victim_display_name": "aliuka#mp3",
+                                    "victim_display_name": "seeyuh#D4V",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -3776,
@@ -49623,7 +49623,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "receiver_display_name": "Patroclo#BANED",
+                                    "receiver_display_name": "Patroclo#4LE",
                                     "receiver_team": "Red",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -49632,7 +49632,7 @@
                                 },
                                 {
                                     "receiver_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "receiver_display_name": "aliuka#mp3",
+                                    "receiver_display_name": "seeyuh#D4V",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 0,
@@ -49652,7 +49652,7 @@
                                     "killer_display_name": "patbot89#9378",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "victim_display_name": "Patroclo#BANED",
+                                    "victim_display_name": "Patroclo#4LE",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -4109,
@@ -49678,7 +49678,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -2649,
@@ -49950,7 +49950,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -4694,
@@ -49960,7 +49960,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -4320,
@@ -50215,7 +50215,7 @@
                                 },
                                 {
                                     "receiver_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "receiver_display_name": "Patroclo#BANED",
+                                    "receiver_display_name": "Patroclo#4LE",
                                     "receiver_team": "Red",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -50270,7 +50270,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -2829,
@@ -50328,7 +50328,7 @@
                                     "killer_display_name": "Zetl#DCOPN",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "victim_display_name": "Patroclo#BANED",
+                                    "victim_display_name": "Patroclo#4LE",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -2700,
@@ -50436,7 +50436,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -50478,7 +50478,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -50500,7 +50500,7 @@
                                     "kill_time_in_round": 27618,
                                     "kill_time_in_match": 914625,
                                     "killer_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "killer_display_name": "Patroclo#BANED",
+                                    "killer_display_name": "Patroclo#4LE",
                                     "killer_team": "Red",
                                     "victim_puuid": "93a045c2-f04b-5e0e-b10c-47f89fefbbae",
                                     "victim_display_name": "MOHAGATO#006",
@@ -50529,7 +50529,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -1735,
@@ -50878,7 +50878,7 @@
                                         },
                                         {
                                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                            "player_display_name": "aliuka#mp3",
+                                            "player_display_name": "seeyuh#D4V",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -2886,
@@ -50888,7 +50888,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -2382,
@@ -50999,7 +50999,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "receiver_display_name": "aliuka#mp3",
+                                    "receiver_display_name": "seeyuh#D4V",
                                     "receiver_team": "Red",
                                     "bodyshots": 9,
                                     "headshots": 0,
@@ -51008,7 +51008,7 @@
                                 },
                                 {
                                     "receiver_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                    "receiver_display_name": "Patroclo#BANED",
+                                    "receiver_display_name": "Patroclo#4LE",
                                     "receiver_team": "Red",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -51037,7 +51037,7 @@
                                     "killer_display_name": "MOHAGATO#006",
                                     "killer_team": "Blue",
                                     "victim_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                                    "victim_display_name": "aliuka#mp3",
+                                    "victim_display_name": "seeyuh#D4V",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -1451,
@@ -51063,7 +51063,7 @@
                                         },
                                         {
                                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                                            "player_display_name": "Patroclo#BANED",
+                                            "player_display_name": "Patroclo#4LE",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -2669,
@@ -51397,7 +51397,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -51439,7 +51439,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -51844,7 +51844,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -51886,7 +51886,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -52291,7 +52291,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -52333,7 +52333,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -52738,7 +52738,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -52780,7 +52780,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -53185,7 +53185,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -53227,7 +53227,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -53632,7 +53632,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -53674,7 +53674,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -54079,7 +54079,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -54121,7 +54121,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -54526,7 +54526,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -54568,7 +54568,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -54905,7 +54905,7 @@
                     "kill_time_in_match": 80524,
                     "round": 0,
                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "killer_display_name": "aliuka#mp3",
+                    "killer_display_name": "seeyuh#D4V",
                     "killer_team": "Red",
                     "victim_puuid": "93a045c2-f04b-5e0e-b10c-47f89fefbbae",
                     "victim_display_name": "MOHAGATO#006",
@@ -54934,7 +54934,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 6558,
@@ -54944,7 +54944,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 5984,
@@ -55021,7 +55021,7 @@
                         },
                         {
                             "assistant_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "assistant_display_name": "Patroclo#BANED",
+                            "assistant_display_name": "Patroclo#4LE",
                             "assistant_team": "Red"
                         }
                     ]
@@ -55034,7 +55034,7 @@
                     "killer_display_name": "Johni#2009",
                     "killer_team": "Blue",
                     "victim_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                    "victim_display_name": "Patroclo#BANED",
+                    "victim_display_name": "Patroclo#4LE",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 5665,
@@ -55060,7 +55060,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 6094,
@@ -55145,7 +55145,7 @@
                     "killer_display_name": "patbot89#9378",
                     "killer_team": "Blue",
                     "victim_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "victim_display_name": "aliuka#mp3",
+                    "victim_display_name": "seeyuh#D4V",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 5272,
@@ -55468,7 +55468,7 @@
                     "kill_time_in_match": 160908,
                     "round": 1,
                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "killer_display_name": "aliuka#mp3",
+                    "killer_display_name": "seeyuh#D4V",
                     "killer_team": "Red",
                     "victim_puuid": "93a045c2-f04b-5e0e-b10c-47f89fefbbae",
                     "victim_display_name": "MOHAGATO#006",
@@ -55497,7 +55497,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 5892,
@@ -55507,7 +55507,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 2057,
@@ -55583,7 +55583,7 @@
                     "kill_time_in_match": 169205,
                     "round": 1,
                     "killer_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                    "killer_display_name": "Patroclo#BANED",
+                    "killer_display_name": "Patroclo#4LE",
                     "killer_team": "Red",
                     "victim_puuid": "529e328e-9f68-5637-8329-e0103070d971",
                     "victim_display_name": "MrEnder#27440",
@@ -55612,7 +55612,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 6679,
@@ -55622,7 +55622,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 1740,
@@ -55717,7 +55717,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 6890,
@@ -55727,7 +55727,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 1740,
@@ -55789,7 +55789,7 @@
                     "kill_time_in_match": 174840,
                     "round": 1,
                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "killer_display_name": "aliuka#mp3",
+                    "killer_display_name": "seeyuh#D4V",
                     "killer_team": "Red",
                     "victim_puuid": "e1cfe122-08cf-5517-841f-731efddbf496",
                     "victim_display_name": "Zetl#DCOPN",
@@ -55808,7 +55808,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 7057,
@@ -55818,7 +55818,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 929,
@@ -55883,7 +55883,7 @@
                     "killer_display_name": "Johni#2009",
                     "killer_team": "Blue",
                     "victim_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "victim_display_name": "aliuka#mp3",
+                    "victim_display_name": "seeyuh#D4V",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 6955,
@@ -55899,7 +55899,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 835,
@@ -55980,7 +55980,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": -711,
@@ -56045,7 +56045,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": -710,
@@ -56087,7 +56087,7 @@
                     "kill_time_in_match": 275255,
                     "round": 2,
                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "killer_display_name": "aliuka#mp3",
+                    "killer_display_name": "seeyuh#D4V",
                     "killer_team": "Red",
                     "victim_puuid": "529e328e-9f68-5637-8329-e0103070d971",
                     "victim_display_name": "MrEnder#27440",
@@ -56116,7 +56116,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 4373,
@@ -56126,7 +56126,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 4578,
@@ -56231,7 +56231,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 6945,
@@ -56241,7 +56241,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 6382,
@@ -56336,7 +56336,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 7055,
@@ -56346,7 +56346,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 6451,
@@ -56431,7 +56431,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 7055,
@@ -56441,7 +56441,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 6451,
@@ -56506,7 +56506,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 7057,
@@ -56516,7 +56516,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 6825,
@@ -56581,7 +56581,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 6388,
@@ -56591,7 +56591,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 6831,
@@ -56627,7 +56627,7 @@
                     "kill_time_in_match": 320273,
                     "round": 2,
                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "killer_display_name": "aliuka#mp3",
+                    "killer_display_name": "seeyuh#D4V",
                     "killer_team": "Red",
                     "victim_puuid": "cedf1558-04b9-5ff1-8336-597d65941756",
                     "victim_display_name": "patbot89#9378",
@@ -56646,7 +56646,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 6597,
@@ -56656,7 +56656,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 6014,
@@ -56678,7 +56678,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "assistant_display_name": "Patroclo#BANED",
+                            "assistant_display_name": "Patroclo#4LE",
                             "assistant_team": "Red"
                         }
                     ]
@@ -56688,7 +56688,7 @@
                     "kill_time_in_match": 369587,
                     "round": 3,
                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "killer_display_name": "aliuka#mp3",
+                    "killer_display_name": "seeyuh#D4V",
                     "killer_team": "Red",
                     "victim_puuid": "529e328e-9f68-5637-8329-e0103070d971",
                     "victim_display_name": "MrEnder#27440",
@@ -56717,7 +56717,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 5288,
@@ -56727,7 +56727,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 199,
@@ -56812,7 +56812,7 @@
                     "killer_display_name": "MOHAGATO#006",
                     "killer_team": "Blue",
                     "victim_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "victim_display_name": "aliuka#mp3",
+                    "victim_display_name": "seeyuh#D4V",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 6580,
@@ -56838,7 +56838,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": -1371,
@@ -56943,7 +56943,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": -980,
@@ -57044,7 +57044,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 1167,
@@ -57103,7 +57103,7 @@
                     "killer_display_name": "patbot89#9378",
                     "killer_team": "Blue",
                     "victim_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                    "victim_display_name": "Patroclo#BANED",
+                    "victim_display_name": "Patroclo#4LE",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 1110,
@@ -57240,7 +57240,7 @@
                     "kill_time_in_match": 445765,
                     "round": 4,
                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "killer_display_name": "aliuka#mp3",
+                    "killer_display_name": "seeyuh#D4V",
                     "killer_team": "Red",
                     "victim_puuid": "93a045c2-f04b-5e0e-b10c-47f89fefbbae",
                     "victim_display_name": "MOHAGATO#006",
@@ -57269,7 +57269,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 4342,
@@ -57279,7 +57279,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 4582,
@@ -57358,7 +57358,7 @@
                     "killer_display_name": "patbot89#9378",
                     "killer_team": "Blue",
                     "victim_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                    "victim_display_name": "Patroclo#BANED",
+                    "victim_display_name": "Patroclo#4LE",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 5884,
@@ -57384,7 +57384,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 6861,
@@ -57466,7 +57466,7 @@
                     "kill_time_in_match": 470130,
                     "round": 4,
                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "killer_display_name": "aliuka#mp3",
+                    "killer_display_name": "seeyuh#D4V",
                     "killer_team": "Red",
                     "victim_puuid": "cedf1558-04b9-5ff1-8336-597d65941756",
                     "victim_display_name": "patbot89#9378",
@@ -57495,7 +57495,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 6888,
@@ -57586,7 +57586,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 6462,
@@ -57671,7 +57671,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 6595,
@@ -57746,7 +57746,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 7056,
@@ -57811,7 +57811,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 7057,
@@ -57876,7 +57876,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 4225,
@@ -57886,7 +57886,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 2251,
@@ -57991,7 +57991,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 4143,
@@ -58001,7 +58001,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 1390,
@@ -58067,7 +58067,7 @@
                     "kill_time_in_match": 578560,
                     "round": 5,
                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "killer_display_name": "aliuka#mp3",
+                    "killer_display_name": "seeyuh#D4V",
                     "killer_team": "Red",
                     "victim_puuid": "93a045c2-f04b-5e0e-b10c-47f89fefbbae",
                     "victim_display_name": "MOHAGATO#006",
@@ -58096,7 +58096,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 4104,
@@ -58106,7 +58106,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 3058,
@@ -58165,7 +58165,7 @@
                     "killer_display_name": "Zetl#DCOPN",
                     "killer_team": "Blue",
                     "victim_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "victim_display_name": "aliuka#mp3",
+                    "victim_display_name": "seeyuh#D4V",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 4104,
@@ -58191,7 +58191,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 2766,
@@ -58282,7 +58282,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 1332,
@@ -58331,7 +58331,7 @@
                     "killer_display_name": "patbot89#9378",
                     "killer_team": "Blue",
                     "victim_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                    "victim_display_name": "Patroclo#BANED",
+                    "victim_display_name": "Patroclo#4LE",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 3208,
@@ -58393,7 +58393,7 @@
                     "kill_time_in_match": 671401,
                     "round": 6,
                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "killer_display_name": "aliuka#mp3",
+                    "killer_display_name": "seeyuh#D4V",
                     "killer_team": "Red",
                     "victim_puuid": "529e328e-9f68-5637-8329-e0103070d971",
                     "victim_display_name": "MrEnder#27440",
@@ -58422,7 +58422,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 4759,
@@ -58432,7 +58432,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": 4483,
@@ -58511,7 +58511,7 @@
                     "killer_display_name": "Johni#2009",
                     "killer_team": "Blue",
                     "victim_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                    "victim_display_name": "Patroclo#BANED",
+                    "victim_display_name": "Patroclo#4LE",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 4335,
@@ -58537,7 +58537,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": 4758,
@@ -58616,7 +58616,7 @@
                     "killer_display_name": "MOHAGATO#006",
                     "killer_team": "Blue",
                     "victim_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "victim_display_name": "aliuka#mp3",
+                    "victim_display_name": "seeyuh#D4V",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 4581,
@@ -59009,7 +59009,7 @@
                     "killer_display_name": "patbot89#9378",
                     "killer_team": "Blue",
                     "victim_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                    "victim_display_name": "Patroclo#BANED",
+                    "victim_display_name": "Patroclo#4LE",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -4109,
@@ -59035,7 +59035,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": -2649,
@@ -59121,7 +59121,7 @@
                     "kill_time_in_match": 808871,
                     "round": 7,
                     "killer_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "killer_display_name": "aliuka#mp3",
+                    "killer_display_name": "seeyuh#D4V",
                     "killer_team": "Red",
                     "victim_puuid": "cedf1558-04b9-5ff1-8336-597d65941756",
                     "victim_display_name": "patbot89#9378",
@@ -59150,7 +59150,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": -3382,
@@ -59255,7 +59255,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": -4498,
@@ -59265,7 +59265,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": -4624,
@@ -59360,7 +59360,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": -4292,
@@ -59370,7 +59370,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": -4445,
@@ -59455,7 +59455,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": -4694,
@@ -59465,7 +59465,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": -4320,
@@ -59514,7 +59514,7 @@
                     "killer_display_name": "Johni#2009",
                     "killer_team": "Blue",
                     "victim_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                    "victim_display_name": "Patroclo#BANED",
+                    "victim_display_name": "Patroclo#4LE",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -3382,
@@ -59540,7 +59540,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": -4774,
@@ -59589,7 +59589,7 @@
                     "killer_display_name": "Johni#2009",
                     "killer_team": "Blue",
                     "victim_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "victim_display_name": "aliuka#mp3",
+                    "victim_display_name": "seeyuh#D4V",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -3776,
@@ -59815,7 +59815,7 @@
                         },
                         {
                             "player_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                            "player_display_name": "aliuka#mp3",
+                            "player_display_name": "seeyuh#D4V",
                             "player_team": "Red",
                             "location": {
                                 "x": -2886,
@@ -59825,7 +59825,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": -2382,
@@ -59904,7 +59904,7 @@
                     "killer_display_name": "MOHAGATO#006",
                     "killer_team": "Blue",
                     "victim_puuid": "73ffe02d-7935-5eef-a82f-1882329a2280",
-                    "victim_display_name": "aliuka#mp3",
+                    "victim_display_name": "seeyuh#D4V",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -1451,
@@ -59930,7 +59930,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": -2669,
@@ -60006,7 +60006,7 @@
                     "kill_time_in_match": 914625,
                     "round": 8,
                     "killer_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                    "killer_display_name": "Patroclo#BANED",
+                    "killer_display_name": "Patroclo#4LE",
                     "killer_team": "Red",
                     "victim_puuid": "93a045c2-f04b-5e0e-b10c-47f89fefbbae",
                     "victim_display_name": "MOHAGATO#006",
@@ -60035,7 +60035,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": -1735,
@@ -60130,7 +60130,7 @@
                         },
                         {
                             "player_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                            "player_display_name": "Patroclo#BANED",
+                            "player_display_name": "Patroclo#4LE",
                             "player_team": "Red",
                             "location": {
                                 "x": -2829,
@@ -60189,7 +60189,7 @@
                     "killer_display_name": "Zetl#DCOPN",
                     "killer_team": "Blue",
                     "victim_puuid": "9e962079-2756-57b4-85e4-8ecb64ddd1eb",
-                    "victim_display_name": "Patroclo#BANED",
+                    "victim_display_name": "Patroclo#4LE",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -2700,
