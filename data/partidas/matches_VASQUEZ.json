@@ -94620,94 +94620,21 @@
             "players": {
                 "all_players": [
                     {
-                        "puuid": "11df2455-10f8-57ca-b996-c71f912bf551",
-                        "name": "VASQUEZ",
-                        "tag": "0000",
+                        "puuid": "bfad3e1a-1684-590f-ab7f-0e70430f7268",
+                        "name": "TURBOvieja",
+                        "tag": "0607",
                         "team": "Red",
-                        "level": 652,
-                        "character": "Clove",
-                        "currenttier": 27,
-                        "currenttier_patched": "Radiant",
-                        "player_card": "9fb348bc-41a0-91ad-8a3e-818035c4e561",
-                        "player_title": "1b4e3bf6-4850-3d9b-a02e-8182caf29b76",
-                        "party_id": "0fed648a-8318-4d0d-9172-7187b77481f3",
-                        "session_playtime": {
-                            "minutes": 148,
-                            "seconds": 8880,
-                            "milliseconds": 8880000
-                        },
-                        "behavior": {
-                            "afk_rounds": 0.0,
-                            "friendly_fire": {
-                                "incoming": 0.0,
-                                "outgoing": 0.0
-                            },
-                            "rounds_in_spawn": 0.0
-                        },
-                        "platform": {
-                            "type": "pc",
-                            "os": {
-                                "name": "Windows",
-                                "version": "10.0.26300.1.256.64bit"
-                            }
-                        },
-                        "ability_casts": {
-                            "x_cast": 4,
-                            "e_cast": 38,
-                            "q_cast": 0,
-                            "c_cast": 7
-                        },
-                        "assets": {
-                            "card": {
-                                "small": "https://media.valorant-api.com/playercards/9fb348bc-41a0-91ad-8a3e-818035c4e561/smallart.png",
-                                "large": "https://media.valorant-api.com/playercards/9fb348bc-41a0-91ad-8a3e-818035c4e561/largeart.png",
-                                "wide": "https://media.valorant-api.com/playercards/9fb348bc-41a0-91ad-8a3e-818035c4e561/wideart.png"
-                            },
-                            "agent": {
-                                "small": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/displayicon.png",
-                                "bust": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/fullportrait.png",
-                                "full": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/fullportrait.png",
-                                "killfeed": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/killfeedportrait.png"
-                            }
-                        },
-                        "stats": {
-                            "score": 6665,
-                            "kills": 24,
-                            "deaths": 20,
-                            "assists": 5,
-                            "bodyshots": 34,
-                            "headshots": 19,
-                            "legshots": 1
-                        },
-                        "economy": {
-                            "spent": {
-                                "overall": 68350,
-                                "average": 3106.818
-                            },
-                            "loadout_value": {
-                                "overall": 85250,
-                                "average": 3875.0
-                            }
-                        },
-                        "damage_made": 4438,
-                        "damage_received": 3813
-                    },
-                    {
-                        "puuid": "14951e1e-7af8-5d04-8835-24bd5d6f1506",
-                        "name": "Int",
-                        "tag": "1000",
-                        "team": "Red",
-                        "level": 412,
-                        "character": "Neon",
+                        "level": 981,
+                        "character": "Chamber",
                         "currenttier": 26,
                         "currenttier_patched": "Immortal 3",
-                        "player_card": "4b422609-484a-ea0f-5a97-7d9695f68a4a",
-                        "player_title": "189f8454-45f8-0a74-4b25-77aae468ac02",
-                        "party_id": "0fed648a-8318-4d0d-9172-7187b77481f3",
+                        "player_card": "c87737f8-44bc-1b71-8424-c18d9cd6336a",
+                        "player_title": "161e5df8-477a-7669-ba0e-19884082dcd4",
+                        "party_id": "f333222d-8cf9-42c1-b432-34fb0cef43c7",
                         "session_playtime": {
-                            "minutes": 180,
-                            "seconds": 10800,
-                            "milliseconds": 10800000
+                            "minutes": 1,
+                            "seconds": 60,
+                            "milliseconds": 60000
                         },
                         "behavior": {
                             "afk_rounds": 0.0,
@@ -94725,45 +94652,45 @@
                             }
                         },
                         "ability_casts": {
-                            "x_cast": 1,
-                            "e_cast": 22,
-                            "q_cast": 9,
-                            "c_cast": 4
+                            "x_cast": 0,
+                            "e_cast": 24,
+                            "q_cast": 3,
+                            "c_cast": 18
                         },
                         "assets": {
                             "card": {
-                                "small": "https://media.valorant-api.com/playercards/4b422609-484a-ea0f-5a97-7d9695f68a4a/smallart.png",
-                                "large": "https://media.valorant-api.com/playercards/4b422609-484a-ea0f-5a97-7d9695f68a4a/largeart.png",
-                                "wide": "https://media.valorant-api.com/playercards/4b422609-484a-ea0f-5a97-7d9695f68a4a/wideart.png"
+                                "small": "https://media.valorant-api.com/playercards/c87737f8-44bc-1b71-8424-c18d9cd6336a/smallart.png",
+                                "large": "https://media.valorant-api.com/playercards/c87737f8-44bc-1b71-8424-c18d9cd6336a/largeart.png",
+                                "wide": "https://media.valorant-api.com/playercards/c87737f8-44bc-1b71-8424-c18d9cd6336a/wideart.png"
                             },
                             "agent": {
-                                "small": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/displayicon.png",
-                                "bust": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/fullportrait.png",
-                                "full": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/fullportrait.png",
-                                "killfeed": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/killfeedportrait.png"
+                                "small": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/displayicon.png",
+                                "bust": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/fullportrait.png",
+                                "full": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/fullportrait.png",
+                                "killfeed": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/killfeedportrait.png"
                             }
                         },
                         "stats": {
-                            "score": 5404,
-                            "kills": 21,
-                            "deaths": 15,
+                            "score": 2288,
+                            "kills": 8,
+                            "deaths": 14,
                             "assists": 2,
-                            "bodyshots": 32,
-                            "headshots": 12,
-                            "legshots": 2
+                            "bodyshots": 20,
+                            "headshots": 1,
+                            "legshots": 3
                         },
                         "economy": {
                             "spent": {
-                                "overall": 53000,
-                                "average": 2409.0908
+                                "overall": 54300,
+                                "average": 2468.182
                             },
                             "loadout_value": {
-                                "overall": 98800,
-                                "average": 4490.909
+                                "overall": 77500,
+                                "average": 3522.7273
                             }
                         },
-                        "damage_made": 3448,
-                        "damage_received": 2868
+                        "damage_made": 1414,
+                        "damage_received": 2644
                     },
                     {
                         "puuid": "ad77ec2b-305e-50ea-9de2-e401c7857d83",
@@ -94837,152 +94764,6 @@
                         },
                         "damage_made": 2016,
                         "damage_received": 1781
-                    },
-                    {
-                        "puuid": "e924166e-d827-5add-8401-e3a6d26ed376",
-                        "name": "Ro0t",
-                        "tag": "123",
-                        "team": "Blue",
-                        "level": 593,
-                        "character": "Waylay",
-                        "currenttier": 27,
-                        "currenttier_patched": "Radiant",
-                        "player_card": "c89194bd-4710-b54e-8d6c-60be6274fbb2",
-                        "player_title": "ca0895c6-412b-0f14-0fa4-5dafb9b9fb15",
-                        "party_id": "e6d10aea-ba7a-4604-a657-32fdf007b914",
-                        "session_playtime": {
-                            "minutes": 95,
-                            "seconds": 5700,
-                            "milliseconds": 5700000
-                        },
-                        "behavior": {
-                            "afk_rounds": 0.0,
-                            "friendly_fire": {
-                                "incoming": 0.0,
-                                "outgoing": 0.0
-                            },
-                            "rounds_in_spawn": 0.0
-                        },
-                        "platform": {
-                            "type": "pc",
-                            "os": {
-                                "name": "Windows",
-                                "version": "10.0.26300.1.256.64bit"
-                            }
-                        },
-                        "ability_casts": {
-                            "x_cast": 3,
-                            "e_cast": 26,
-                            "q_cast": 11,
-                            "c_cast": 11
-                        },
-                        "assets": {
-                            "card": {
-                                "small": "https://media.valorant-api.com/playercards/c89194bd-4710-b54e-8d6c-60be6274fbb2/smallart.png",
-                                "large": "https://media.valorant-api.com/playercards/c89194bd-4710-b54e-8d6c-60be6274fbb2/largeart.png",
-                                "wide": "https://media.valorant-api.com/playercards/c89194bd-4710-b54e-8d6c-60be6274fbb2/wideart.png"
-                            },
-                            "agent": {
-                                "small": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/displayicon.png",
-                                "bust": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/fullportrait.png",
-                                "full": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/fullportrait.png",
-                                "killfeed": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/killfeedportrait.png"
-                            }
-                        },
-                        "stats": {
-                            "score": 6581,
-                            "kills": 22,
-                            "deaths": 17,
-                            "assists": 5,
-                            "bodyshots": 73,
-                            "headshots": 21,
-                            "legshots": 9
-                        },
-                        "economy": {
-                            "spent": {
-                                "overall": 59350,
-                                "average": 2697.7273
-                            },
-                            "loadout_value": {
-                                "overall": 76750,
-                                "average": 3488.6365
-                            }
-                        },
-                        "damage_made": 4236,
-                        "damage_received": 2992
-                    },
-                    {
-                        "puuid": "12f7e3eb-f0d0-5dd1-b74c-074432522b0f",
-                        "name": "SH4D0",
-                        "tag": "AIM",
-                        "team": "Blue",
-                        "level": 837,
-                        "character": "Neon",
-                        "currenttier": 26,
-                        "currenttier_patched": "Immortal 3",
-                        "player_card": "7cf06550-432c-8840-f9c7-a6b71ee8521a",
-                        "player_title": "bf097526-4503-6b17-2859-49a67bde66d2",
-                        "party_id": "e6d10aea-ba7a-4604-a657-32fdf007b914",
-                        "session_playtime": {
-                            "minutes": 442,
-                            "seconds": 26520,
-                            "milliseconds": 26520000
-                        },
-                        "behavior": {
-                            "afk_rounds": 0.0,
-                            "friendly_fire": {
-                                "incoming": 0.0,
-                                "outgoing": 0.0
-                            },
-                            "rounds_in_spawn": 0.0
-                        },
-                        "platform": {
-                            "type": "pc",
-                            "os": {
-                                "name": "Windows",
-                                "version": "10.0.19045.1.256.64bit"
-                            }
-                        },
-                        "ability_casts": {
-                            "x_cast": 2,
-                            "e_cast": 22,
-                            "q_cast": 1,
-                            "c_cast": 5
-                        },
-                        "assets": {
-                            "card": {
-                                "small": "https://media.valorant-api.com/playercards/7cf06550-432c-8840-f9c7-a6b71ee8521a/smallart.png",
-                                "large": "https://media.valorant-api.com/playercards/7cf06550-432c-8840-f9c7-a6b71ee8521a/largeart.png",
-                                "wide": "https://media.valorant-api.com/playercards/7cf06550-432c-8840-f9c7-a6b71ee8521a/wideart.png"
-                            },
-                            "agent": {
-                                "small": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/displayicon.png",
-                                "bust": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/fullportrait.png",
-                                "full": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/fullportrait.png",
-                                "killfeed": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/killfeedportrait.png"
-                            }
-                        },
-                        "stats": {
-                            "score": 5408,
-                            "kills": 20,
-                            "deaths": 18,
-                            "assists": 1,
-                            "bodyshots": 42,
-                            "headshots": 12,
-                            "legshots": 2
-                        },
-                        "economy": {
-                            "spent": {
-                                "overall": 53100,
-                                "average": 2413.6365
-                            },
-                            "loadout_value": {
-                                "overall": 85300,
-                                "average": 3877.2727
-                            }
-                        },
-                        "damage_made": 3439,
-                        "damage_received": 3036
                     },
                     {
                         "puuid": "f03c2e4c-eaff-5831-a970-1617e56a5321",
@@ -95131,21 +94912,21 @@
                         "damage_received": 2911
                     },
                     {
-                        "puuid": "bfad3e1a-1684-590f-ab7f-0e70430f7268",
-                        "name": "TURBOvieja",
-                        "tag": "0607",
+                        "puuid": "11df2455-10f8-57ca-b996-c71f912bf551",
+                        "name": "VASQUEZ",
+                        "tag": "0000",
                         "team": "Red",
-                        "level": 981,
-                        "character": "Chamber",
-                        "currenttier": 26,
-                        "currenttier_patched": "Immortal 3",
-                        "player_card": "c87737f8-44bc-1b71-8424-c18d9cd6336a",
-                        "player_title": "161e5df8-477a-7669-ba0e-19884082dcd4",
-                        "party_id": "f333222d-8cf9-42c1-b432-34fb0cef43c7",
+                        "level": 652,
+                        "character": "Clove",
+                        "currenttier": 27,
+                        "currenttier_patched": "Radiant",
+                        "player_card": "9fb348bc-41a0-91ad-8a3e-818035c4e561",
+                        "player_title": "1b4e3bf6-4850-3d9b-a02e-8182caf29b76",
+                        "party_id": "0fed648a-8318-4d0d-9172-7187b77481f3",
                         "session_playtime": {
-                            "minutes": 1,
-                            "seconds": 60,
-                            "milliseconds": 60000
+                            "minutes": 148,
+                            "seconds": 8880,
+                            "milliseconds": 8880000
                         },
                         "behavior": {
                             "afk_rounds": 0.0,
@@ -95159,49 +94940,49 @@
                             "type": "pc",
                             "os": {
                                 "name": "Windows",
-                                "version": "10.0.26300.1.768.64bit"
+                                "version": "10.0.26300.1.256.64bit"
                             }
                         },
                         "ability_casts": {
-                            "x_cast": 0,
-                            "e_cast": 24,
-                            "q_cast": 3,
-                            "c_cast": 18
+                            "x_cast": 4,
+                            "e_cast": 38,
+                            "q_cast": 0,
+                            "c_cast": 7
                         },
                         "assets": {
                             "card": {
-                                "small": "https://media.valorant-api.com/playercards/c87737f8-44bc-1b71-8424-c18d9cd6336a/smallart.png",
-                                "large": "https://media.valorant-api.com/playercards/c87737f8-44bc-1b71-8424-c18d9cd6336a/largeart.png",
-                                "wide": "https://media.valorant-api.com/playercards/c87737f8-44bc-1b71-8424-c18d9cd6336a/wideart.png"
+                                "small": "https://media.valorant-api.com/playercards/9fb348bc-41a0-91ad-8a3e-818035c4e561/smallart.png",
+                                "large": "https://media.valorant-api.com/playercards/9fb348bc-41a0-91ad-8a3e-818035c4e561/largeart.png",
+                                "wide": "https://media.valorant-api.com/playercards/9fb348bc-41a0-91ad-8a3e-818035c4e561/wideart.png"
                             },
                             "agent": {
-                                "small": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/displayicon.png",
-                                "bust": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/fullportrait.png",
-                                "full": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/fullportrait.png",
-                                "killfeed": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/killfeedportrait.png"
+                                "small": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/displayicon.png",
+                                "bust": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/fullportrait.png",
+                                "full": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/fullportrait.png",
+                                "killfeed": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/killfeedportrait.png"
                             }
                         },
                         "stats": {
-                            "score": 2288,
-                            "kills": 8,
-                            "deaths": 14,
-                            "assists": 2,
-                            "bodyshots": 20,
-                            "headshots": 1,
-                            "legshots": 3
+                            "score": 6665,
+                            "kills": 24,
+                            "deaths": 20,
+                            "assists": 5,
+                            "bodyshots": 34,
+                            "headshots": 19,
+                            "legshots": 1
                         },
                         "economy": {
                             "spent": {
-                                "overall": 54300,
-                                "average": 2468.182
+                                "overall": 68350,
+                                "average": 3106.818
                             },
                             "loadout_value": {
-                                "overall": 77500,
-                                "average": 3522.7273
+                                "overall": 85250,
+                                "average": 3875.0
                             }
                         },
-                        "damage_made": 1414,
-                        "damage_received": 2644
+                        "damage_made": 4438,
+                        "damage_received": 3813
                     },
                     {
                         "puuid": "5a101ac0-5f05-566f-89c4-17ea1162f7a2",
@@ -95275,6 +95056,152 @@
                         },
                         "damage_made": 4204,
                         "damage_received": 3139
+                    },
+                    {
+                        "puuid": "e924166e-d827-5add-8401-e3a6d26ed376",
+                        "name": "Ro0t",
+                        "tag": "123",
+                        "team": "Blue",
+                        "level": 593,
+                        "character": "Waylay",
+                        "currenttier": 27,
+                        "currenttier_patched": "Radiant",
+                        "player_card": "c89194bd-4710-b54e-8d6c-60be6274fbb2",
+                        "player_title": "ca0895c6-412b-0f14-0fa4-5dafb9b9fb15",
+                        "party_id": "e6d10aea-ba7a-4604-a657-32fdf007b914",
+                        "session_playtime": {
+                            "minutes": 95,
+                            "seconds": 5700,
+                            "milliseconds": 5700000
+                        },
+                        "behavior": {
+                            "afk_rounds": 0.0,
+                            "friendly_fire": {
+                                "incoming": 0.0,
+                                "outgoing": 0.0
+                            },
+                            "rounds_in_spawn": 0.0
+                        },
+                        "platform": {
+                            "type": "pc",
+                            "os": {
+                                "name": "Windows",
+                                "version": "10.0.26300.1.256.64bit"
+                            }
+                        },
+                        "ability_casts": {
+                            "x_cast": 3,
+                            "e_cast": 26,
+                            "q_cast": 11,
+                            "c_cast": 11
+                        },
+                        "assets": {
+                            "card": {
+                                "small": "https://media.valorant-api.com/playercards/c89194bd-4710-b54e-8d6c-60be6274fbb2/smallart.png",
+                                "large": "https://media.valorant-api.com/playercards/c89194bd-4710-b54e-8d6c-60be6274fbb2/largeart.png",
+                                "wide": "https://media.valorant-api.com/playercards/c89194bd-4710-b54e-8d6c-60be6274fbb2/wideart.png"
+                            },
+                            "agent": {
+                                "small": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/displayicon.png",
+                                "bust": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/fullportrait.png",
+                                "full": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/fullportrait.png",
+                                "killfeed": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/killfeedportrait.png"
+                            }
+                        },
+                        "stats": {
+                            "score": 6581,
+                            "kills": 22,
+                            "deaths": 17,
+                            "assists": 5,
+                            "bodyshots": 73,
+                            "headshots": 21,
+                            "legshots": 9
+                        },
+                        "economy": {
+                            "spent": {
+                                "overall": 59350,
+                                "average": 2697.7273
+                            },
+                            "loadout_value": {
+                                "overall": 76750,
+                                "average": 3488.6365
+                            }
+                        },
+                        "damage_made": 4236,
+                        "damage_received": 2992
+                    },
+                    {
+                        "puuid": "12f7e3eb-f0d0-5dd1-b74c-074432522b0f",
+                        "name": "SH4D0",
+                        "tag": "AIM",
+                        "team": "Blue",
+                        "level": 837,
+                        "character": "Neon",
+                        "currenttier": 26,
+                        "currenttier_patched": "Immortal 3",
+                        "player_card": "7cf06550-432c-8840-f9c7-a6b71ee8521a",
+                        "player_title": "bf097526-4503-6b17-2859-49a67bde66d2",
+                        "party_id": "e6d10aea-ba7a-4604-a657-32fdf007b914",
+                        "session_playtime": {
+                            "minutes": 442,
+                            "seconds": 26520,
+                            "milliseconds": 26520000
+                        },
+                        "behavior": {
+                            "afk_rounds": 0.0,
+                            "friendly_fire": {
+                                "incoming": 0.0,
+                                "outgoing": 0.0
+                            },
+                            "rounds_in_spawn": 0.0
+                        },
+                        "platform": {
+                            "type": "pc",
+                            "os": {
+                                "name": "Windows",
+                                "version": "10.0.19045.1.256.64bit"
+                            }
+                        },
+                        "ability_casts": {
+                            "x_cast": 2,
+                            "e_cast": 22,
+                            "q_cast": 1,
+                            "c_cast": 5
+                        },
+                        "assets": {
+                            "card": {
+                                "small": "https://media.valorant-api.com/playercards/7cf06550-432c-8840-f9c7-a6b71ee8521a/smallart.png",
+                                "large": "https://media.valorant-api.com/playercards/7cf06550-432c-8840-f9c7-a6b71ee8521a/largeart.png",
+                                "wide": "https://media.valorant-api.com/playercards/7cf06550-432c-8840-f9c7-a6b71ee8521a/wideart.png"
+                            },
+                            "agent": {
+                                "small": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/displayicon.png",
+                                "bust": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/fullportrait.png",
+                                "full": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/fullportrait.png",
+                                "killfeed": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/killfeedportrait.png"
+                            }
+                        },
+                        "stats": {
+                            "score": 5408,
+                            "kills": 20,
+                            "deaths": 18,
+                            "assists": 1,
+                            "bodyshots": 42,
+                            "headshots": 12,
+                            "legshots": 2
+                        },
+                        "economy": {
+                            "spent": {
+                                "overall": 53100,
+                                "average": 2413.6365
+                            },
+                            "loadout_value": {
+                                "overall": 85300,
+                                "average": 3877.2727
+                            }
+                        },
+                        "damage_made": 3439,
+                        "damage_received": 3036
                     },
                     {
                         "puuid": "d307e222-b3b5-540d-9693-7dea3dad4b16",
@@ -95348,81 +95275,6 @@
                         },
                         "damage_made": 2049,
                         "damage_received": 3578
-                    }
-                ],
-                "red": [
-                    {
-                        "puuid": "11df2455-10f8-57ca-b996-c71f912bf551",
-                        "name": "VASQUEZ",
-                        "tag": "0000",
-                        "team": "Red",
-                        "level": 652,
-                        "character": "Clove",
-                        "currenttier": 27,
-                        "currenttier_patched": "Radiant",
-                        "player_card": "9fb348bc-41a0-91ad-8a3e-818035c4e561",
-                        "player_title": "1b4e3bf6-4850-3d9b-a02e-8182caf29b76",
-                        "party_id": "0fed648a-8318-4d0d-9172-7187b77481f3",
-                        "session_playtime": {
-                            "minutes": 148,
-                            "seconds": 8880,
-                            "milliseconds": 8880000
-                        },
-                        "behavior": {
-                            "afk_rounds": 0.0,
-                            "friendly_fire": {
-                                "incoming": 0.0,
-                                "outgoing": 0.0
-                            },
-                            "rounds_in_spawn": 0.0
-                        },
-                        "platform": {
-                            "type": "pc",
-                            "os": {
-                                "name": "Windows",
-                                "version": "10.0.26300.1.256.64bit"
-                            }
-                        },
-                        "ability_casts": {
-                            "x_cast": 4,
-                            "e_cast": 38,
-                            "q_cast": 0,
-                            "c_cast": 7
-                        },
-                        "assets": {
-                            "card": {
-                                "small": "https://media.valorant-api.com/playercards/9fb348bc-41a0-91ad-8a3e-818035c4e561/smallart.png",
-                                "large": "https://media.valorant-api.com/playercards/9fb348bc-41a0-91ad-8a3e-818035c4e561/largeart.png",
-                                "wide": "https://media.valorant-api.com/playercards/9fb348bc-41a0-91ad-8a3e-818035c4e561/wideart.png"
-                            },
-                            "agent": {
-                                "small": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/displayicon.png",
-                                "bust": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/fullportrait.png",
-                                "full": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/fullportrait.png",
-                                "killfeed": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/killfeedportrait.png"
-                            }
-                        },
-                        "stats": {
-                            "score": 6665,
-                            "kills": 24,
-                            "deaths": 20,
-                            "assists": 5,
-                            "bodyshots": 34,
-                            "headshots": 19,
-                            "legshots": 1
-                        },
-                        "economy": {
-                            "spent": {
-                                "overall": 68350,
-                                "average": 3106.818
-                            },
-                            "loadout_value": {
-                                "overall": 85250,
-                                "average": 3875.0
-                            }
-                        },
-                        "damage_made": 4438,
-                        "damage_received": 3813
                     },
                     {
                         "puuid": "14951e1e-7af8-5d04-8835-24bd5d6f1506",
@@ -95496,6 +95348,81 @@
                         },
                         "damage_made": 3448,
                         "damage_received": 2868
+                    }
+                ],
+                "red": [
+                    {
+                        "puuid": "bfad3e1a-1684-590f-ab7f-0e70430f7268",
+                        "name": "TURBOvieja",
+                        "tag": "0607",
+                        "team": "Red",
+                        "level": 981,
+                        "character": "Chamber",
+                        "currenttier": 26,
+                        "currenttier_patched": "Immortal 3",
+                        "player_card": "c87737f8-44bc-1b71-8424-c18d9cd6336a",
+                        "player_title": "161e5df8-477a-7669-ba0e-19884082dcd4",
+                        "party_id": "f333222d-8cf9-42c1-b432-34fb0cef43c7",
+                        "session_playtime": {
+                            "minutes": 1,
+                            "seconds": 60,
+                            "milliseconds": 60000
+                        },
+                        "behavior": {
+                            "afk_rounds": 0.0,
+                            "friendly_fire": {
+                                "incoming": 0.0,
+                                "outgoing": 0.0
+                            },
+                            "rounds_in_spawn": 0.0
+                        },
+                        "platform": {
+                            "type": "pc",
+                            "os": {
+                                "name": "Windows",
+                                "version": "10.0.26300.1.768.64bit"
+                            }
+                        },
+                        "ability_casts": {
+                            "x_cast": 0,
+                            "e_cast": 24,
+                            "q_cast": 3,
+                            "c_cast": 18
+                        },
+                        "assets": {
+                            "card": {
+                                "small": "https://media.valorant-api.com/playercards/c87737f8-44bc-1b71-8424-c18d9cd6336a/smallart.png",
+                                "large": "https://media.valorant-api.com/playercards/c87737f8-44bc-1b71-8424-c18d9cd6336a/largeart.png",
+                                "wide": "https://media.valorant-api.com/playercards/c87737f8-44bc-1b71-8424-c18d9cd6336a/wideart.png"
+                            },
+                            "agent": {
+                                "small": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/displayicon.png",
+                                "bust": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/fullportrait.png",
+                                "full": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/fullportrait.png",
+                                "killfeed": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/killfeedportrait.png"
+                            }
+                        },
+                        "stats": {
+                            "score": 2288,
+                            "kills": 8,
+                            "deaths": 14,
+                            "assists": 2,
+                            "bodyshots": 20,
+                            "headshots": 1,
+                            "legshots": 3
+                        },
+                        "economy": {
+                            "spent": {
+                                "overall": 54300,
+                                "average": 2468.182
+                            },
+                            "loadout_value": {
+                                "overall": 77500,
+                                "average": 3522.7273
+                            }
+                        },
+                        "damage_made": 1414,
+                        "damage_received": 2644
                     },
                     {
                         "puuid": "ad77ec2b-305e-50ea-9de2-e401c7857d83",
@@ -95571,21 +95498,21 @@
                         "damage_received": 1781
                     },
                     {
-                        "puuid": "bfad3e1a-1684-590f-ab7f-0e70430f7268",
-                        "name": "TURBOvieja",
-                        "tag": "0607",
+                        "puuid": "11df2455-10f8-57ca-b996-c71f912bf551",
+                        "name": "VASQUEZ",
+                        "tag": "0000",
                         "team": "Red",
-                        "level": 981,
-                        "character": "Chamber",
-                        "currenttier": 26,
-                        "currenttier_patched": "Immortal 3",
-                        "player_card": "c87737f8-44bc-1b71-8424-c18d9cd6336a",
-                        "player_title": "161e5df8-477a-7669-ba0e-19884082dcd4",
-                        "party_id": "f333222d-8cf9-42c1-b432-34fb0cef43c7",
+                        "level": 652,
+                        "character": "Clove",
+                        "currenttier": 27,
+                        "currenttier_patched": "Radiant",
+                        "player_card": "9fb348bc-41a0-91ad-8a3e-818035c4e561",
+                        "player_title": "1b4e3bf6-4850-3d9b-a02e-8182caf29b76",
+                        "party_id": "0fed648a-8318-4d0d-9172-7187b77481f3",
                         "session_playtime": {
-                            "minutes": 1,
-                            "seconds": 60,
-                            "milliseconds": 60000
+                            "minutes": 148,
+                            "seconds": 8880,
+                            "milliseconds": 8880000
                         },
                         "behavior": {
                             "afk_rounds": 0.0,
@@ -95599,49 +95526,49 @@
                             "type": "pc",
                             "os": {
                                 "name": "Windows",
-                                "version": "10.0.26300.1.768.64bit"
+                                "version": "10.0.26300.1.256.64bit"
                             }
                         },
                         "ability_casts": {
-                            "x_cast": 0,
-                            "e_cast": 24,
-                            "q_cast": 3,
-                            "c_cast": 18
+                            "x_cast": 4,
+                            "e_cast": 38,
+                            "q_cast": 0,
+                            "c_cast": 7
                         },
                         "assets": {
                             "card": {
-                                "small": "https://media.valorant-api.com/playercards/c87737f8-44bc-1b71-8424-c18d9cd6336a/smallart.png",
-                                "large": "https://media.valorant-api.com/playercards/c87737f8-44bc-1b71-8424-c18d9cd6336a/largeart.png",
-                                "wide": "https://media.valorant-api.com/playercards/c87737f8-44bc-1b71-8424-c18d9cd6336a/wideart.png"
+                                "small": "https://media.valorant-api.com/playercards/9fb348bc-41a0-91ad-8a3e-818035c4e561/smallart.png",
+                                "large": "https://media.valorant-api.com/playercards/9fb348bc-41a0-91ad-8a3e-818035c4e561/largeart.png",
+                                "wide": "https://media.valorant-api.com/playercards/9fb348bc-41a0-91ad-8a3e-818035c4e561/wideart.png"
                             },
                             "agent": {
-                                "small": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/displayicon.png",
-                                "bust": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/fullportrait.png",
-                                "full": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/fullportrait.png",
-                                "killfeed": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/killfeedportrait.png"
+                                "small": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/displayicon.png",
+                                "bust": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/fullportrait.png",
+                                "full": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/fullportrait.png",
+                                "killfeed": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/killfeedportrait.png"
                             }
                         },
                         "stats": {
-                            "score": 2288,
-                            "kills": 8,
-                            "deaths": 14,
-                            "assists": 2,
-                            "bodyshots": 20,
-                            "headshots": 1,
-                            "legshots": 3
+                            "score": 6665,
+                            "kills": 24,
+                            "deaths": 20,
+                            "assists": 5,
+                            "bodyshots": 34,
+                            "headshots": 19,
+                            "legshots": 1
                         },
                         "economy": {
                             "spent": {
-                                "overall": 54300,
-                                "average": 2468.182
+                                "overall": 68350,
+                                "average": 3106.818
                             },
                             "loadout_value": {
-                                "overall": 77500,
-                                "average": 3522.7273
+                                "overall": 85250,
+                                "average": 3875.0
                             }
                         },
-                        "damage_made": 1414,
-                        "damage_received": 2644
+                        "damage_made": 4438,
+                        "damage_received": 3813
                     },
                     {
                         "puuid": "5a101ac0-5f05-566f-89c4-17ea1162f7a2",
@@ -95715,98 +95642,23 @@
                         },
                         "damage_made": 4204,
                         "damage_received": 3139
-                    }
-                ],
-                "blue": [
-                    {
-                        "puuid": "e924166e-d827-5add-8401-e3a6d26ed376",
-                        "name": "Ro0t",
-                        "tag": "123",
-                        "team": "Blue",
-                        "level": 593,
-                        "character": "Waylay",
-                        "currenttier": 27,
-                        "currenttier_patched": "Radiant",
-                        "player_card": "c89194bd-4710-b54e-8d6c-60be6274fbb2",
-                        "player_title": "ca0895c6-412b-0f14-0fa4-5dafb9b9fb15",
-                        "party_id": "e6d10aea-ba7a-4604-a657-32fdf007b914",
-                        "session_playtime": {
-                            "minutes": 95,
-                            "seconds": 5700,
-                            "milliseconds": 5700000
-                        },
-                        "behavior": {
-                            "afk_rounds": 0.0,
-                            "friendly_fire": {
-                                "incoming": 0.0,
-                                "outgoing": 0.0
-                            },
-                            "rounds_in_spawn": 0.0
-                        },
-                        "platform": {
-                            "type": "pc",
-                            "os": {
-                                "name": "Windows",
-                                "version": "10.0.26300.1.256.64bit"
-                            }
-                        },
-                        "ability_casts": {
-                            "x_cast": 3,
-                            "e_cast": 26,
-                            "q_cast": 11,
-                            "c_cast": 11
-                        },
-                        "assets": {
-                            "card": {
-                                "small": "https://media.valorant-api.com/playercards/c89194bd-4710-b54e-8d6c-60be6274fbb2/smallart.png",
-                                "large": "https://media.valorant-api.com/playercards/c89194bd-4710-b54e-8d6c-60be6274fbb2/largeart.png",
-                                "wide": "https://media.valorant-api.com/playercards/c89194bd-4710-b54e-8d6c-60be6274fbb2/wideart.png"
-                            },
-                            "agent": {
-                                "small": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/displayicon.png",
-                                "bust": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/fullportrait.png",
-                                "full": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/fullportrait.png",
-                                "killfeed": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/killfeedportrait.png"
-                            }
-                        },
-                        "stats": {
-                            "score": 6581,
-                            "kills": 22,
-                            "deaths": 17,
-                            "assists": 5,
-                            "bodyshots": 73,
-                            "headshots": 21,
-                            "legshots": 9
-                        },
-                        "economy": {
-                            "spent": {
-                                "overall": 59350,
-                                "average": 2697.7273
-                            },
-                            "loadout_value": {
-                                "overall": 76750,
-                                "average": 3488.6365
-                            }
-                        },
-                        "damage_made": 4236,
-                        "damage_received": 2992
                     },
                     {
-                        "puuid": "12f7e3eb-f0d0-5dd1-b74c-074432522b0f",
-                        "name": "SH4D0",
-                        "tag": "AIM",
-                        "team": "Blue",
-                        "level": 837,
+                        "puuid": "14951e1e-7af8-5d04-8835-24bd5d6f1506",
+                        "name": "Int",
+                        "tag": "1000",
+                        "team": "Red",
+                        "level": 412,
                         "character": "Neon",
                         "currenttier": 26,
                         "currenttier_patched": "Immortal 3",
-                        "player_card": "7cf06550-432c-8840-f9c7-a6b71ee8521a",
-                        "player_title": "bf097526-4503-6b17-2859-49a67bde66d2",
-                        "party_id": "e6d10aea-ba7a-4604-a657-32fdf007b914",
+                        "player_card": "4b422609-484a-ea0f-5a97-7d9695f68a4a",
+                        "player_title": "189f8454-45f8-0a74-4b25-77aae468ac02",
+                        "party_id": "0fed648a-8318-4d0d-9172-7187b77481f3",
                         "session_playtime": {
-                            "minutes": 442,
-                            "seconds": 26520,
-                            "milliseconds": 26520000
+                            "minutes": 180,
+                            "seconds": 10800,
+                            "milliseconds": 10800000
                         },
                         "behavior": {
                             "afk_rounds": 0.0,
@@ -95820,20 +95672,20 @@
                             "type": "pc",
                             "os": {
                                 "name": "Windows",
-                                "version": "10.0.19045.1.256.64bit"
+                                "version": "10.0.26300.1.768.64bit"
                             }
                         },
                         "ability_casts": {
-                            "x_cast": 2,
+                            "x_cast": 1,
                             "e_cast": 22,
-                            "q_cast": 1,
-                            "c_cast": 5
+                            "q_cast": 9,
+                            "c_cast": 4
                         },
                         "assets": {
                             "card": {
-                                "small": "https://media.valorant-api.com/playercards/7cf06550-432c-8840-f9c7-a6b71ee8521a/smallart.png",
-                                "large": "https://media.valorant-api.com/playercards/7cf06550-432c-8840-f9c7-a6b71ee8521a/largeart.png",
-                                "wide": "https://media.valorant-api.com/playercards/7cf06550-432c-8840-f9c7-a6b71ee8521a/wideart.png"
+                                "small": "https://media.valorant-api.com/playercards/4b422609-484a-ea0f-5a97-7d9695f68a4a/smallart.png",
+                                "large": "https://media.valorant-api.com/playercards/4b422609-484a-ea0f-5a97-7d9695f68a4a/largeart.png",
+                                "wide": "https://media.valorant-api.com/playercards/4b422609-484a-ea0f-5a97-7d9695f68a4a/wideart.png"
                             },
                             "agent": {
                                 "small": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/displayicon.png",
@@ -95843,27 +95695,29 @@
                             }
                         },
                         "stats": {
-                            "score": 5408,
-                            "kills": 20,
-                            "deaths": 18,
-                            "assists": 1,
-                            "bodyshots": 42,
+                            "score": 5404,
+                            "kills": 21,
+                            "deaths": 15,
+                            "assists": 2,
+                            "bodyshots": 32,
                             "headshots": 12,
                             "legshots": 2
                         },
                         "economy": {
                             "spent": {
-                                "overall": 53100,
-                                "average": 2413.6365
+                                "overall": 53000,
+                                "average": 2409.0908
                             },
                             "loadout_value": {
-                                "overall": 85300,
-                                "average": 3877.2727
+                                "overall": 98800,
+                                "average": 4490.909
                             }
                         },
-                        "damage_made": 3439,
-                        "damage_received": 3036
-                    },
+                        "damage_made": 3448,
+                        "damage_received": 2868
+                    }
+                ],
+                "blue": [
                     {
                         "puuid": "f03c2e4c-eaff-5831-a970-1617e56a5321",
                         "name": "\u0421\u0435\u0440\u0435\u0433\u0430 \u041c\u0430\u0439\u043e\u043d\u0435\u0437\u0438\u0441",
@@ -96009,6 +95863,152 @@
                         },
                         "damage_made": 1952,
                         "damage_received": 2911
+                    },
+                    {
+                        "puuid": "e924166e-d827-5add-8401-e3a6d26ed376",
+                        "name": "Ro0t",
+                        "tag": "123",
+                        "team": "Blue",
+                        "level": 593,
+                        "character": "Waylay",
+                        "currenttier": 27,
+                        "currenttier_patched": "Radiant",
+                        "player_card": "c89194bd-4710-b54e-8d6c-60be6274fbb2",
+                        "player_title": "ca0895c6-412b-0f14-0fa4-5dafb9b9fb15",
+                        "party_id": "e6d10aea-ba7a-4604-a657-32fdf007b914",
+                        "session_playtime": {
+                            "minutes": 95,
+                            "seconds": 5700,
+                            "milliseconds": 5700000
+                        },
+                        "behavior": {
+                            "afk_rounds": 0.0,
+                            "friendly_fire": {
+                                "incoming": 0.0,
+                                "outgoing": 0.0
+                            },
+                            "rounds_in_spawn": 0.0
+                        },
+                        "platform": {
+                            "type": "pc",
+                            "os": {
+                                "name": "Windows",
+                                "version": "10.0.26300.1.256.64bit"
+                            }
+                        },
+                        "ability_casts": {
+                            "x_cast": 3,
+                            "e_cast": 26,
+                            "q_cast": 11,
+                            "c_cast": 11
+                        },
+                        "assets": {
+                            "card": {
+                                "small": "https://media.valorant-api.com/playercards/c89194bd-4710-b54e-8d6c-60be6274fbb2/smallart.png",
+                                "large": "https://media.valorant-api.com/playercards/c89194bd-4710-b54e-8d6c-60be6274fbb2/largeart.png",
+                                "wide": "https://media.valorant-api.com/playercards/c89194bd-4710-b54e-8d6c-60be6274fbb2/wideart.png"
+                            },
+                            "agent": {
+                                "small": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/displayicon.png",
+                                "bust": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/fullportrait.png",
+                                "full": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/fullportrait.png",
+                                "killfeed": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/killfeedportrait.png"
+                            }
+                        },
+                        "stats": {
+                            "score": 6581,
+                            "kills": 22,
+                            "deaths": 17,
+                            "assists": 5,
+                            "bodyshots": 73,
+                            "headshots": 21,
+                            "legshots": 9
+                        },
+                        "economy": {
+                            "spent": {
+                                "overall": 59350,
+                                "average": 2697.7273
+                            },
+                            "loadout_value": {
+                                "overall": 76750,
+                                "average": 3488.6365
+                            }
+                        },
+                        "damage_made": 4236,
+                        "damage_received": 2992
+                    },
+                    {
+                        "puuid": "12f7e3eb-f0d0-5dd1-b74c-074432522b0f",
+                        "name": "SH4D0",
+                        "tag": "AIM",
+                        "team": "Blue",
+                        "level": 837,
+                        "character": "Neon",
+                        "currenttier": 26,
+                        "currenttier_patched": "Immortal 3",
+                        "player_card": "7cf06550-432c-8840-f9c7-a6b71ee8521a",
+                        "player_title": "bf097526-4503-6b17-2859-49a67bde66d2",
+                        "party_id": "e6d10aea-ba7a-4604-a657-32fdf007b914",
+                        "session_playtime": {
+                            "minutes": 442,
+                            "seconds": 26520,
+                            "milliseconds": 26520000
+                        },
+                        "behavior": {
+                            "afk_rounds": 0.0,
+                            "friendly_fire": {
+                                "incoming": 0.0,
+                                "outgoing": 0.0
+                            },
+                            "rounds_in_spawn": 0.0
+                        },
+                        "platform": {
+                            "type": "pc",
+                            "os": {
+                                "name": "Windows",
+                                "version": "10.0.19045.1.256.64bit"
+                            }
+                        },
+                        "ability_casts": {
+                            "x_cast": 2,
+                            "e_cast": 22,
+                            "q_cast": 1,
+                            "c_cast": 5
+                        },
+                        "assets": {
+                            "card": {
+                                "small": "https://media.valorant-api.com/playercards/7cf06550-432c-8840-f9c7-a6b71ee8521a/smallart.png",
+                                "large": "https://media.valorant-api.com/playercards/7cf06550-432c-8840-f9c7-a6b71ee8521a/largeart.png",
+                                "wide": "https://media.valorant-api.com/playercards/7cf06550-432c-8840-f9c7-a6b71ee8521a/wideart.png"
+                            },
+                            "agent": {
+                                "small": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/displayicon.png",
+                                "bust": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/fullportrait.png",
+                                "full": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/fullportrait.png",
+                                "killfeed": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/killfeedportrait.png"
+                            }
+                        },
+                        "stats": {
+                            "score": 5408,
+                            "kills": 20,
+                            "deaths": 18,
+                            "assists": 1,
+                            "bodyshots": 42,
+                            "headshots": 12,
+                            "legshots": 2
+                        },
+                        "economy": {
+                            "spent": {
+                                "overall": 53100,
+                                "average": 2413.6365
+                            },
+                            "loadout_value": {
+                                "overall": 85300,
+                                "average": 3877.2727
+                            }
+                        },
+                        "damage_made": 3439,
+                        "damage_received": 3036
                     },
                     {
                         "puuid": "d307e222-b3b5-540d-9693-7dea3dad4b16",
