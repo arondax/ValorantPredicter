@@ -8558,11 +8558,16 @@
             "region": "eu"
         },
         {
+            "nombre": "K\u00e2i Ru",
+            "tag": "nstop",
+            "region": "eu"
+        },
+        {
             "nombre": "MIBR ASPAS",
             "tag": "0009",
             "region": "eu",
             "activo": true,
-            "desde": "2026-12-08",
+            "desde": "2026-12-09",
             "origen": "amigo_recurrente"
         },
         {
@@ -8570,7 +8575,7 @@
             "tag": "FRIO",
             "region": "eu",
             "activo": true,
-            "desde": "2026-12-08",
+            "desde": "2026-12-09",
             "origen": "amigo_recurrente"
         },
         {
@@ -8578,7 +8583,7 @@
             "tag": "pprzi",
             "region": "eu",
             "activo": true,
-            "desde": "2026-12-08",
+            "desde": "2026-12-09",
             "origen": "amigo_recurrente"
         },
         {
@@ -8586,7 +8591,7 @@
             "tag": "9197",
             "region": "eu",
             "activo": true,
-            "desde": "2026-12-08",
+            "desde": "2026-12-09",
             "origen": "amigo_recurrente"
         },
         {
@@ -8594,7 +8599,7 @@
             "tag": "8675",
             "region": "eu",
             "activo": true,
-            "desde": "2026-12-08",
+            "desde": "2026-12-09",
             "origen": "amigo_recurrente"
         },
         {
@@ -8602,7 +8607,7 @@
             "tag": "1TAP",
             "region": "eu",
             "activo": true,
-            "desde": "2026-12-08",
+            "desde": "2026-12-09",
             "origen": "amigo_recurrente"
         },
         {
@@ -8610,7 +8615,7 @@
             "tag": "5588",
             "region": "eu",
             "activo": true,
-            "desde": "2026-12-08",
+            "desde": "2026-12-09",
             "origen": "amigo_recurrente"
         },
         {
@@ -8618,7 +8623,7 @@
             "tag": "1111",
             "region": "eu",
             "activo": true,
-            "desde": "2026-12-08",
+            "desde": "2026-12-09",
             "origen": "amigo_recurrente"
         },
         {
@@ -8626,7 +8631,7 @@
             "tag": "NINJA",
             "region": "eu",
             "activo": true,
-            "desde": "2026-12-08",
+            "desde": "2026-12-09",
             "origen": "amigo_recurrente"
         }
     ]

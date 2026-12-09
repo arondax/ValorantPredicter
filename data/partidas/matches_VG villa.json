@@ -611,8 +611,8 @@
                     },
                     {
                         "puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                        "name": "tchouka\u00efrugueux",
-                        "tag": "4949",
+                        "name": "ego",
+                        "tag": "11010",
                         "team": "Blue",
                         "level": 203,
                         "character": "Jett",
@@ -1345,8 +1345,8 @@
                     },
                     {
                         "puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                        "name": "tchouka\u00efrugueux",
-                        "tag": "4949",
+                        "name": "ego",
+                        "tag": "11010",
                         "team": "Blue",
                         "level": 203,
                         "character": "Jett",
@@ -1578,7 +1578,7 @@
                             },
                             {
                                 "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                "player_display_name": "tchouka\u00efrugueux#4949",
+                                "player_display_name": "ego#11010",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 10628,
@@ -1751,7 +1751,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 10313,
@@ -2081,7 +2081,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 10357,
@@ -2175,7 +2175,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 10272,
@@ -2358,7 +2358,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [],
                             "damage": 0,
@@ -2414,7 +2414,7 @@
                                 },
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 1,
@@ -2434,7 +2434,7 @@
                                     "killer_display_name": "IMissVodkaa#KSS",
                                     "killer_team": "Red",
                                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                                    "victim_display_name": "ego#11010",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 9656,
@@ -2654,7 +2654,7 @@
                                 },
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -2749,7 +2749,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 10979,
@@ -2910,7 +2910,7 @@
                             },
                             {
                                 "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                "player_display_name": "tchouka\u00efrugueux#4949",
+                                "player_display_name": "ego#11010",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 6142,
@@ -3060,7 +3060,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -3268,7 +3268,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8278,
@@ -3374,7 +3374,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "assistant_display_name": "tchouka\u00efrugueux#4949",
+                                            "assistant_display_name": "ego#11010",
                                             "assistant_team": "Blue"
                                         }
                                     ]
@@ -3505,7 +3505,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 10644,
@@ -3561,7 +3561,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -3806,7 +3806,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9565,
@@ -3900,7 +3900,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9610,
@@ -3976,7 +3976,7 @@
                                 },
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -3996,7 +3996,7 @@
                                     "killer_display_name": "SEKSEF#ADHD",
                                     "killer_team": "Red",
                                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                                    "victim_display_name": "ego#11010",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 8765,
@@ -4148,7 +4148,7 @@
                             },
                             {
                                 "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                "player_display_name": "tchouka\u00efrugueux#4949",
+                                "player_display_name": "ego#11010",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 8325,
@@ -4287,7 +4287,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8256,
@@ -4378,7 +4378,7 @@
                                 },
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -4444,7 +4444,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8194,
@@ -4482,7 +4482,7 @@
                                     "killer_display_name": "AxelBlaze#9999",
                                     "killer_team": "Red",
                                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                                    "victim_display_name": "ego#11010",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 7748,
@@ -4579,7 +4579,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -4776,7 +4776,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8325,
@@ -4880,7 +4880,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [],
                             "damage": 0,
@@ -5003,7 +5003,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8415,
@@ -5278,7 +5278,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6914,
@@ -5418,7 +5418,7 @@
                             },
                             {
                                 "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                "player_display_name": "tchouka\u00efrugueux#4949",
+                                "player_display_name": "ego#11010",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 10955,
@@ -5546,7 +5546,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9535,
@@ -5625,7 +5625,7 @@
                                 },
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -5681,7 +5681,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9657,
@@ -5709,7 +5709,7 @@
                                     "killer_display_name": "AxelBlaze#9999",
                                     "killer_team": "Red",
                                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                                    "victim_display_name": "ego#11010",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 9653,
@@ -5811,7 +5811,7 @@
                                 },
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -5906,7 +5906,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 10422,
@@ -6006,7 +6006,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9344,
@@ -6224,7 +6224,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7889,
@@ -6328,7 +6328,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9585,
@@ -6390,7 +6390,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -6960,7 +6960,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7548,
@@ -7298,7 +7298,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -7329,7 +7329,7 @@
                                     "kill_time_in_round": 8750,
                                     "kill_time_in_match": 424118,
                                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                                    "killer_display_name": "ego#11010",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9b9161d8-a43f-5f2b-aec0-b8eb0a224a55",
                                     "victim_display_name": "IMissVodkaa#KSS",
@@ -7408,7 +7408,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8532,
@@ -7753,7 +7753,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 4,
                                     "headshots": 0,
@@ -7773,7 +7773,7 @@
                                     "killer_display_name": "SEKSEF#ADHD",
                                     "killer_team": "Red",
                                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                                    "victim_display_name": "ego#11010",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 7640,
@@ -8003,7 +8003,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5182,
@@ -8273,7 +8273,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 4949,
@@ -8377,7 +8377,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5168,
@@ -8523,7 +8523,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5815,
@@ -8545,7 +8545,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "assistant_display_name": "tchouka\u00efrugueux#4949",
+                                            "assistant_display_name": "ego#11010",
                                             "assistant_team": "Blue"
                                         }
                                     ]
@@ -8593,7 +8593,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6224,
@@ -8649,7 +8649,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -8772,7 +8772,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5440,
@@ -8927,7 +8927,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -9113,7 +9113,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 0,
                                     "headshots": 0,
@@ -9165,7 +9165,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -9194,7 +9194,7 @@
                                     "killer_display_name": "Chocolat1ne#EUW",
                                     "killer_team": "Red",
                                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                                    "victim_display_name": "ego#11010",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 7915,
@@ -9471,7 +9471,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -9493,7 +9493,7 @@
                                     "kill_time_in_round": 6664,
                                     "kill_time_in_match": 563223,
                                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                                    "killer_display_name": "ego#11010",
                                     "killer_team": "Blue",
                                     "victim_puuid": "416a6cc8-c58e-5db8-9ae8-473616098490",
                                     "victim_display_name": "SEKSEF#ADHD",
@@ -9562,7 +9562,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5323,
@@ -9633,7 +9633,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 0,
                                     "headshots": 0,
@@ -9770,7 +9770,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6578,
@@ -10700,7 +10700,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [],
                             "damage": 0,
@@ -10747,7 +10747,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -10776,7 +10776,7 @@
                                     "killer_display_name": "IMissVodkaa#KSS",
                                     "killer_team": "Red",
                                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                                    "victim_display_name": "ego#11010",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 6358,
@@ -10929,7 +10929,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -11218,7 +11218,7 @@
                             },
                             {
                                 "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                "player_display_name": "tchouka\u00efrugueux#4949",
+                                "player_display_name": "ego#11010",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 10014,
@@ -11282,7 +11282,7 @@
                             },
                             {
                                 "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                "player_display_name": "tchouka\u00efrugueux#4949",
+                                "player_display_name": "ego#11010",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 4940,
@@ -11401,7 +11401,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 10014,
@@ -11485,7 +11485,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9235,
@@ -11560,7 +11560,7 @@
                                 },
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -11612,7 +11612,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -11777,7 +11777,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 10014,
@@ -11861,7 +11861,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 10348,
@@ -11978,7 +11978,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -12000,7 +12000,7 @@
                                     "kill_time_in_round": 43756,
                                     "kill_time_in_match": 801047,
                                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                                    "killer_display_name": "ego#11010",
                                     "killer_team": "Blue",
                                     "victim_puuid": "8359cee7-824e-53c7-a3e3-4c771632bd9b",
                                     "victim_display_name": "AxelBlaze#9999",
@@ -12049,7 +12049,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9654,
@@ -12196,7 +12196,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 10838,
@@ -12603,7 +12603,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7311,
@@ -12703,7 +12703,7 @@
                                 },
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -12778,7 +12778,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7882,
@@ -13002,7 +13002,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [],
                             "damage": 0,
@@ -13091,7 +13091,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 2,
                                     "headshots": 1,
@@ -13111,7 +13111,7 @@
                                     "killer_display_name": "uso#1997",
                                     "killer_team": "Red",
                                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                                    "victim_display_name": "ego#11010",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 8707,
@@ -13299,7 +13299,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7423,
@@ -13446,7 +13446,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9432,
@@ -13816,7 +13816,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -13845,7 +13845,7 @@
                                     "killer_display_name": "Chocolat1ne#EUW",
                                     "killer_team": "Red",
                                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                                    "victim_display_name": "ego#11010",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 5208,
@@ -14361,7 +14361,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -14383,7 +14383,7 @@
                                     "kill_time_in_round": 12158,
                                     "kill_time_in_match": 940885,
                                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                                    "killer_display_name": "ego#11010",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9b9161d8-a43f-5f2b-aec0-b8eb0a224a55",
                                     "victim_display_name": "IMissVodkaa#KSS",
@@ -14452,7 +14452,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5254,
@@ -14533,7 +14533,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -15407,7 +15407,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -15429,7 +15429,7 @@
                                     "kill_time_in_round": 5303,
                                     "kill_time_in_match": 1070368,
                                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                                    "killer_display_name": "ego#11010",
                                     "killer_team": "Blue",
                                     "victim_puuid": "a14eb7e6-2740-5133-a84c-8b90fe1f5db5",
                                     "victim_display_name": "uso#1997",
@@ -15498,7 +15498,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6595,
@@ -15575,7 +15575,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -15604,7 +15604,7 @@
                                     "killer_display_name": "IMissVodkaa#KSS",
                                     "killer_team": "Red",
                                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                                    "victim_display_name": "ego#11010",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 6498,
@@ -16013,7 +16013,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9318,
@@ -16139,7 +16139,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8984,
@@ -16199,7 +16199,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9355,
@@ -16378,7 +16378,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6167,
@@ -16492,7 +16492,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -16523,7 +16523,7 @@
                                     "kill_time_in_round": 38875,
                                     "kill_time_in_match": 1219308,
                                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                                    "killer_display_name": "ego#11010",
                                     "killer_team": "Blue",
                                     "victim_puuid": "e21daadf-5574-584c-839a-2e452cb9df41",
                                     "victim_display_name": "Chocolat1ne#EUW",
@@ -16582,7 +16582,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8908,
@@ -16607,7 +16607,7 @@
                                     "kill_time_in_round": 39161,
                                     "kill_time_in_match": 1219594,
                                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                                    "killer_display_name": "ego#11010",
                                     "killer_team": "Blue",
                                     "victim_puuid": "a14eb7e6-2740-5133-a84c-8b90fe1f5db5",
                                     "victim_display_name": "uso#1997",
@@ -16666,7 +16666,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8908,
@@ -16787,7 +16787,7 @@
                                 },
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -16873,7 +16873,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6339,
@@ -17495,7 +17495,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "assistant_display_name": "tchouka\u00efrugueux#4949",
+                                            "assistant_display_name": "ego#11010",
                                             "assistant_team": "Blue"
                                         }
                                     ]
@@ -17679,7 +17679,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -17736,7 +17736,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -17765,7 +17765,7 @@
                                     "killer_display_name": "IMissVodkaa#KSS",
                                     "killer_team": "Red",
                                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                                    "victim_display_name": "ego#11010",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 7541,
@@ -18192,7 +18192,7 @@
                             },
                             {
                                 "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                "player_display_name": "tchouka\u00efrugueux#4949",
+                                "player_display_name": "ego#11010",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 10302,
@@ -18320,7 +18320,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 10357,
@@ -18399,7 +18399,7 @@
                                 },
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -18428,7 +18428,7 @@
                                     "killer_display_name": "AxelBlaze#9999",
                                     "killer_team": "Red",
                                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                                    "victim_display_name": "ego#11010",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 10246,
@@ -18679,7 +18679,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "assistant_display_name": "tchouka\u00efrugueux#4949",
+                                            "assistant_display_name": "ego#11010",
                                             "assistant_team": "Blue"
                                         },
                                         {
@@ -18766,7 +18766,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -18797,7 +18797,7 @@
                                     "kill_time_in_round": 23095,
                                     "kill_time_in_match": 1357747,
                                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                                    "killer_display_name": "ego#11010",
                                     "killer_team": "Blue",
                                     "victim_puuid": "e21daadf-5574-584c-839a-2e452cb9df41",
                                     "victim_display_name": "Chocolat1ne#EUW",
@@ -18846,7 +18846,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 4642,
@@ -19055,7 +19055,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6109,
@@ -19202,7 +19202,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6461,
@@ -19364,7 +19364,7 @@
                             },
                             {
                                 "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                "player_display_name": "tchouka\u00efrugueux#4949",
+                                "player_display_name": "ego#11010",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 6319,
@@ -19459,7 +19459,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -19488,7 +19488,7 @@
                                     "killer_display_name": "AxelBlaze#9999",
                                     "killer_team": "Red",
                                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                                    "victim_display_name": "ego#11010",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 7784,
@@ -19748,7 +19748,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 10165,
@@ -19832,7 +19832,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8508,
@@ -19930,7 +19930,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -19961,7 +19961,7 @@
                                     "kill_time_in_round": 12135,
                                     "kill_time_in_match": 1471446,
                                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                                    "killer_display_name": "ego#11010",
                                     "killer_team": "Blue",
                                     "victim_puuid": "9b9161d8-a43f-5f2b-aec0-b8eb0a224a55",
                                     "victim_display_name": "IMissVodkaa#KSS",
@@ -20030,7 +20030,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8454,
@@ -20075,7 +20075,7 @@
                                     "kill_time_in_round": 20327,
                                     "kill_time_in_match": 1479638,
                                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                                    "killer_display_name": "ego#11010",
                                     "killer_team": "Blue",
                                     "victim_puuid": "416a6cc8-c58e-5db8-9ae8-473616098490",
                                     "victim_display_name": "SEKSEF#ADHD",
@@ -20144,7 +20144,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9861,
@@ -20221,7 +20221,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -20677,7 +20677,7 @@
                                 },
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 0,
                                     "headshots": 2,
@@ -20763,7 +20763,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6574,
@@ -20857,7 +20857,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8624,
@@ -20901,7 +20901,7 @@
                                     "killer_display_name": "Chocolat1ne#EUW",
                                     "killer_team": "Red",
                                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                                    "victim_display_name": "ego#11010",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 8614,
@@ -21093,7 +21093,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9456,
@@ -21261,7 +21261,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -21507,7 +21507,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5065,
@@ -22142,7 +22142,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -22164,7 +22164,7 @@
                                     "kill_time_in_round": 35141,
                                     "kill_time_in_match": 1693311,
                                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                                    "killer_display_name": "ego#11010",
                                     "killer_team": "Blue",
                                     "victim_puuid": "e21daadf-5574-584c-839a-2e452cb9df41",
                                     "victim_display_name": "Chocolat1ne#EUW",
@@ -22223,7 +22223,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5301,
@@ -22380,7 +22380,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5432,
@@ -22650,7 +22650,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -22670,7 +22670,7 @@
                                     "killer_display_name": "SEKSEF#ADHD",
                                     "killer_team": "Red",
                                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                                    "victim_display_name": "ego#11010",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 6103,
@@ -23253,7 +23253,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 4403,
@@ -23329,7 +23329,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -23395,7 +23395,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 3,
                                     "headshots": 1,
@@ -23424,7 +23424,7 @@
                                     "killer_display_name": "IMissVodkaa#KSS",
                                     "killer_team": "Red",
                                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                                    "victim_display_name": "ego#11010",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 10060,
@@ -23794,7 +23794,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5668,
@@ -23998,7 +23998,7 @@
                             },
                             {
                                 "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                "player_display_name": "tchouka\u00efrugueux#4949",
+                                "player_display_name": "ego#11010",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 9771,
@@ -24136,7 +24136,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 10000,
@@ -24210,7 +24210,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9965,
@@ -24441,7 +24441,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7791,
@@ -24549,7 +24549,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -24571,7 +24571,7 @@
                                     "kill_time_in_round": 12029,
                                     "kill_time_in_match": 1943391,
                                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                                    "killer_display_name": "ego#11010",
                                     "killer_team": "Blue",
                                     "victim_puuid": "a14eb7e6-2740-5133-a84c-8b90fe1f5db5",
                                     "victim_display_name": "uso#1997",
@@ -24630,7 +24630,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7006,
@@ -24763,7 +24763,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -24891,7 +24891,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5767,
@@ -25073,7 +25073,7 @@
                             },
                             {
                                 "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                "player_display_name": "tchouka\u00efrugueux#4949",
+                                "player_display_name": "ego#11010",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 9653,
@@ -25263,7 +25263,7 @@
                                 },
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -25348,7 +25348,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9639,
@@ -25448,7 +25448,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9198,
@@ -25502,7 +25502,7 @@
                                     "killer_display_name": "Chocolat1ne#EUW",
                                     "killer_team": "Red",
                                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                                    "victim_display_name": "ego#11010",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 9485,
@@ -25791,7 +25791,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9529,
@@ -25873,7 +25873,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -25904,7 +25904,7 @@
                                     "kill_time_in_round": 28726,
                                     "kill_time_in_match": 2025869,
                                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                                    "killer_display_name": "ego#11010",
                                     "killer_team": "Blue",
                                     "victim_puuid": "416a6cc8-c58e-5db8-9ae8-473616098490",
                                     "victim_display_name": "SEKSEF#ADHD",
@@ -25943,7 +25943,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9301,
@@ -25978,7 +25978,7 @@
                                     "kill_time_in_round": 29712,
                                     "kill_time_in_match": 2026855,
                                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                                    "killer_display_name": "ego#11010",
                                     "killer_team": "Blue",
                                     "victim_puuid": "8359cee7-824e-53c7-a3e3-4c771632bd9b",
                                     "victim_display_name": "AxelBlaze#9999",
@@ -26007,7 +26007,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9486,
@@ -26078,7 +26078,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "receiver_display_name": "tchouka\u00efrugueux#4949",
+                                    "receiver_display_name": "ego#11010",
                                     "receiver_team": "Blue",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -26204,7 +26204,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9646,
@@ -26404,7 +26404,7 @@
                             },
                             {
                                 "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                "player_display_name": "tchouka\u00efrugueux#4949",
+                                "player_display_name": "ego#11010",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 10045,
@@ -26535,7 +26535,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9454,
@@ -26670,7 +26670,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6623,
@@ -26887,7 +26887,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5179,
@@ -26961,7 +26961,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6322,
@@ -27025,7 +27025,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 10521,
@@ -27077,7 +27077,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -27108,7 +27108,7 @@
                                     "kill_time_in_round": 45790,
                                     "kill_time_in_match": 2121756,
                                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                                    "killer_display_name": "ego#11010",
                                     "killer_team": "Blue",
                                     "victim_puuid": "a14eb7e6-2740-5133-a84c-8b90fe1f5db5",
                                     "victim_display_name": "uso#1997",
@@ -27157,7 +27157,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6253,
@@ -27182,7 +27182,7 @@
                                     "kill_time_in_round": 123822,
                                     "kill_time_in_match": 2199788,
                                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                                    "killer_display_name": "ego#11010",
                                     "killer_team": "Blue",
                                     "victim_puuid": "8359cee7-824e-53c7-a3e3-4c771632bd9b",
                                     "victim_display_name": "AxelBlaze#9999",
@@ -27201,7 +27201,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9470,
@@ -27347,7 +27347,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6264,
@@ -27510,7 +27510,7 @@
                                         },
                                         {
                                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                                            "player_display_name": "tchouka\u00efrugueux#4949",
+                                            "player_display_name": "ego#11010",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 4904,
@@ -27740,7 +27740,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 10979,
@@ -27856,7 +27856,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 10357,
@@ -27951,7 +27951,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 10313,
@@ -28046,7 +28046,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 10272,
@@ -28085,7 +28085,7 @@
                     "killer_display_name": "IMissVodkaa#KSS",
                     "killer_team": "Red",
                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                    "victim_display_name": "ego#11010",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 9656,
@@ -28352,7 +28352,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8278,
@@ -28467,7 +28467,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9565,
@@ -28572,7 +28572,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 10644,
@@ -28657,7 +28657,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9610,
@@ -28692,7 +28692,7 @@
                     "killer_display_name": "SEKSEF#ADHD",
                     "killer_team": "Red",
                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                    "victim_display_name": "ego#11010",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 8765,
@@ -28831,7 +28831,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "assistant_display_name": "tchouka\u00efrugueux#4949",
+                            "assistant_display_name": "ego#11010",
                             "assistant_team": "Blue"
                         }
                     ]
@@ -28910,7 +28910,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6914,
@@ -29025,7 +29025,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8256,
@@ -29131,7 +29131,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8415,
@@ -29222,7 +29222,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8194,
@@ -29307,7 +29307,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8325,
@@ -29342,7 +29342,7 @@
                     "killer_display_name": "AxelBlaze#9999",
                     "killer_team": "Red",
                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                    "victim_display_name": "ego#11010",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 7748,
@@ -29544,7 +29544,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7889,
@@ -29649,7 +29649,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 10422,
@@ -29760,7 +29760,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9585,
@@ -29851,7 +29851,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9344,
@@ -29926,7 +29926,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9535,
@@ -29991,7 +29991,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9657,
@@ -30020,7 +30020,7 @@
                     "killer_display_name": "AxelBlaze#9999",
                     "killer_team": "Red",
                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                    "victim_display_name": "ego#11010",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 9653,
@@ -30123,7 +30123,7 @@
                     "kill_time_in_match": 424118,
                     "round": 4,
                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                    "killer_display_name": "ego#11010",
                     "killer_team": "Blue",
                     "victim_puuid": "9b9161d8-a43f-5f2b-aec0-b8eb0a224a55",
                     "victim_display_name": "IMissVodkaa#KSS",
@@ -30202,7 +30202,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8532,
@@ -30307,7 +30307,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7548,
@@ -30346,7 +30346,7 @@
                     "killer_display_name": "SEKSEF#ADHD",
                     "killer_team": "Red",
                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                    "victim_display_name": "ego#11010",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 7640,
@@ -30777,7 +30777,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5182,
@@ -30892,7 +30892,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 4949,
@@ -30997,7 +30997,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5168,
@@ -31082,7 +31082,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5440,
@@ -31167,7 +31167,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5815,
@@ -31189,7 +31189,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "assistant_display_name": "tchouka\u00efrugueux#4949",
+                            "assistant_display_name": "ego#11010",
                             "assistant_team": "Blue"
                         }
                     ]
@@ -31238,7 +31238,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6224,
@@ -31264,7 +31264,7 @@
                     "kill_time_in_match": 563223,
                     "round": 6,
                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                    "killer_display_name": "ego#11010",
                     "killer_team": "Blue",
                     "victim_puuid": "416a6cc8-c58e-5db8-9ae8-473616098490",
                     "victim_display_name": "SEKSEF#ADHD",
@@ -31333,7 +31333,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5323,
@@ -31428,7 +31428,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6578,
@@ -31467,7 +31467,7 @@
                     "killer_display_name": "Chocolat1ne#EUW",
                     "killer_team": "Red",
                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                    "victim_display_name": "ego#11010",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 7915,
@@ -31698,7 +31698,7 @@
                     "killer_display_name": "IMissVodkaa#KSS",
                     "killer_team": "Red",
                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                    "victim_display_name": "ego#11010",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 6358,
@@ -32371,7 +32371,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 10838,
@@ -32486,7 +32486,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 10014,
@@ -32591,7 +32591,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 10014,
@@ -32676,7 +32676,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 10348,
@@ -32702,7 +32702,7 @@
                     "kill_time_in_match": 801047,
                     "round": 8,
                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                    "killer_display_name": "ego#11010",
                     "killer_team": "Blue",
                     "victim_puuid": "8359cee7-824e-53c7-a3e3-4c771632bd9b",
                     "victim_display_name": "AxelBlaze#9999",
@@ -32751,7 +32751,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9654,
@@ -32826,7 +32826,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9235,
@@ -32907,7 +32907,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7311,
@@ -33012,7 +33012,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7423,
@@ -33117,7 +33117,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7882,
@@ -33202,7 +33202,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9432,
@@ -33251,7 +33251,7 @@
                     "killer_display_name": "uso#1997",
                     "killer_team": "Red",
                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                    "victim_display_name": "ego#11010",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 8707,
@@ -33394,7 +33394,7 @@
                     "kill_time_in_match": 940885,
                     "round": 10,
                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                    "killer_display_name": "ego#11010",
                     "killer_team": "Blue",
                     "victim_puuid": "9b9161d8-a43f-5f2b-aec0-b8eb0a224a55",
                     "victim_display_name": "IMissVodkaa#KSS",
@@ -33463,7 +33463,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5254,
@@ -33512,7 +33512,7 @@
                     "killer_display_name": "Chocolat1ne#EUW",
                     "killer_team": "Red",
                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                    "victim_display_name": "ego#11010",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 5208,
@@ -34046,7 +34046,7 @@
                     "kill_time_in_match": 1070368,
                     "round": 11,
                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                    "killer_display_name": "ego#11010",
                     "killer_team": "Blue",
                     "victim_puuid": "a14eb7e6-2740-5133-a84c-8b90fe1f5db5",
                     "victim_display_name": "uso#1997",
@@ -34115,7 +34115,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6595,
@@ -34160,7 +34160,7 @@
                     "killer_display_name": "IMissVodkaa#KSS",
                     "killer_team": "Red",
                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                    "victim_display_name": "ego#11010",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 6498,
@@ -34693,7 +34693,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6339,
@@ -34804,7 +34804,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6167,
@@ -34836,7 +34836,7 @@
                     "kill_time_in_match": 1219308,
                     "round": 12,
                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                    "killer_display_name": "ego#11010",
                     "killer_team": "Blue",
                     "victim_puuid": "e21daadf-5574-584c-839a-2e452cb9df41",
                     "victim_display_name": "Chocolat1ne#EUW",
@@ -34895,7 +34895,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8908,
@@ -34921,7 +34921,7 @@
                     "kill_time_in_match": 1219594,
                     "round": 12,
                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                    "killer_display_name": "ego#11010",
                     "killer_team": "Blue",
                     "victim_puuid": "a14eb7e6-2740-5133-a84c-8b90fe1f5db5",
                     "victim_display_name": "uso#1997",
@@ -34980,7 +34980,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8908,
@@ -35045,7 +35045,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8984,
@@ -35106,7 +35106,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9355,
@@ -35151,7 +35151,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9318,
@@ -35170,7 +35170,7 @@
                     "killer_display_name": "IMissVodkaa#KSS",
                     "killer_team": "Red",
                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                    "victim_display_name": "ego#11010",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 7541,
@@ -35363,7 +35363,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "assistant_display_name": "tchouka\u00efrugueux#4949",
+                            "assistant_display_name": "ego#11010",
                             "assistant_team": "Blue"
                         }
                     ]
@@ -35729,7 +35729,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6109,
@@ -35775,7 +35775,7 @@
                     "kill_time_in_match": 1357747,
                     "round": 14,
                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                    "killer_display_name": "ego#11010",
                     "killer_team": "Blue",
                     "victim_puuid": "e21daadf-5574-584c-839a-2e452cb9df41",
                     "victim_display_name": "Chocolat1ne#EUW",
@@ -35824,7 +35824,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 4642,
@@ -35919,7 +35919,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6461,
@@ -36004,7 +36004,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 10357,
@@ -36033,7 +36033,7 @@
                     "killer_display_name": "AxelBlaze#9999",
                     "killer_team": "Red",
                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                    "victim_display_name": "ego#11010",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 10246,
@@ -36191,7 +36191,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "assistant_display_name": "tchouka\u00efrugueux#4949",
+                            "assistant_display_name": "ego#11010",
                             "assistant_team": "Blue"
                         },
                         {
@@ -36206,7 +36206,7 @@
                     "kill_time_in_match": 1471446,
                     "round": 15,
                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                    "killer_display_name": "ego#11010",
                     "killer_team": "Blue",
                     "victim_puuid": "9b9161d8-a43f-5f2b-aec0-b8eb0a224a55",
                     "victim_display_name": "IMissVodkaa#KSS",
@@ -36275,7 +36275,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8454,
@@ -36321,7 +36321,7 @@
                     "kill_time_in_match": 1479638,
                     "round": 15,
                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                    "killer_display_name": "ego#11010",
                     "killer_team": "Blue",
                     "victim_puuid": "416a6cc8-c58e-5db8-9ae8-473616098490",
                     "victim_display_name": "SEKSEF#ADHD",
@@ -36390,7 +36390,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9861,
@@ -36501,7 +36501,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 10165,
@@ -36586,7 +36586,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8508,
@@ -36615,7 +36615,7 @@
                     "killer_display_name": "AxelBlaze#9999",
                     "killer_team": "Red",
                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                    "victim_display_name": "ego#11010",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 7784,
@@ -36827,7 +36827,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5065,
@@ -36942,7 +36942,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6574,
@@ -37037,7 +37037,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8624,
@@ -37138,7 +37138,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9456,
@@ -37167,7 +37167,7 @@
                     "killer_display_name": "Chocolat1ne#EUW",
                     "killer_team": "Red",
                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                    "victim_display_name": "ego#11010",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 8614,
@@ -37410,7 +37410,7 @@
                     "kill_time_in_match": 1693311,
                     "round": 17,
                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                    "killer_display_name": "ego#11010",
                     "killer_team": "Blue",
                     "victim_puuid": "e21daadf-5574-584c-839a-2e452cb9df41",
                     "victim_display_name": "Chocolat1ne#EUW",
@@ -37469,7 +37469,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5301,
@@ -37574,7 +37574,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5432,
@@ -37633,7 +37633,7 @@
                     "killer_display_name": "SEKSEF#ADHD",
                     "killer_team": "Red",
                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                    "victim_display_name": "ego#11010",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 6103,
@@ -38019,7 +38019,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5668,
@@ -38124,7 +38124,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 4403,
@@ -38173,7 +38173,7 @@
                     "killer_display_name": "IMissVodkaa#KSS",
                     "killer_team": "Red",
                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                    "victim_display_name": "ego#11010",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 10060,
@@ -38610,7 +38610,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5767,
@@ -38666,7 +38666,7 @@
                     "kill_time_in_match": 1943391,
                     "round": 19,
                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                    "killer_display_name": "ego#11010",
                     "killer_team": "Blue",
                     "victim_puuid": "a14eb7e6-2740-5133-a84c-8b90fe1f5db5",
                     "victim_display_name": "uso#1997",
@@ -38725,7 +38725,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7006,
@@ -38830,7 +38830,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7791,
@@ -38925,7 +38925,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 10000,
@@ -39000,7 +39000,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9965,
@@ -39095,7 +39095,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9529,
@@ -39206,7 +39206,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9639,
@@ -39307,7 +39307,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9198,
@@ -39398,7 +39398,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9646,
@@ -39450,7 +39450,7 @@
                     "kill_time_in_match": 2025869,
                     "round": 20,
                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                    "killer_display_name": "ego#11010",
                     "killer_team": "Blue",
                     "victim_puuid": "416a6cc8-c58e-5db8-9ae8-473616098490",
                     "victim_display_name": "SEKSEF#ADHD",
@@ -39489,7 +39489,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9301,
@@ -39525,7 +39525,7 @@
                     "kill_time_in_match": 2026855,
                     "round": 20,
                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                    "killer_display_name": "ego#11010",
                     "killer_team": "Blue",
                     "victim_puuid": "8359cee7-824e-53c7-a3e3-4c771632bd9b",
                     "victim_display_name": "AxelBlaze#9999",
@@ -39554,7 +39554,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9486,
@@ -39593,7 +39593,7 @@
                     "killer_display_name": "Chocolat1ne#EUW",
                     "killer_team": "Red",
                     "victim_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "victim_display_name": "tchouka\u00efrugueux#4949",
+                    "victim_display_name": "ego#11010",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 9485,
@@ -39770,7 +39770,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6264,
@@ -39891,7 +39891,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5179,
@@ -39986,7 +39986,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 4904,
@@ -40071,7 +40071,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6623,
@@ -40107,7 +40107,7 @@
                     "kill_time_in_match": 2121756,
                     "round": 21,
                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                    "killer_display_name": "ego#11010",
                     "killer_team": "Blue",
                     "victim_puuid": "a14eb7e6-2740-5133-a84c-8b90fe1f5db5",
                     "victim_display_name": "uso#1997",
@@ -40156,7 +40156,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6253,
@@ -40221,7 +40221,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6322,
@@ -40286,7 +40286,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 10521,
@@ -40337,7 +40337,7 @@
                         },
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9454,
@@ -40353,7 +40353,7 @@
                     "kill_time_in_match": 2199788,
                     "round": 21,
                     "killer_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                    "killer_display_name": "tchouka\u00efrugueux#4949",
+                    "killer_display_name": "ego#11010",
                     "killer_team": "Blue",
                     "victim_puuid": "8359cee7-824e-53c7-a3e3-4c771632bd9b",
                     "victim_display_name": "AxelBlaze#9999",
@@ -40372,7 +40372,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "666256ba-362a-5d16-ba32-1adef9f5b182",
-                            "player_display_name": "tchouka\u00efrugueux#4949",
+                            "player_display_name": "ego#11010",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9470,
