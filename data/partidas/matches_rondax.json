@@ -246,8 +246,8 @@
                     },
                     {
                         "puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                        "name": "imfastaf",
-                        "tag": "3921",
+                        "name": "barros2",
+                        "tag": "5182",
                         "team": "Blue",
                         "level": 15,
                         "character": "Jett",
@@ -1272,8 +1272,8 @@
                     },
                     {
                         "puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                        "name": "imfastaf",
-                        "tag": "3921",
+                        "name": "barros2",
+                        "tag": "5182",
                         "team": "Blue",
                         "level": 15,
                         "character": "Jett",
@@ -1667,7 +1667,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7832,
@@ -1744,7 +1744,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -1882,7 +1882,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8144,
@@ -1924,7 +1924,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "assistant_display_name": "imfastaf#3921",
+                                            "assistant_display_name": "barros2#5182",
                                             "assistant_team": "Blue"
                                         }
                                     ]
@@ -1978,7 +1978,7 @@
                                 },
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -2072,7 +2072,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7913,
@@ -2120,7 +2120,7 @@
                                     "killer_display_name": "Cadete SanJacobo#FRITO",
                                     "killer_team": "Red",
                                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "victim_display_name": "imfastaf#3921",
+                                    "victim_display_name": "barros2#5182",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 7830,
@@ -2454,7 +2454,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -2485,7 +2485,7 @@
                                     "kill_time_in_round": 17227,
                                     "kill_time_in_match": 72289,
                                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "killer_display_name": "imfastaf#3921",
+                                    "killer_display_name": "barros2#5182",
                                     "killer_team": "Blue",
                                     "victim_puuid": "ba293cde-b10c-51b2-a60d-d528f7dd959b",
                                     "victim_display_name": "rondax#EUW",
@@ -2534,7 +2534,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7706,
@@ -3229,7 +3229,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6775,
@@ -3461,7 +3461,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [],
                             "damage": 0,
@@ -3569,7 +3569,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -3589,7 +3589,7 @@
                                     "killer_display_name": "elinho10#100",
                                     "killer_team": "Red",
                                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "victim_display_name": "imfastaf#3921",
+                                    "victim_display_name": "barros2#5182",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 9556,
@@ -4204,7 +4204,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8204,
@@ -4308,7 +4308,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6177,
@@ -4392,7 +4392,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6511,
@@ -4476,7 +4476,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7547,
@@ -4626,7 +4626,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -4648,7 +4648,7 @@
                                     "kill_time_in_round": 13701,
                                     "kill_time_in_match": 256476,
                                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "killer_display_name": "imfastaf#3921",
+                                    "killer_display_name": "barros2#5182",
                                     "killer_team": "Blue",
                                     "victim_puuid": "b629db0d-05fc-56ed-9603-6b9da33f187a",
                                     "victim_display_name": "elinho10#100",
@@ -4707,7 +4707,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6182,
@@ -4830,7 +4830,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -4995,7 +4995,7 @@
                             },
                             {
                                 "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                "player_display_name": "imfastaf#3921",
+                                "player_display_name": "barros2#5182",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 10970,
@@ -5049,7 +5049,7 @@
                             },
                             {
                                 "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                "player_display_name": "imfastaf#3921",
+                                "player_display_name": "barros2#5182",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 8473,
@@ -5200,7 +5200,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8532,
@@ -5346,7 +5346,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8634,
@@ -5410,7 +5410,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9565,
@@ -5566,7 +5566,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -5588,7 +5588,7 @@
                                     "kill_time_in_round": 67977,
                                     "kill_time_in_match": 367765,
                                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "killer_display_name": "imfastaf#3921",
+                                    "killer_display_name": "barros2#5182",
                                     "killer_team": "Blue",
                                     "victim_puuid": "a842e19e-ba85-5e50-84b4-b10e41fb77f1",
                                     "victim_display_name": "mamipito#4860",
@@ -5627,7 +5627,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 10661,
@@ -5764,7 +5764,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8132,
@@ -5931,7 +5931,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8140,
@@ -6084,7 +6084,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8657,
@@ -6155,7 +6155,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -6246,7 +6246,7 @@
                             },
                             {
                                 "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                "player_display_name": "imfastaf#3921",
+                                "player_display_name": "barros2#5182",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 9443,
@@ -6310,7 +6310,7 @@
                             },
                             {
                                 "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                "player_display_name": "imfastaf#3921",
+                                "player_display_name": "barros2#5182",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 7051,
@@ -6354,7 +6354,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -6566,7 +6566,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8717,
@@ -6694,7 +6694,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -6725,7 +6725,7 @@
                                     "kill_time_in_round": 26797,
                                     "kill_time_in_match": 444795,
                                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "killer_display_name": "imfastaf#3921",
+                                    "killer_display_name": "barros2#5182",
                                     "killer_team": "Blue",
                                     "victim_puuid": "ba293cde-b10c-51b2-a60d-d528f7dd959b",
                                     "victim_display_name": "rondax#EUW",
@@ -6764,7 +6764,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9457,
@@ -6809,7 +6809,7 @@
                                     "kill_time_in_round": 33542,
                                     "kill_time_in_match": 451540,
                                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "killer_display_name": "imfastaf#3921",
+                                    "killer_display_name": "barros2#5182",
                                     "killer_team": "Blue",
                                     "victim_puuid": "5caa9318-ef23-5a9b-8847-96989daa799c",
                                     "victim_display_name": "Axyela2508#1414",
@@ -6838,7 +6838,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9404,
@@ -6995,7 +6995,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8751,
@@ -7193,7 +7193,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9455,
@@ -7267,7 +7267,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9216,
@@ -7633,7 +7633,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8430,
@@ -7818,7 +7818,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8545,
@@ -7983,7 +7983,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 1,
@@ -8030,7 +8030,7 @@
                                     "killer_display_name": "Cadete SanJacobo#FRITO",
                                     "killer_team": "Red",
                                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "victim_display_name": "imfastaf#3921",
+                                    "victim_display_name": "barros2#5182",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 8184,
@@ -8314,7 +8314,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [],
                             "damage": 0,
@@ -9198,7 +9198,7 @@
                                 },
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 4,
                                     "headshots": 0,
@@ -9236,7 +9236,7 @@
                                     "killer_display_name": "Cadete SanJacobo#FRITO",
                                     "killer_team": "Red",
                                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "victim_display_name": "imfastaf#3921",
+                                    "victim_display_name": "barros2#5182",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 6190,
@@ -9600,7 +9600,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [],
                             "damage": 0,
@@ -10070,7 +10070,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -10117,7 +10117,7 @@
                                     "killer_display_name": "rondax#EUW",
                                     "killer_team": "Red",
                                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "victim_display_name": "imfastaf#3921",
+                                    "victim_display_name": "barros2#5182",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 7647,
@@ -10494,7 +10494,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -10583,7 +10583,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -10735,7 +10735,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8736,
@@ -10954,7 +10954,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7157,
@@ -11164,7 +11164,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7284,
@@ -11206,7 +11206,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "assistant_display_name": "imfastaf#3921",
+                                            "assistant_display_name": "barros2#5182",
                                             "assistant_team": "Blue"
                                         }
                                     ]
@@ -11697,7 +11697,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -11795,7 +11795,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [],
                             "damage": 0,
@@ -11884,7 +11884,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -11904,7 +11904,7 @@
                                     "killer_display_name": "elinho10#100",
                                     "killer_team": "Red",
                                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "victim_display_name": "imfastaf#3921",
+                                    "victim_display_name": "barros2#5182",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 8598,
@@ -12578,7 +12578,7 @@
                             },
                             {
                                 "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                "player_display_name": "imfastaf#3921",
+                                "player_display_name": "barros2#5182",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 8155,
@@ -12615,7 +12615,7 @@
                         },
                         "defused_by": {
                             "puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "display_name": "imfastaf#3921",
+                            "display_name": "barros2#5182",
                             "team": "Blue"
                         },
                         "defuse_time_in_round": 87318,
@@ -12632,7 +12632,7 @@
                             },
                             {
                                 "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                "player_display_name": "imfastaf#3921",
+                                "player_display_name": "barros2#5182",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 8591,
@@ -12741,7 +12741,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6657,
@@ -12816,7 +12816,7 @@
                                 },
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -12911,7 +12911,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8982,
@@ -13067,7 +13067,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7045,
@@ -13111,7 +13111,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7820,
@@ -13256,7 +13256,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8824,
@@ -13422,7 +13422,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8667,
@@ -13488,7 +13488,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -13510,7 +13510,7 @@
                                     "kill_time_in_round": 76151,
                                     "kill_time_in_match": 1034095,
                                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "killer_display_name": "imfastaf#3921",
+                                    "killer_display_name": "barros2#5182",
                                     "killer_team": "Blue",
                                     "victim_puuid": "8d52833d-1806-589f-818b-6396c28d1ce3",
                                     "victim_display_name": "Cadete SanJacobo#FRITO",
@@ -13549,7 +13549,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7739,
@@ -13776,7 +13776,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6392,
@@ -14205,7 +14205,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 4,
                                     "headshots": 1,
@@ -14234,7 +14234,7 @@
                                     "killer_display_name": "Cadete SanJacobo#FRITO",
                                     "killer_team": "Red",
                                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "victim_display_name": "imfastaf#3921",
+                                    "victim_display_name": "barros2#5182",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 7457,
@@ -14418,7 +14418,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -14440,7 +14440,7 @@
                                     "kill_time_in_round": 24284,
                                     "kill_time_in_match": 1106552,
                                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "killer_display_name": "imfastaf#3921",
+                                    "killer_display_name": "barros2#5182",
                                     "killer_team": "Blue",
                                     "victim_puuid": "5caa9318-ef23-5a9b-8847-96989daa799c",
                                     "victim_display_name": "Axyela2508#1414",
@@ -14499,7 +14499,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7491,
@@ -15278,7 +15278,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7442,
@@ -15453,7 +15453,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7247,
@@ -15547,7 +15547,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7793,
@@ -15778,7 +15778,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6992,
@@ -15872,7 +15872,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7630,
@@ -15936,7 +15936,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 3770,
@@ -15998,7 +15998,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [],
                             "damage": 0,
@@ -16610,7 +16610,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "assistant_display_name": "imfastaf#3921",
+                                            "assistant_display_name": "barros2#5182",
                                             "assistant_team": "Blue"
                                         }
                                     ]
@@ -16749,7 +16749,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 2,
                                     "headshots": 1,
@@ -16769,7 +16769,7 @@
                                     "killer_display_name": "Cadete SanJacobo#FRITO",
                                     "killer_team": "Red",
                                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "victim_display_name": "imfastaf#3921",
+                                    "victim_display_name": "barros2#5182",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 4562,
@@ -16969,7 +16969,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -17605,7 +17605,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -17733,7 +17733,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5492,
@@ -17909,7 +17909,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -17940,7 +17940,7 @@
                                     "kill_time_in_round": 34627,
                                     "kill_time_in_match": 1419068,
                                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "killer_display_name": "imfastaf#3921",
+                                    "killer_display_name": "barros2#5182",
                                     "killer_team": "Blue",
                                     "victim_puuid": "ba293cde-b10c-51b2-a60d-d528f7dd959b",
                                     "victim_display_name": "rondax#EUW",
@@ -17989,7 +17989,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8606,
@@ -18136,7 +18136,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5485,
@@ -18334,7 +18334,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5075,
@@ -18386,7 +18386,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "assistant_display_name": "imfastaf#3921",
+                                            "assistant_display_name": "barros2#5182",
                                             "assistant_team": "Blue"
                                         }
                                     ]
@@ -18434,7 +18434,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8605,
@@ -18907,7 +18907,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5213,
@@ -18934,7 +18934,7 @@
                                         },
                                         {
                                             "assistant_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "assistant_display_name": "imfastaf#3921",
+                                            "assistant_display_name": "barros2#5182",
                                             "assistant_team": "Blue"
                                         }
                                     ]
@@ -18979,7 +18979,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 2,
                                     "headshots": 1,
@@ -18999,7 +18999,7 @@
                                     "killer_display_name": "Cadete SanJacobo#FRITO",
                                     "killer_team": "Red",
                                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "victim_display_name": "imfastaf#3921",
+                                    "victim_display_name": "barros2#5182",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 6706,
@@ -19133,7 +19133,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -19265,7 +19265,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 4923,
@@ -19422,7 +19422,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 3923,
@@ -19597,7 +19597,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 4480,
@@ -19808,7 +19808,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5178,
@@ -19908,7 +19908,7 @@
                             },
                             {
                                 "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                "player_display_name": "imfastaf#3921",
+                                "player_display_name": "barros2#5182",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 6942,
@@ -20047,7 +20047,7 @@
                                 },
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -20121,7 +20121,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 8364,
@@ -20159,7 +20159,7 @@
                                     "killer_display_name": "rondax#EUW",
                                     "killer_team": "Red",
                                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "victim_display_name": "imfastaf#3921",
+                                    "victim_display_name": "barros2#5182",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 6942,
@@ -20319,7 +20319,7 @@
                                 },
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 0,
                                     "headshots": 0,
@@ -20404,7 +20404,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6241,
@@ -20485,7 +20485,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -20580,7 +20580,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5417,
@@ -20768,7 +20768,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -20799,7 +20799,7 @@
                                     "kill_time_in_round": 24138,
                                     "kill_time_in_match": 1604361,
                                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "killer_display_name": "imfastaf#3921",
+                                    "killer_display_name": "barros2#5182",
                                     "killer_team": "Blue",
                                     "victim_puuid": "a842e19e-ba85-5e50-84b4-b10e41fb77f1",
                                     "victim_display_name": "mamipito#4860",
@@ -20858,7 +20858,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6242,
@@ -20899,7 +20899,7 @@
                                     "kill_time_in_round": 28550,
                                     "kill_time_in_match": 1608773,
                                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "killer_display_name": "imfastaf#3921",
+                                    "killer_display_name": "barros2#5182",
                                     "killer_team": "Blue",
                                     "victim_puuid": "5caa9318-ef23-5a9b-8847-96989daa799c",
                                     "victim_display_name": "Axyela2508#1414",
@@ -20948,7 +20948,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7014,
@@ -21221,7 +21221,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -21274,7 +21274,7 @@
                         },
                         "planted_by": {
                             "puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "display_name": "imfastaf#3921",
+                            "display_name": "barros2#5182",
                             "team": "Blue"
                         },
                         "plant_site": "A",
@@ -21332,7 +21332,7 @@
                             },
                             {
                                 "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                "player_display_name": "imfastaf#3921",
+                                "player_display_name": "barros2#5182",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 7210,
@@ -21394,7 +21394,7 @@
                                 },
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 2,
                                     "headshots": 1,
@@ -21414,7 +21414,7 @@
                                     "killer_display_name": "Axyela2508#1414",
                                     "killer_team": "Red",
                                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "victim_display_name": "imfastaf#3921",
+                                    "victim_display_name": "barros2#5182",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 6973,
@@ -21596,7 +21596,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6039,
@@ -21771,7 +21771,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5560,
@@ -21855,7 +21855,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6585,
@@ -22001,7 +22001,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7106,
@@ -22109,7 +22109,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [],
                             "damage": 0,
@@ -22250,7 +22250,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6818,
@@ -22324,7 +22324,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6585,
@@ -22630,7 +22630,7 @@
                             },
                             {
                                 "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                "player_display_name": "imfastaf#3921",
+                                "player_display_name": "barros2#5182",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 7141,
@@ -22916,7 +22916,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 0,
                                     "headshots": 0,
@@ -23011,7 +23011,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7276,
@@ -23091,7 +23091,7 @@
                                 },
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 1,
@@ -23195,7 +23195,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5419,
@@ -23254,7 +23254,7 @@
                                     "killer_display_name": "Cadete SanJacobo#FRITO",
                                     "killer_team": "Red",
                                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "victim_display_name": "imfastaf#3921",
+                                    "victim_display_name": "barros2#5182",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 7315,
@@ -23581,7 +23581,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [],
                             "damage": 0,
@@ -23862,7 +23862,7 @@
                                 },
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -23918,7 +23918,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 4301,
@@ -24117,7 +24117,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 3465,
@@ -24225,7 +24225,7 @@
                                 },
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -24311,7 +24311,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 3786,
@@ -24405,7 +24405,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 3683,
@@ -24495,7 +24495,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5239,
@@ -24523,7 +24523,7 @@
                                     "killer_display_name": "Cadete SanJacobo#FRITO",
                                     "killer_team": "Red",
                                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "victim_display_name": "imfastaf#3921",
+                                    "victim_display_name": "barros2#5182",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 7186,
@@ -24682,7 +24682,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 3971,
@@ -24748,7 +24748,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -25032,7 +25032,7 @@
                             },
                             {
                                 "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                "player_display_name": "imfastaf#3921",
+                                "player_display_name": "barros2#5182",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 9545,
@@ -25244,7 +25244,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9192,
@@ -25338,7 +25338,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9275,
@@ -25427,7 +25427,7 @@
                                 },
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -25503,7 +25503,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9427,
@@ -25537,7 +25537,7 @@
                                     "killer_display_name": "rondax#EUW",
                                     "killer_team": "Red",
                                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "victim_display_name": "imfastaf#3921",
+                                    "victim_display_name": "barros2#5182",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 9628,
@@ -25784,7 +25784,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -25927,7 +25927,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 9288,
@@ -25969,7 +25969,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "assistant_display_name": "imfastaf#3921",
+                                            "assistant_display_name": "barros2#5182",
                                             "assistant_team": "Blue"
                                         }
                                     ]
@@ -26014,7 +26014,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -26271,7 +26271,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -26291,7 +26291,7 @@
                                     "killer_display_name": "Axyela2508#1414",
                                     "killer_team": "Red",
                                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "victim_display_name": "imfastaf#3921",
+                                    "victim_display_name": "barros2#5182",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 6797,
@@ -26517,7 +26517,7 @@
                                 },
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -26593,7 +26593,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 7059,
@@ -26711,7 +26711,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -26733,7 +26733,7 @@
                                     "kill_time_in_round": 27176,
                                     "kill_time_in_match": 2161077,
                                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "killer_display_name": "imfastaf#3921",
+                                    "killer_display_name": "barros2#5182",
                                     "killer_team": "Blue",
                                     "victim_puuid": "8d52833d-1806-589f-818b-6396c28d1ce3",
                                     "victim_display_name": "Cadete SanJacobo#FRITO",
@@ -26782,7 +26782,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6679,
@@ -27000,7 +27000,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5671,
@@ -27652,7 +27652,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6608,
@@ -27726,7 +27726,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6718,
@@ -27758,7 +27758,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "assistant_display_name": "imfastaf#3921",
+                                            "assistant_display_name": "barros2#5182",
                                             "assistant_team": "Blue"
                                         }
                                     ]
@@ -27806,7 +27806,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 4706,
@@ -27860,7 +27860,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6005,
@@ -28006,7 +28006,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6626,
@@ -28100,7 +28100,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6762,
@@ -28214,7 +28214,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -28347,7 +28347,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6610,
@@ -28633,7 +28633,7 @@
                             },
                             {
                                 "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                "player_display_name": "imfastaf#3921",
+                                "player_display_name": "barros2#5182",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 8220,
@@ -28838,7 +28838,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6194,
@@ -28912,7 +28912,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 6539,
@@ -29068,7 +29068,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5704,
@@ -29148,7 +29148,7 @@
                                 },
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 4,
                                     "headshots": 0,
@@ -29177,7 +29177,7 @@
                                     "killer_display_name": "Cadete SanJacobo#FRITO",
                                     "killer_team": "Red",
                                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "victim_display_name": "imfastaf#3921",
+                                    "victim_display_name": "barros2#5182",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 6805,
@@ -29409,7 +29409,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -29561,7 +29561,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 3808,
@@ -29603,7 +29603,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "assistant_display_name": "imfastaf#3921",
+                                            "assistant_display_name": "barros2#5182",
                                             "assistant_team": "Blue"
                                         }
                                     ]
@@ -29775,7 +29775,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 4953,
@@ -29899,7 +29899,7 @@
                         },
                         "planted_by": {
                             "puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "display_name": "imfastaf#3921",
+                            "display_name": "barros2#5182",
                             "team": "Blue"
                         },
                         "plant_site": "A",
@@ -29917,7 +29917,7 @@
                             },
                             {
                                 "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                "player_display_name": "imfastaf#3921",
+                                "player_display_name": "barros2#5182",
                                 "player_team": "Blue",
                                 "location": {
                                     "x": 7257,
@@ -30016,7 +30016,7 @@
                                 },
                                 {
                                     "receiver_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "receiver_display_name": "imfastaf#3921",
+                                    "receiver_display_name": "barros2#5182",
                                     "receiver_team": "Blue",
                                     "bodyshots": 2,
                                     "headshots": 1,
@@ -30062,7 +30062,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5513,
@@ -30080,7 +30080,7 @@
                                     "killer_display_name": "rondax#EUW",
                                     "killer_team": "Red",
                                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "victim_display_name": "imfastaf#3921",
+                                    "victim_display_name": "barros2#5182",
                                     "victim_team": "Blue",
                                     "victim_death_location": {
                                         "x": 8922,
@@ -30232,7 +30232,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5523,
@@ -30306,7 +30306,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5517,
@@ -30462,7 +30462,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 4083,
@@ -30576,7 +30576,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5387,
@@ -30684,7 +30684,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "damage_events": [
                                 {
@@ -30724,7 +30724,7 @@
                                     "kill_time_in_round": 18970,
                                     "kill_time_in_match": 2414137,
                                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "killer_display_name": "imfastaf#3921",
+                                    "killer_display_name": "barros2#5182",
                                     "killer_team": "Blue",
                                     "victim_puuid": "8d52833d-1806-589f-818b-6396c28d1ce3",
                                     "victim_display_name": "Cadete SanJacobo#FRITO",
@@ -30763,7 +30763,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5517,
@@ -30798,7 +30798,7 @@
                                     "kill_time_in_round": 19757,
                                     "kill_time_in_match": 2414924,
                                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                    "killer_display_name": "imfastaf#3921",
+                                    "killer_display_name": "barros2#5182",
                                     "killer_team": "Blue",
                                     "victim_puuid": "a842e19e-ba85-5e50-84b4-b10e41fb77f1",
                                     "victim_display_name": "mamipito#4860",
@@ -30837,7 +30837,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5513,
@@ -31090,7 +31090,7 @@
                                         },
                                         {
                                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                                            "player_display_name": "imfastaf#3921",
+                                            "player_display_name": "barros2#5182",
                                             "player_team": "Blue",
                                             "location": {
                                                 "x": 5526,
@@ -31226,7 +31226,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8144,
@@ -31268,7 +31268,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "assistant_display_name": "imfastaf#3921",
+                            "assistant_display_name": "barros2#5182",
                             "assistant_team": "Blue"
                         }
                     ]
@@ -31337,7 +31337,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7913,
@@ -31383,7 +31383,7 @@
                     "kill_time_in_match": 72289,
                     "round": 0,
                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "killer_display_name": "imfastaf#3921",
+                    "killer_display_name": "barros2#5182",
                     "killer_team": "Blue",
                     "victim_puuid": "ba293cde-b10c-51b2-a60d-d528f7dd959b",
                     "victim_display_name": "rondax#EUW",
@@ -31432,7 +31432,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7706,
@@ -31527,7 +31527,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7832,
@@ -31572,7 +31572,7 @@
                     "killer_display_name": "Cadete SanJacobo#FRITO",
                     "killer_team": "Red",
                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "victim_display_name": "imfastaf#3921",
+                    "victim_display_name": "barros2#5182",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 7830,
@@ -31885,7 +31885,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6775,
@@ -31944,7 +31944,7 @@
                     "killer_display_name": "elinho10#100",
                     "killer_team": "Red",
                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "victim_display_name": "imfastaf#3921",
+                    "victim_display_name": "barros2#5182",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 9556,
@@ -32425,7 +32425,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8204,
@@ -32481,7 +32481,7 @@
                     "kill_time_in_match": 256476,
                     "round": 2,
                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "killer_display_name": "imfastaf#3921",
+                    "killer_display_name": "barros2#5182",
                     "killer_team": "Blue",
                     "victim_puuid": "b629db0d-05fc-56ed-9603-6b9da33f187a",
                     "victim_display_name": "elinho10#100",
@@ -32540,7 +32540,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6182,
@@ -32635,7 +32635,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6177,
@@ -32720,7 +32720,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6511,
@@ -32805,7 +32805,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7547,
@@ -32900,7 +32900,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8132,
@@ -33015,7 +33015,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8140,
@@ -33116,7 +33116,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8532,
@@ -33211,7 +33211,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8657,
@@ -33286,7 +33286,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8634,
@@ -33322,7 +33322,7 @@
                     "kill_time_in_match": 367765,
                     "round": 3,
                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "killer_display_name": "imfastaf#3921",
+                    "killer_display_name": "barros2#5182",
                     "killer_team": "Blue",
                     "victim_puuid": "a842e19e-ba85-5e50-84b4-b10e41fb77f1",
                     "victim_display_name": "mamipito#4860",
@@ -33361,7 +33361,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 10661,
@@ -33416,7 +33416,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9565,
@@ -33507,7 +33507,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8717,
@@ -33622,7 +33622,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8751,
@@ -33717,7 +33717,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9455,
@@ -33763,7 +33763,7 @@
                     "kill_time_in_match": 444795,
                     "round": 4,
                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "killer_display_name": "imfastaf#3921",
+                    "killer_display_name": "barros2#5182",
                     "killer_team": "Blue",
                     "victim_puuid": "ba293cde-b10c-51b2-a60d-d528f7dd959b",
                     "victim_display_name": "rondax#EUW",
@@ -33802,7 +33802,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9457,
@@ -33848,7 +33848,7 @@
                     "kill_time_in_match": 451540,
                     "round": 4,
                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "killer_display_name": "imfastaf#3921",
+                    "killer_display_name": "barros2#5182",
                     "killer_team": "Blue",
                     "victim_puuid": "5caa9318-ef23-5a9b-8847-96989daa799c",
                     "victim_display_name": "Axyela2508#1414",
@@ -33877,7 +33877,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9404,
@@ -33952,7 +33952,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9216,
@@ -34057,7 +34057,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8545,
@@ -34162,7 +34162,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8430,
@@ -34211,7 +34211,7 @@
                     "killer_display_name": "Cadete SanJacobo#FRITO",
                     "killer_team": "Red",
                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "victim_display_name": "imfastaf#3921",
+                    "victim_display_name": "barros2#5182",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 8184,
@@ -34684,7 +34684,7 @@
                     "killer_display_name": "Cadete SanJacobo#FRITO",
                     "killer_team": "Red",
                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "victim_display_name": "imfastaf#3921",
+                    "victim_display_name": "barros2#5182",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 6190,
@@ -35324,7 +35324,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8736,
@@ -35429,7 +35429,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7284,
@@ -35471,7 +35471,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "assistant_display_name": "imfastaf#3921",
+                            "assistant_display_name": "barros2#5182",
                             "assistant_team": "Blue"
                         }
                     ]
@@ -35540,7 +35540,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7157,
@@ -35579,7 +35579,7 @@
                     "killer_display_name": "rondax#EUW",
                     "killer_team": "Red",
                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "victim_display_name": "imfastaf#3921",
+                    "victim_display_name": "barros2#5182",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 7647,
@@ -35975,7 +35975,7 @@
                     "killer_display_name": "elinho10#100",
                     "killer_team": "Red",
                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "victim_display_name": "imfastaf#3921",
+                    "victim_display_name": "barros2#5182",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 8598,
@@ -36722,7 +36722,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8982,
@@ -36837,7 +36837,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8667,
@@ -36932,7 +36932,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8824,
@@ -37027,7 +37027,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6392,
@@ -37112,7 +37112,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6657,
@@ -37183,7 +37183,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7045,
@@ -37199,7 +37199,7 @@
                     "kill_time_in_match": 1034095,
                     "round": 9,
                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "killer_display_name": "imfastaf#3921",
+                    "killer_display_name": "barros2#5182",
                     "killer_team": "Blue",
                     "victim_puuid": "8d52833d-1806-589f-818b-6396c28d1ce3",
                     "victim_display_name": "Cadete SanJacobo#FRITO",
@@ -37238,7 +37238,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7739,
@@ -37289,7 +37289,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7820,
@@ -37305,7 +37305,7 @@
                     "kill_time_in_match": 1106552,
                     "round": 10,
                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "killer_display_name": "imfastaf#3921",
+                    "killer_display_name": "barros2#5182",
                     "killer_team": "Blue",
                     "victim_puuid": "5caa9318-ef23-5a9b-8847-96989daa799c",
                     "victim_display_name": "Axyela2508#1414",
@@ -37364,7 +37364,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7491,
@@ -37423,7 +37423,7 @@
                     "killer_display_name": "Cadete SanJacobo#FRITO",
                     "killer_team": "Red",
                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "victim_display_name": "imfastaf#3921",
+                    "victim_display_name": "barros2#5182",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 7457,
@@ -38037,7 +38037,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7442,
@@ -38142,7 +38142,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7247,
@@ -38237,7 +38237,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6992,
@@ -38332,7 +38332,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7793,
@@ -38423,7 +38423,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7630,
@@ -38488,7 +38488,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 3770,
@@ -38523,7 +38523,7 @@
                     "killer_display_name": "Cadete SanJacobo#FRITO",
                     "killer_team": "Red",
                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "victim_display_name": "imfastaf#3921",
+                    "victim_display_name": "barros2#5182",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 4562,
@@ -38742,7 +38742,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "assistant_display_name": "imfastaf#3921",
+                            "assistant_display_name": "barros2#5182",
                             "assistant_team": "Blue"
                         }
                     ]
@@ -39249,7 +39249,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5075,
@@ -39301,7 +39301,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "assistant_display_name": "imfastaf#3921",
+                            "assistant_display_name": "barros2#5182",
                             "assistant_team": "Blue"
                         }
                     ]
@@ -39370,7 +39370,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5492,
@@ -39481,7 +39481,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5485,
@@ -39517,7 +39517,7 @@
                     "kill_time_in_match": 1419068,
                     "round": 13,
                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "killer_display_name": "imfastaf#3921",
+                    "killer_display_name": "barros2#5182",
                     "killer_team": "Blue",
                     "victim_puuid": "ba293cde-b10c-51b2-a60d-d528f7dd959b",
                     "victim_display_name": "rondax#EUW",
@@ -39566,7 +39566,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8606,
@@ -39641,7 +39641,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8605,
@@ -39736,7 +39736,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 3923,
@@ -39841,7 +39841,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 4480,
@@ -39946,7 +39946,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 4923,
@@ -40041,7 +40041,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5178,
@@ -40126,7 +40126,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5213,
@@ -40153,7 +40153,7 @@
                         },
                         {
                             "assistant_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "assistant_display_name": "imfastaf#3921",
+                            "assistant_display_name": "barros2#5182",
                             "assistant_team": "Blue"
                         }
                     ]
@@ -40166,7 +40166,7 @@
                     "killer_display_name": "Cadete SanJacobo#FRITO",
                     "killer_team": "Red",
                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "victim_display_name": "imfastaf#3921",
+                    "victim_display_name": "barros2#5182",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 6706,
@@ -40438,7 +40438,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5417,
@@ -40543,7 +40543,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6241,
@@ -40589,7 +40589,7 @@
                     "kill_time_in_match": 1604361,
                     "round": 15,
                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "killer_display_name": "imfastaf#3921",
+                    "killer_display_name": "barros2#5182",
                     "killer_team": "Blue",
                     "victim_puuid": "a842e19e-ba85-5e50-84b4-b10e41fb77f1",
                     "victim_display_name": "mamipito#4860",
@@ -40648,7 +40648,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6242,
@@ -40690,7 +40690,7 @@
                     "kill_time_in_match": 1608773,
                     "round": 15,
                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "killer_display_name": "imfastaf#3921",
+                    "killer_display_name": "barros2#5182",
                     "killer_team": "Blue",
                     "victim_puuid": "5caa9318-ef23-5a9b-8847-96989daa799c",
                     "victim_display_name": "Axyela2508#1414",
@@ -40739,7 +40739,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7014,
@@ -40820,7 +40820,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 8364,
@@ -40859,7 +40859,7 @@
                     "killer_display_name": "rondax#EUW",
                     "killer_team": "Red",
                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "victim_display_name": "imfastaf#3921",
+                    "victim_display_name": "barros2#5182",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 6942,
@@ -41137,7 +41137,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5560,
@@ -41252,7 +41252,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6039,
@@ -41347,7 +41347,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7106,
@@ -41442,7 +41442,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6818,
@@ -41517,7 +41517,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6585,
@@ -41588,7 +41588,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6585,
@@ -41617,7 +41617,7 @@
                     "killer_display_name": "Axyela2508#1414",
                     "killer_team": "Red",
                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "victim_display_name": "imfastaf#3921",
+                    "victim_display_name": "barros2#5182",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 6973,
@@ -41783,7 +41783,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5419,
@@ -41909,7 +41909,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7276,
@@ -41948,7 +41948,7 @@
                     "killer_display_name": "Cadete SanJacobo#FRITO",
                     "killer_team": "Red",
                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "victim_display_name": "imfastaf#3921",
+                    "victim_display_name": "barros2#5182",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 7315,
@@ -42340,7 +42340,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 3786,
@@ -42445,7 +42445,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 3465,
@@ -42540,7 +42540,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 3683,
@@ -42641,7 +42641,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 3971,
@@ -42716,7 +42716,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 4301,
@@ -42791,7 +42791,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5239,
@@ -42820,7 +42820,7 @@
                     "killer_display_name": "Cadete SanJacobo#FRITO",
                     "killer_team": "Red",
                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "victim_display_name": "imfastaf#3921",
+                    "victim_display_name": "barros2#5182",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 7186,
@@ -42947,7 +42947,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9288,
@@ -42989,7 +42989,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "assistant_display_name": "imfastaf#3921",
+                            "assistant_display_name": "barros2#5182",
                             "assistant_team": "Blue"
                         }
                     ]
@@ -43068,7 +43068,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9192,
@@ -43163,7 +43163,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9275,
@@ -43258,7 +43258,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 9427,
@@ -43293,7 +43293,7 @@
                     "killer_display_name": "rondax#EUW",
                     "killer_team": "Red",
                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "victim_display_name": "imfastaf#3921",
+                    "victim_display_name": "barros2#5182",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 9628,
@@ -43499,7 +43499,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5671,
@@ -43604,7 +43604,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 7059,
@@ -43650,7 +43650,7 @@
                     "kill_time_in_match": 2161077,
                     "round": 20,
                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "killer_display_name": "imfastaf#3921",
+                    "killer_display_name": "barros2#5182",
                     "killer_team": "Blue",
                     "victim_puuid": "8d52833d-1806-589f-818b-6396c28d1ce3",
                     "victim_display_name": "Cadete SanJacobo#FRITO",
@@ -43699,7 +43699,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6679,
@@ -43748,7 +43748,7 @@
                     "killer_display_name": "Axyela2508#1414",
                     "killer_team": "Red",
                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "victim_display_name": "imfastaf#3921",
+                    "victim_display_name": "barros2#5182",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 6797,
@@ -44141,7 +44141,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6610,
@@ -44256,7 +44256,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6626,
@@ -44361,7 +44361,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6608,
@@ -44446,7 +44446,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6762,
@@ -44527,7 +44527,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6718,
@@ -44559,7 +44559,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "assistant_display_name": "imfastaf#3921",
+                            "assistant_display_name": "barros2#5182",
                             "assistant_team": "Blue"
                         }
                     ]
@@ -44608,7 +44608,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 4706,
@@ -44663,7 +44663,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6005,
@@ -44758,7 +44758,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 3808,
@@ -44800,7 +44800,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "assistant_display_name": "imfastaf#3921",
+                            "assistant_display_name": "barros2#5182",
                             "assistant_team": "Blue"
                         }
                     ]
@@ -44869,7 +44869,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 4953,
@@ -44974,7 +44974,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5704,
@@ -45059,7 +45059,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6194,
@@ -45134,7 +45134,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 6539,
@@ -45173,7 +45173,7 @@
                     "killer_display_name": "Cadete SanJacobo#FRITO",
                     "killer_team": "Red",
                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "victim_display_name": "imfastaf#3921",
+                    "victim_display_name": "barros2#5182",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 6805,
@@ -45404,7 +45404,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 4083,
@@ -45519,7 +45519,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5387,
@@ -45614,7 +45614,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5523,
@@ -45699,7 +45699,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5526,
@@ -45735,7 +45735,7 @@
                     "kill_time_in_match": 2414137,
                     "round": 23,
                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "killer_display_name": "imfastaf#3921",
+                    "killer_display_name": "barros2#5182",
                     "killer_team": "Blue",
                     "victim_puuid": "8d52833d-1806-589f-818b-6396c28d1ce3",
                     "victim_display_name": "Cadete SanJacobo#FRITO",
@@ -45774,7 +45774,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5517,
@@ -45849,7 +45849,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5517,
@@ -45875,7 +45875,7 @@
                     "kill_time_in_match": 2414924,
                     "round": 23,
                     "killer_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "killer_display_name": "imfastaf#3921",
+                    "killer_display_name": "barros2#5182",
                     "killer_team": "Blue",
                     "victim_puuid": "a842e19e-ba85-5e50-84b4-b10e41fb77f1",
                     "victim_display_name": "mamipito#4860",
@@ -45914,7 +45914,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5513,
@@ -45959,7 +45959,7 @@
                         },
                         {
                             "player_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                            "player_display_name": "imfastaf#3921",
+                            "player_display_name": "barros2#5182",
                             "player_team": "Blue",
                             "location": {
                                 "x": 5513,
@@ -45978,7 +45978,7 @@
                     "killer_display_name": "rondax#EUW",
                     "killer_team": "Red",
                     "victim_puuid": "d2120b05-b592-5d93-a9aa-d00ef37a7bb9",
-                    "victim_display_name": "imfastaf#3921",
+                    "victim_display_name": "barros2#5182",
                     "victim_team": "Blue",
                     "victim_death_location": {
                         "x": 8922,
