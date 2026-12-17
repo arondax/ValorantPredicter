@@ -8820,6 +8820,19 @@
             "region": "eu"
         },
         {
+            "nombre": "Powell",
+            "tag": "EUW",
+            "region": "eu",
+            "activo": true,
+            "desde": "2026-12-17",
+            "origen": "amigo_recurrente"
+        },
+        {
+            "nombre": "Powell",
+            "tag": "EUW",
+            "region": "eu"
+        },
+        {
             "nombre": "MIBR ASPAS",
             "tag": "0009",
             "region": "eu",
@@ -8902,14 +8915,6 @@
         {
             "nombre": "PayoPoni69",
             "tag": "NINJA",
-            "region": "eu",
-            "activo": true,
-            "desde": "2026-12-17",
-            "origen": "amigo_recurrente"
-        },
-        {
-            "nombre": "Powell",
-            "tag": "EUW",
             "region": "eu",
             "activo": true,
             "desde": "2026-12-17",
