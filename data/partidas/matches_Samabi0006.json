@@ -611,8 +611,8 @@
                     },
                     {
                         "puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                        "name": "1Tap",
-                        "tag": "HWI",
+                        "name": "PeekAndPray",
+                        "tag": "SMURF",
                         "team": "Red",
                         "level": 161,
                         "character": "Phoenix",
@@ -978,8 +978,8 @@
                     },
                     {
                         "puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                        "name": "1Tap",
-                        "tag": "HWI",
+                        "name": "PeekAndPray",
+                        "tag": "SMURF",
                         "team": "Red",
                         "level": 161,
                         "character": "Phoenix",
@@ -1814,7 +1814,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -1852,7 +1852,7 @@
                                     "killer_display_name": "lomogolfo45#9928",
                                     "killer_team": "Blue",
                                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "victim_display_name": "1Tap#HWI",
+                                    "victim_display_name": "PeekAndPray#SMURF",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 588,
@@ -2640,7 +2640,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -2671,7 +2671,7 @@
                                     "kill_time_in_round": 15263,
                                     "kill_time_in_match": 70321,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "33652ff4-5212-5900-bb72-3cbe260802bb",
                                     "victim_display_name": "Zazou#5791",
@@ -2770,7 +2770,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 543,
@@ -3007,7 +3007,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -3036,7 +3036,7 @@
                                     "killer_display_name": "lomogolfo45#9928",
                                     "killer_team": "Blue",
                                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "victim_display_name": "1Tap#HWI",
+                                    "victim_display_name": "PeekAndPray#SMURF",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 738,
@@ -3434,7 +3434,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 473,
@@ -3544,7 +3544,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 490,
@@ -3750,7 +3750,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -3781,7 +3781,7 @@
                                     "kill_time_in_round": 13355,
                                     "kill_time_in_match": 152381,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "bbfd08ac-9e63-5a0f-889b-b0c07fd82197",
                                     "victim_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
@@ -3860,7 +3860,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 643,
@@ -3875,7 +3875,7 @@
                                     "kill_time_in_round": 23177,
                                     "kill_time_in_match": 162203,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "cb65f5e1-f628-58c5-b051-ca84e3a0dc8e",
                                     "victim_display_name": "Samabi0006#twtch",
@@ -3944,7 +3944,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 63,
@@ -4097,7 +4097,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 5,
                                     "headshots": 0,
@@ -4117,7 +4117,7 @@
                                     "killer_display_name": "Zazou#5791",
                                     "killer_team": "Blue",
                                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "victim_display_name": "1Tap#HWI",
+                                    "victim_display_name": "PeekAndPray#SMURF",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -113,
@@ -4379,7 +4379,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -964,
@@ -4999,7 +4999,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "assistant_display_name": "1Tap#HWI",
+                                            "assistant_display_name": "PeekAndPray#SMURF",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -5109,7 +5109,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -5369,7 +5369,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 341,
@@ -5455,7 +5455,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "assistant_display_name": "1Tap#HWI",
+                                            "assistant_display_name": "PeekAndPray#SMURF",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -5542,7 +5542,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -5804,7 +5804,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 340,
@@ -5861,7 +5861,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -5890,7 +5890,7 @@
                                     "killer_display_name": "Progrix#000",
                                     "killer_team": "Blue",
                                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "victim_display_name": "1Tap#HWI",
+                                    "victim_display_name": "PeekAndPray#SMURF",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 433,
@@ -6387,7 +6387,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -6523,7 +6523,7 @@
                             },
                             {
                                 "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                "player_display_name": "1Tap#HWI",
+                                "player_display_name": "PeekAndPray#SMURF",
                                 "player_team": "Red",
                                 "location": {
                                     "x": 1645,
@@ -6670,7 +6670,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -663,
@@ -6744,7 +6744,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 490,
@@ -6926,7 +6926,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -1487,
@@ -7010,7 +7010,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -455,
@@ -7345,7 +7345,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -139,
@@ -7475,7 +7475,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -7506,7 +7506,7 @@
                                     "kill_time_in_round": 36375,
                                     "kill_time_in_match": 472936,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "33652ff4-5212-5900-bb72-3cbe260802bb",
                                     "victim_display_name": "Zazou#5791",
@@ -7555,7 +7555,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1788,
@@ -7570,7 +7570,7 @@
                                     "kill_time_in_round": 40138,
                                     "kill_time_in_match": 476699,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "cb65f5e1-f628-58c5-b051-ca84e3a0dc8e",
                                     "victim_display_name": "Samabi0006#twtch",
@@ -7609,7 +7609,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2299,
@@ -7749,7 +7749,7 @@
                             },
                             {
                                 "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                "player_display_name": "1Tap#HWI",
+                                "player_display_name": "PeekAndPray#SMURF",
                                 "player_team": "Red",
                                 "location": {
                                     "x": 2377,
@@ -7816,7 +7816,7 @@
                                 },
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -8057,7 +8057,7 @@
                                 },
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -8162,7 +8162,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1736,
@@ -8186,7 +8186,7 @@
                                     "killer_display_name": "lomogolfo45#9928",
                                     "killer_team": "Blue",
                                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "victim_display_name": "1Tap#HWI",
+                                    "victim_display_name": "PeekAndPray#SMURF",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 1912,
@@ -8478,7 +8478,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2373,
@@ -8568,7 +8568,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1550,
@@ -8619,7 +8619,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -8854,7 +8854,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -8894,7 +8894,7 @@
                                     "kill_time_in_round": 3701,
                                     "kill_time_in_match": 517404,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "cb65f5e1-f628-58c5-b051-ca84e3a0dc8e",
                                     "victim_display_name": "Samabi0006#twtch",
@@ -8993,7 +8993,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 187,
@@ -9322,7 +9322,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1352,
@@ -9618,7 +9618,7 @@
                                 },
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -9723,7 +9723,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1442,
@@ -9741,7 +9741,7 @@
                                     "killer_display_name": "Progrix#000",
                                     "killer_team": "Blue",
                                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "victim_display_name": "1Tap#HWI",
+                                    "victim_display_name": "PeekAndPray#SMURF",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 1418,
@@ -9964,7 +9964,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 399,
@@ -10121,7 +10121,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1444,
@@ -10283,7 +10283,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -10512,7 +10512,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 2,
                                     "headshots": 1,
@@ -10559,7 +10559,7 @@
                                     "killer_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
                                     "killer_team": "Blue",
                                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "victim_display_name": "1Tap#HWI",
+                                    "victim_display_name": "PeekAndPray#SMURF",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 1083,
@@ -11030,7 +11030,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1018,
@@ -11364,7 +11364,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -11386,7 +11386,7 @@
                                     "kill_time_in_round": 9700,
                                     "kill_time_in_match": 672785,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "d0641788-e3af-5b5e-9882-97f9e40e6e7a",
                                     "victim_display_name": "Progrix#000",
@@ -11475,7 +11475,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1083,
@@ -11601,7 +11601,7 @@
                             },
                             {
                                 "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                "player_display_name": "1Tap#HWI",
+                                "player_display_name": "PeekAndPray#SMURF",
                                 "player_team": "Red",
                                 "location": {
                                     "x": -1065,
@@ -11634,7 +11634,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 2,
                                     "headshots": 1,
@@ -11781,7 +11781,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -1270,
@@ -11948,7 +11948,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -177,
@@ -12292,7 +12292,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 957,
@@ -12356,7 +12356,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1942,
@@ -12444,7 +12444,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -12475,7 +12475,7 @@
                                     "kill_time_in_round": 10368,
                                     "kill_time_in_match": 741822,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "0c9ab221-bff2-5c54-805a-1ea8552c9e4a",
                                     "victim_display_name": "lomogolfo45#9928",
@@ -12564,7 +12564,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 157,
@@ -12585,7 +12585,7 @@
                                     "kill_time_in_round": 26874,
                                     "kill_time_in_match": 758328,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "33652ff4-5212-5900-bb72-3cbe260802bb",
                                     "victim_display_name": "Zazou#5791",
@@ -12644,7 +12644,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -454,
@@ -12921,7 +12921,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 434,
@@ -13042,7 +13042,7 @@
                                 },
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -13158,7 +13158,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 238,
@@ -13232,7 +13232,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 417,
@@ -13456,7 +13456,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -13514,7 +13514,7 @@
                                     "kill_time_in_round": 18745,
                                     "kill_time_in_match": 821625,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "bbfd08ac-9e63-5a0f-889b-b0c07fd82197",
                                     "victim_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
@@ -13603,7 +13603,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 34,
@@ -13624,7 +13624,7 @@
                                     "kill_time_in_round": 24055,
                                     "kill_time_in_match": 826935,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "d0641788-e3af-5b5e-9882-97f9e40e6e7a",
                                     "victim_display_name": "Progrix#000",
@@ -13693,7 +13693,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 438,
@@ -13714,7 +13714,7 @@
                                     "kill_time_in_round": 25055,
                                     "kill_time_in_match": 827935,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "33652ff4-5212-5900-bb72-3cbe260802bb",
                                     "victim_display_name": "Zazou#5791",
@@ -13763,7 +13763,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 417,
@@ -13789,7 +13789,7 @@
                                     "kill_time_in_round": 30923,
                                     "kill_time_in_match": 833803,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "0c9ab221-bff2-5c54-805a-1ea8552c9e4a",
                                     "victim_display_name": "lomogolfo45#9928",
@@ -13828,7 +13828,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1422,
@@ -13849,7 +13849,7 @@
                                     "kill_time_in_round": 40499,
                                     "kill_time_in_match": 843379,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "cb65f5e1-f628-58c5-b051-ca84e3a0dc8e",
                                     "victim_display_name": "Samabi0006#twtch",
@@ -13878,7 +13878,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2402,
@@ -13965,7 +13965,7 @@
                                 },
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 3,
                                     "headshots": 1,
@@ -14150,7 +14150,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 465,
@@ -14224,7 +14224,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1234,
@@ -14288,7 +14288,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2503,
@@ -14581,7 +14581,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 890,
@@ -14763,7 +14763,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -1119,
@@ -14910,7 +14910,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -1162,
@@ -15014,7 +15014,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -15062,7 +15062,7 @@
                         },
                         "planted_by": {
                             "puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "display_name": "1Tap#HWI",
+                            "display_name": "PeekAndPray#SMURF",
                             "team": "Red"
                         },
                         "plant_site": "A",
@@ -15080,7 +15080,7 @@
                             },
                             {
                                 "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                "player_display_name": "1Tap#HWI",
+                                "player_display_name": "PeekAndPray#SMURF",
                                 "player_team": "Red",
                                 "location": {
                                     "x": 2494,
@@ -15230,7 +15230,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4293,
@@ -15284,7 +15284,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2949,
@@ -15396,7 +15396,7 @@
                                 },
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -15482,7 +15482,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2928,
@@ -15609,7 +15609,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3989,
@@ -15766,7 +15766,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -1035,
@@ -15967,7 +15967,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -16025,7 +16025,7 @@
                                     "kill_time_in_round": 5084,
                                     "kill_time_in_match": 957128,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "33652ff4-5212-5900-bb72-3cbe260802bb",
                                     "victim_display_name": "Zazou#5791",
@@ -16124,7 +16124,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 39,
@@ -16139,7 +16139,7 @@
                                     "kill_time_in_round": 20762,
                                     "kill_time_in_match": 972806,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "d0641788-e3af-5b5e-9882-97f9e40e6e7a",
                                     "victim_display_name": "Progrix#000",
@@ -16218,7 +16218,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 267,
@@ -16239,7 +16239,7 @@
                                     "kill_time_in_round": 38579,
                                     "kill_time_in_match": 990623,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "bbfd08ac-9e63-5a0f-889b-b0c07fd82197",
                                     "victim_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
@@ -16278,7 +16278,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4484,
@@ -16299,7 +16299,7 @@
                                     "kill_time_in_round": 43897,
                                     "kill_time_in_match": 995941,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "bbfd08ac-9e63-5a0f-889b-b0c07fd82197",
                                     "victim_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
@@ -16328,7 +16328,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2549,
@@ -16492,7 +16492,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1361,
@@ -16589,7 +16589,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1122,
@@ -16697,7 +16697,7 @@
                                 },
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -16803,7 +16803,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1124,
@@ -16929,7 +16929,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1281,
@@ -16980,7 +16980,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -17209,7 +17209,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1817,
@@ -17313,7 +17313,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -17353,7 +17353,7 @@
                                     "kill_time_in_round": 21079,
                                     "kill_time_in_match": 1069026,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "d0641788-e3af-5b5e-9882-97f9e40e6e7a",
                                     "victim_display_name": "Progrix#000",
@@ -17432,7 +17432,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1062,
@@ -17458,7 +17458,7 @@
                                     "kill_time_in_round": 25408,
                                     "kill_time_in_match": 1073355,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "bbfd08ac-9e63-5a0f-889b-b0c07fd82197",
                                     "victim_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
@@ -17517,7 +17517,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1128,
@@ -17543,7 +17543,7 @@
                                     "kill_time_in_round": 30611,
                                     "kill_time_in_match": 1078558,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "33652ff4-5212-5900-bb72-3cbe260802bb",
                                     "victim_display_name": "Zazou#5791",
@@ -17582,7 +17582,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1486,
@@ -17660,7 +17660,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -17838,7 +17838,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -17890,7 +17890,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -18084,7 +18084,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1349,
@@ -18178,7 +18178,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 490,
@@ -18190,7 +18190,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "assistant_display_name": "1Tap#HWI",
+                                            "assistant_display_name": "PeekAndPray#SMURF",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -18324,7 +18324,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -18364,7 +18364,7 @@
                                     "kill_time_in_round": 9272,
                                     "kill_time_in_match": 1129461,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "0c9ab221-bff2-5c54-805a-1ea8552c9e4a",
                                     "victim_display_name": "lomogolfo45#9928",
@@ -18463,7 +18463,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 893,
@@ -18478,7 +18478,7 @@
                                     "kill_time_in_round": 20681,
                                     "kill_time_in_match": 1140870,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "33652ff4-5212-5900-bb72-3cbe260802bb",
                                     "victim_display_name": "Zazou#5791",
@@ -18547,7 +18547,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 397,
@@ -18568,7 +18568,7 @@
                                     "kill_time_in_round": 31462,
                                     "kill_time_in_match": 1151651,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "d0641788-e3af-5b5e-9882-97f9e40e6e7a",
                                     "victim_display_name": "Progrix#000",
@@ -18627,7 +18627,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2908,
@@ -18796,7 +18796,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 1,
@@ -18834,7 +18834,7 @@
                                     "killer_display_name": "Zazou#5791",
                                     "killer_team": "Blue",
                                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "victim_display_name": "1Tap#HWI",
+                                    "victim_display_name": "PeekAndPray#SMURF",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -1141,
@@ -19944,7 +19944,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -20027,7 +20027,7 @@
                                 },
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 1,
@@ -20143,7 +20143,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2045,
@@ -20250,7 +20250,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1124,
@@ -20449,7 +20449,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2078,
@@ -20700,7 +20700,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3201,
@@ -20846,7 +20846,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1456,
@@ -20858,7 +20858,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "assistant_display_name": "1Tap#HWI",
+                                            "assistant_display_name": "PeekAndPray#SMURF",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -20926,7 +20926,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3071,
@@ -21024,7 +21024,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -21046,7 +21046,7 @@
                                     "kill_time_in_round": 39912,
                                     "kill_time_in_match": 1355004,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "0c9ab221-bff2-5c54-805a-1ea8552c9e4a",
                                     "victim_display_name": "lomogolfo45#9928",
@@ -21095,7 +21095,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1302,
@@ -21347,7 +21347,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "assistant_display_name": "1Tap#HWI",
+                                            "assistant_display_name": "PeekAndPray#SMURF",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -21594,7 +21594,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 5,
                                     "headshots": 0,
@@ -21623,7 +21623,7 @@
                                     "killer_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
                                     "killer_team": "Blue",
                                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "victim_display_name": "1Tap#HWI",
+                                    "victim_display_name": "PeekAndPray#SMURF",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 1361,
@@ -21872,7 +21872,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1919,
@@ -22184,7 +22184,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1887,
@@ -22345,7 +22345,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -22605,7 +22605,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2939,
@@ -22699,7 +22699,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3033,
@@ -22816,7 +22816,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 959,
@@ -22867,7 +22867,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -22962,7 +22962,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2804,
@@ -23119,7 +23119,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3074,
@@ -23288,7 +23288,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2545,
@@ -23418,7 +23418,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -23458,7 +23458,7 @@
                                     "kill_time_in_round": 13421,
                                     "kill_time_in_match": 1502788,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "bbfd08ac-9e63-5a0f-889b-b0c07fd82197",
                                     "victim_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
@@ -23557,7 +23557,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1401,
@@ -23572,7 +23572,7 @@
                                     "kill_time_in_round": 35603,
                                     "kill_time_in_match": 1524970,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "cb65f5e1-f628-58c5-b051-ca84e3a0dc8e",
                                     "victim_display_name": "Samabi0006#twtch",
@@ -23611,7 +23611,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -157,
@@ -23626,7 +23626,7 @@
                                     "kill_time_in_round": 60137,
                                     "kill_time_in_match": 1549504,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "0c9ab221-bff2-5c54-805a-1ea8552c9e4a",
                                     "victim_display_name": "lomogolfo45#9928",
@@ -23655,7 +23655,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3332,
@@ -23805,7 +23805,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -1186,
@@ -23940,7 +23940,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -24108,7 +24108,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 288,
@@ -24322,7 +24322,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -24380,7 +24380,7 @@
                                     "kill_time_in_round": 6238,
                                     "kill_time_in_match": 1592748,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "cb65f5e1-f628-58c5-b051-ca84e3a0dc8e",
                                     "victim_display_name": "Samabi0006#twtch",
@@ -24469,7 +24469,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 395,
@@ -24484,7 +24484,7 @@
                                     "kill_time_in_round": 6651,
                                     "kill_time_in_match": 1593161,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "0c9ab221-bff2-5c54-805a-1ea8552c9e4a",
                                     "victim_display_name": "lomogolfo45#9928",
@@ -24563,7 +24563,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 395,
@@ -24578,7 +24578,7 @@
                                     "kill_time_in_round": 10152,
                                     "kill_time_in_match": 1596662,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "d0641788-e3af-5b5e-9882-97f9e40e6e7a",
                                     "victim_display_name": "Progrix#000",
@@ -24647,7 +24647,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 330,
@@ -24662,7 +24662,7 @@
                                     "kill_time_in_round": 12162,
                                     "kill_time_in_match": 1598672,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "bbfd08ac-9e63-5a0f-889b-b0c07fd82197",
                                     "victim_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
@@ -24721,7 +24721,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -266,
@@ -24736,7 +24736,7 @@
                                     "kill_time_in_round": 20743,
                                     "kill_time_in_match": 1607253,
                                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "killer_display_name": "1Tap#HWI",
+                                    "killer_display_name": "PeekAndPray#SMURF",
                                     "killer_team": "Red",
                                     "victim_puuid": "33652ff4-5212-5900-bb72-3cbe260802bb",
                                     "victim_display_name": "Zazou#5791",
@@ -24775,7 +24775,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -907,
@@ -24853,7 +24853,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -24990,7 +24990,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -922,
@@ -25187,7 +25187,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -1439,
@@ -25238,7 +25238,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "receiver_display_name": "1Tap#HWI",
+                                    "receiver_display_name": "PeekAndPray#SMURF",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -25258,7 +25258,7 @@
                                     "killer_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
                                     "killer_team": "Blue",
                                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                    "victim_display_name": "1Tap#HWI",
+                                    "victim_display_name": "PeekAndPray#SMURF",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -611,
@@ -25513,7 +25513,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 942,
@@ -25688,7 +25688,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 70,
@@ -25782,7 +25782,7 @@
                                         },
                                         {
                                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "player_display_name": "1Tap#HWI",
+                                            "player_display_name": "PeekAndPray#SMURF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -1131,
@@ -25891,7 +25891,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                                            "assistant_display_name": "1Tap#HWI",
+                                            "assistant_display_name": "PeekAndPray#SMURF",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -25973,7 +25973,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -26026,7 +26026,7 @@
                     "kill_time_in_match": 70321,
                     "round": 0,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "33652ff4-5212-5900-bb72-3cbe260802bb",
                     "victim_display_name": "Zazou#5791",
@@ -26125,7 +26125,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 543,
@@ -26144,7 +26144,7 @@
                     "killer_display_name": "lomogolfo45#9928",
                     "killer_team": "Blue",
                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "victim_display_name": "1Tap#HWI",
+                    "victim_display_name": "PeekAndPray#SMURF",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 588,
@@ -26818,7 +26818,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 473,
@@ -26929,7 +26929,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 490,
@@ -26951,7 +26951,7 @@
                     "kill_time_in_match": 152381,
                     "round": 1,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "bbfd08ac-9e63-5a0f-889b-b0c07fd82197",
                     "victim_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
@@ -27030,7 +27030,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 643,
@@ -27046,7 +27046,7 @@
                     "kill_time_in_match": 162203,
                     "round": 1,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "cb65f5e1-f628-58c5-b051-ca84e3a0dc8e",
                     "victim_display_name": "Samabi0006#twtch",
@@ -27115,7 +27115,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 63,
@@ -27134,7 +27134,7 @@
                     "killer_display_name": "lomogolfo45#9928",
                     "killer_team": "Blue",
                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "victim_display_name": "1Tap#HWI",
+                    "victim_display_name": "PeekAndPray#SMURF",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 738,
@@ -27425,7 +27425,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -964,
@@ -27444,7 +27444,7 @@
                     "killer_display_name": "Zazou#5791",
                     "killer_team": "Blue",
                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "victim_display_name": "1Tap#HWI",
+                    "victim_display_name": "PeekAndPray#SMURF",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -113,
@@ -27637,7 +27637,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "assistant_display_name": "1Tap#HWI",
+                            "assistant_display_name": "PeekAndPray#SMURF",
                             "assistant_team": "Red"
                         }
                     ]
@@ -27977,7 +27977,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 340,
@@ -28088,7 +28088,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 341,
@@ -28107,7 +28107,7 @@
                     "killer_display_name": "Progrix#000",
                     "killer_team": "Blue",
                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "victim_display_name": "1Tap#HWI",
+                    "victim_display_name": "PeekAndPray#SMURF",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 433,
@@ -28361,7 +28361,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "assistant_display_name": "1Tap#HWI",
+                            "assistant_display_name": "PeekAndPray#SMURF",
                             "assistant_team": "Red"
                         }
                     ]
@@ -28688,7 +28688,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -1487,
@@ -28793,7 +28793,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -139,
@@ -28888,7 +28888,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -663,
@@ -28973,7 +28973,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -455,
@@ -29048,7 +29048,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 490,
@@ -29070,7 +29070,7 @@
                     "kill_time_in_match": 472936,
                     "round": 4,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "33652ff4-5212-5900-bb72-3cbe260802bb",
                     "victim_display_name": "Zazou#5791",
@@ -29119,7 +29119,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1788,
@@ -29135,7 +29135,7 @@
                     "kill_time_in_match": 476699,
                     "round": 4,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "cb65f5e1-f628-58c5-b051-ca84e3a0dc8e",
                     "victim_display_name": "Samabi0006#twtch",
@@ -29174,7 +29174,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2299,
@@ -29190,7 +29190,7 @@
                     "kill_time_in_match": 517404,
                     "round": 5,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "cb65f5e1-f628-58c5-b051-ca84e3a0dc8e",
                     "victim_display_name": "Samabi0006#twtch",
@@ -29289,7 +29289,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 187,
@@ -29394,7 +29394,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2373,
@@ -29495,7 +29495,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1736,
@@ -29586,7 +29586,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1550,
@@ -29605,7 +29605,7 @@
                     "killer_display_name": "lomogolfo45#9928",
                     "killer_team": "Blue",
                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "victim_display_name": "1Tap#HWI",
+                    "victim_display_name": "PeekAndPray#SMURF",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 1912,
@@ -29958,7 +29958,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 399,
@@ -30074,7 +30074,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1352,
@@ -30169,7 +30169,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1442,
@@ -30254,7 +30254,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1444,
@@ -30273,7 +30273,7 @@
                     "killer_display_name": "Progrix#000",
                     "killer_team": "Blue",
                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "victim_display_name": "1Tap#HWI",
+                    "victim_display_name": "PeekAndPray#SMURF",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 1418,
@@ -30686,7 +30686,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1018,
@@ -30708,7 +30708,7 @@
                     "kill_time_in_match": 672785,
                     "round": 7,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "d0641788-e3af-5b5e-9882-97f9e40e6e7a",
                     "victim_display_name": "Progrix#000",
@@ -30797,7 +30797,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1083,
@@ -30822,7 +30822,7 @@
                     "killer_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
                     "killer_team": "Blue",
                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "victim_display_name": "1Tap#HWI",
+                    "victim_display_name": "PeekAndPray#SMURF",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 1083,
@@ -31311,7 +31311,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -177,
@@ -31327,7 +31327,7 @@
                     "kill_time_in_match": 741822,
                     "round": 8,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "0c9ab221-bff2-5c54-805a-1ea8552c9e4a",
                     "victim_display_name": "lomogolfo45#9928",
@@ -31416,7 +31416,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 157,
@@ -31517,7 +31517,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 957,
@@ -31602,7 +31602,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -1270,
@@ -31618,7 +31618,7 @@
                     "kill_time_in_match": 758328,
                     "round": 8,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "33652ff4-5212-5900-bb72-3cbe260802bb",
                     "victim_display_name": "Zazou#5791",
@@ -31677,7 +31677,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -454,
@@ -31742,7 +31742,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1942,
@@ -31857,7 +31857,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 238,
@@ -31873,7 +31873,7 @@
                     "kill_time_in_match": 821625,
                     "round": 9,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "bbfd08ac-9e63-5a0f-889b-b0c07fd82197",
                     "victim_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
@@ -31962,7 +31962,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 34,
@@ -32063,7 +32063,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 434,
@@ -32079,7 +32079,7 @@
                     "kill_time_in_match": 826935,
                     "round": 9,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "d0641788-e3af-5b5e-9882-97f9e40e6e7a",
                     "victim_display_name": "Progrix#000",
@@ -32148,7 +32148,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 438,
@@ -32229,7 +32229,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 417,
@@ -32245,7 +32245,7 @@
                     "kill_time_in_match": 827935,
                     "round": 9,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "33652ff4-5212-5900-bb72-3cbe260802bb",
                     "victim_display_name": "Zazou#5791",
@@ -32294,7 +32294,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 417,
@@ -32321,7 +32321,7 @@
                     "kill_time_in_match": 833803,
                     "round": 9,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "0c9ab221-bff2-5c54-805a-1ea8552c9e4a",
                     "victim_display_name": "lomogolfo45#9928",
@@ -32360,7 +32360,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1422,
@@ -32382,7 +32382,7 @@
                     "kill_time_in_match": 843379,
                     "round": 9,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "cb65f5e1-f628-58c5-b051-ca84e3a0dc8e",
                     "victim_display_name": "Samabi0006#twtch",
@@ -32411,7 +32411,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2402,
@@ -32526,7 +32526,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -1119,
@@ -32631,7 +32631,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 465,
@@ -32726,7 +32726,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -1162,
@@ -32817,7 +32817,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 890,
@@ -32898,7 +32898,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1234,
@@ -32963,7 +32963,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2503,
@@ -32979,7 +32979,7 @@
                     "kill_time_in_match": 957128,
                     "round": 11,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "33652ff4-5212-5900-bb72-3cbe260802bb",
                     "victim_display_name": "Zazou#5791",
@@ -33078,7 +33078,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 39,
@@ -33183,7 +33183,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -1035,
@@ -33199,7 +33199,7 @@
                     "kill_time_in_match": 972806,
                     "round": 11,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "d0641788-e3af-5b5e-9882-97f9e40e6e7a",
                     "victim_display_name": "Progrix#000",
@@ -33278,7 +33278,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 267,
@@ -33369,7 +33369,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2928,
@@ -33444,7 +33444,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3989,
@@ -33509,7 +33509,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 4293,
@@ -33525,7 +33525,7 @@
                     "kill_time_in_match": 990623,
                     "round": 11,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "bbfd08ac-9e63-5a0f-889b-b0c07fd82197",
                     "victim_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
@@ -33564,7 +33564,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 4484,
@@ -33625,7 +33625,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2949,
@@ -33641,7 +33641,7 @@
                     "kill_time_in_match": 995941,
                     "round": 11,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "bbfd08ac-9e63-5a0f-889b-b0c07fd82197",
                     "victim_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
@@ -33670,7 +33670,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2549,
@@ -33785,7 +33785,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1817,
@@ -33896,7 +33896,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1124,
@@ -33912,7 +33912,7 @@
                     "kill_time_in_match": 1069026,
                     "round": 12,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "d0641788-e3af-5b5e-9882-97f9e40e6e7a",
                     "victim_display_name": "Progrix#000",
@@ -33991,7 +33991,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1062,
@@ -34087,7 +34087,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1361,
@@ -34103,7 +34103,7 @@
                     "kill_time_in_match": 1073355,
                     "round": 12,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "bbfd08ac-9e63-5a0f-889b-b0c07fd82197",
                     "victim_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
@@ -34162,7 +34162,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1128,
@@ -34238,7 +34238,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1281,
@@ -34254,7 +34254,7 @@
                     "kill_time_in_match": 1078558,
                     "round": 12,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "33652ff4-5212-5900-bb72-3cbe260802bb",
                     "victim_display_name": "Zazou#5791",
@@ -34293,7 +34293,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1486,
@@ -34338,7 +34338,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1122,
@@ -34360,7 +34360,7 @@
                     "kill_time_in_match": 1129461,
                     "round": 13,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "0c9ab221-bff2-5c54-805a-1ea8552c9e4a",
                     "victim_display_name": "lomogolfo45#9928",
@@ -34459,7 +34459,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 893,
@@ -34564,7 +34564,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1349,
@@ -34659,7 +34659,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 490,
@@ -34671,7 +34671,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "assistant_display_name": "1Tap#HWI",
+                            "assistant_display_name": "PeekAndPray#SMURF",
                             "assistant_team": "Red"
                         }
                     ]
@@ -34681,7 +34681,7 @@
                     "kill_time_in_match": 1140870,
                     "round": 13,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "33652ff4-5212-5900-bb72-3cbe260802bb",
                     "victim_display_name": "Zazou#5791",
@@ -34750,7 +34750,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 397,
@@ -34772,7 +34772,7 @@
                     "kill_time_in_match": 1151651,
                     "round": 13,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "d0641788-e3af-5b5e-9882-97f9e40e6e7a",
                     "victim_display_name": "Progrix#000",
@@ -34831,7 +34831,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2908,
@@ -34856,7 +34856,7 @@
                     "killer_display_name": "Zazou#5791",
                     "killer_team": "Blue",
                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "victim_display_name": "1Tap#HWI",
+                    "victim_display_name": "PeekAndPray#SMURF",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -1141,
@@ -35598,7 +35598,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2045,
@@ -35703,7 +35703,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3201,
@@ -35798,7 +35798,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2078,
@@ -35883,7 +35883,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1456,
@@ -35895,7 +35895,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "assistant_display_name": "1Tap#HWI",
+                            "assistant_display_name": "PeekAndPray#SMURF",
                             "assistant_team": "Red"
                         }
                     ]
@@ -35964,7 +35964,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3071,
@@ -35980,7 +35980,7 @@
                     "kill_time_in_match": 1355004,
                     "round": 15,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "0c9ab221-bff2-5c54-805a-1ea8552c9e4a",
                     "victim_display_name": "lomogolfo45#9928",
@@ -36029,7 +36029,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1302,
@@ -36084,7 +36084,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1124,
@@ -36199,7 +36199,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1919,
@@ -36304,7 +36304,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1887,
@@ -36334,7 +36334,7 @@
                     "killer_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
                     "killer_team": "Blue",
                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "victim_display_name": "1Tap#HWI",
+                    "victim_display_name": "PeekAndPray#SMURF",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 1361,
@@ -36659,7 +36659,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "assistant_display_name": "1Tap#HWI",
+                            "assistant_display_name": "PeekAndPray#SMURF",
                             "assistant_team": "Red"
                         }
                     ]
@@ -36730,7 +36730,7 @@
                     "kill_time_in_match": 1502788,
                     "round": 17,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "bbfd08ac-9e63-5a0f-889b-b0c07fd82197",
                     "victim_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
@@ -36829,7 +36829,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1401,
@@ -36944,7 +36944,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2939,
@@ -37049,7 +37049,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3074,
@@ -37144,7 +37144,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3033,
@@ -37229,7 +37229,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2804,
@@ -37304,7 +37304,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2545,
@@ -37369,7 +37369,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 959,
@@ -37385,7 +37385,7 @@
                     "kill_time_in_match": 1524970,
                     "round": 17,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "cb65f5e1-f628-58c5-b051-ca84e3a0dc8e",
                     "victim_display_name": "Samabi0006#twtch",
@@ -37424,7 +37424,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -157,
@@ -37440,7 +37440,7 @@
                     "kill_time_in_match": 1549504,
                     "round": 17,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "0c9ab221-bff2-5c54-805a-1ea8552c9e4a",
                     "victim_display_name": "lomogolfo45#9928",
@@ -37469,7 +37469,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3332,
@@ -37590,7 +37590,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 288,
@@ -37606,7 +37606,7 @@
                     "kill_time_in_match": 1592748,
                     "round": 18,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "cb65f5e1-f628-58c5-b051-ca84e3a0dc8e",
                     "victim_display_name": "Samabi0006#twtch",
@@ -37695,7 +37695,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 395,
@@ -37711,7 +37711,7 @@
                     "kill_time_in_match": 1593161,
                     "round": 18,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "0c9ab221-bff2-5c54-805a-1ea8552c9e4a",
                     "victim_display_name": "lomogolfo45#9928",
@@ -37790,7 +37790,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 395,
@@ -37806,7 +37806,7 @@
                     "kill_time_in_match": 1596662,
                     "round": 18,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "d0641788-e3af-5b5e-9882-97f9e40e6e7a",
                     "victim_display_name": "Progrix#000",
@@ -37875,7 +37875,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 330,
@@ -37891,7 +37891,7 @@
                     "kill_time_in_match": 1598672,
                     "round": 18,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "bbfd08ac-9e63-5a0f-889b-b0c07fd82197",
                     "victim_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
@@ -37950,7 +37950,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -266,
@@ -38015,7 +38015,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -1186,
@@ -38031,7 +38031,7 @@
                     "kill_time_in_match": 1607253,
                     "round": 18,
                     "killer_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "killer_display_name": "1Tap#HWI",
+                    "killer_display_name": "PeekAndPray#SMURF",
                     "killer_team": "Red",
                     "victim_puuid": "33652ff4-5212-5900-bb72-3cbe260802bb",
                     "victim_display_name": "Zazou#5791",
@@ -38070,7 +38070,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -907,
@@ -38185,7 +38185,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 942,
@@ -38290,7 +38290,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": 70,
@@ -38385,7 +38385,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -1131,
@@ -38470,7 +38470,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -1439,
@@ -38545,7 +38545,7 @@
                         },
                         {
                             "player_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "player_display_name": "1Tap#HWI",
+                            "player_display_name": "PeekAndPray#SMURF",
                             "player_team": "Red",
                             "location": {
                                 "x": -922,
@@ -38570,7 +38570,7 @@
                     "killer_display_name": "\u6709\u70b9\u85af\u6c41 Shuzhi#\u5b9d\u5b9d\u519b\u56e2",
                     "killer_team": "Blue",
                     "victim_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                    "victim_display_name": "1Tap#HWI",
+                    "victim_display_name": "PeekAndPray#SMURF",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -611,
@@ -38728,7 +38728,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "5a299f45-19cb-5f26-99e0-b15ea175b09c",
-                            "assistant_display_name": "1Tap#HWI",
+                            "assistant_display_name": "PeekAndPray#SMURF",
                             "assistant_team": "Red"
                         }
                     ]
