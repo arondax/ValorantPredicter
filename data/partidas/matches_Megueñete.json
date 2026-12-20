@@ -27,7 +27,7 @@
                 "all_players": [
                     {
                         "puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                        "name": "Vox",
+                        "name": "Carla",
                         "tag": "TNF",
                         "team": "Red",
                         "level": 123,
@@ -759,7 +759,7 @@
                 "red": [
                     {
                         "puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                        "name": "Vox",
+                        "name": "Carla",
                         "tag": "TNF",
                         "team": "Red",
                         "level": 123,
@@ -1732,7 +1732,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -1754,7 +1754,7 @@
                                     "kill_time_in_round": 45733,
                                     "kill_time_in_match": 100797,
                                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "killer_display_name": "Vox#TNF",
+                                    "killer_display_name": "Carla#TNF",
                                     "killer_team": "Red",
                                     "victim_puuid": "823cbcf6-5edb-5a9c-a023-5ec2da5e85bc",
                                     "victim_display_name": "\u30e1\u30a4\u30b3\u30f3#107",
@@ -1793,7 +1793,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3364,
@@ -2010,7 +2010,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3318,
@@ -2261,7 +2261,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "receiver_display_name": "Vox#TNF",
+                                    "receiver_display_name": "Carla#TNF",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 0,
@@ -2290,7 +2290,7 @@
                                     "killer_display_name": "spare no4#cid",
                                     "killer_team": "Blue",
                                     "victim_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "victim_display_name": "Vox#TNF",
+                                    "victim_display_name": "Carla#TNF",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 2676,
@@ -2422,7 +2422,7 @@
                                 },
                                 {
                                     "receiver_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "receiver_display_name": "Vox#TNF",
+                                    "receiver_display_name": "Carla#TNF",
                                     "receiver_team": "Red",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -2549,7 +2549,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2894,
@@ -3167,7 +3167,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -3270,7 +3270,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1485,
@@ -3423,7 +3423,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "receiver_display_name": "Vox#TNF",
+                                    "receiver_display_name": "Carla#TNF",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 1,
@@ -3452,7 +3452,7 @@
                                     "killer_display_name": "spare no4#cid",
                                     "killer_team": "Blue",
                                     "victim_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "victim_display_name": "Vox#TNF",
+                                    "victim_display_name": "Carla#TNF",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 2514,
@@ -3739,7 +3739,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1476,
@@ -3905,7 +3905,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2315,
@@ -4107,7 +4107,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "receiver_display_name": "Vox#TNF",
+                                    "receiver_display_name": "Carla#TNF",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -4145,7 +4145,7 @@
                                     "killer_display_name": "Deadlock to inmo#999",
                                     "killer_team": "Blue",
                                     "victim_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "victim_display_name": "Vox#TNF",
+                                    "victim_display_name": "Carla#TNF",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 360,
@@ -4425,7 +4425,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -4902,7 +4902,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 378,
@@ -5265,7 +5265,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2595,
@@ -5369,7 +5369,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3523,
@@ -5445,7 +5445,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -5619,7 +5619,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1707,
@@ -5723,7 +5723,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1530,
@@ -5810,7 +5810,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "receiver_display_name": "Vox#TNF",
+                                    "receiver_display_name": "Carla#TNF",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -5830,7 +5830,7 @@
                                     "killer_display_name": "spare no4#cid",
                                     "killer_team": "Blue",
                                     "victim_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "victim_display_name": "Vox#TNF",
+                                    "victim_display_name": "Carla#TNF",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 5442,
@@ -6190,7 +6190,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "assistant_display_name": "Vox#TNF",
+                                            "assistant_display_name": "Carla#TNF",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -6308,7 +6308,7 @@
                             },
                             {
                                 "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                "player_display_name": "Vox#TNF",
+                                "player_display_name": "Carla#TNF",
                                 "player_team": "Red",
                                 "location": {
                                     "x": -870,
@@ -6426,7 +6426,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -499,
@@ -6500,7 +6500,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -346,
@@ -6666,7 +6666,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -6797,7 +6797,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 405,
@@ -6901,7 +6901,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 196,
@@ -6953,7 +6953,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "assistant_display_name": "Vox#TNF",
+                                            "assistant_display_name": "Carla#TNF",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -7040,7 +7040,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "receiver_display_name": "Vox#TNF",
+                                    "receiver_display_name": "Carla#TNF",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 0,
@@ -7148,7 +7148,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -128,
@@ -7337,7 +7337,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -61,
@@ -7457,7 +7457,7 @@
                             },
                             {
                                 "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                "player_display_name": "Vox#TNF",
+                                "player_display_name": "Carla#TNF",
                                 "player_team": "Red",
                                 "location": {
                                     "x": 2234,
@@ -7605,7 +7605,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 132,
@@ -7709,7 +7709,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 357,
@@ -7919,7 +7919,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -8021,7 +8021,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 109,
@@ -8125,7 +8125,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2954,
@@ -8261,7 +8261,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2683,
@@ -8752,7 +8752,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -9156,7 +9156,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "assistant_display_name": "Vox#TNF",
+                                            "assistant_display_name": "Carla#TNF",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -9255,7 +9255,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "receiver_display_name": "Vox#TNF",
+                                    "receiver_display_name": "Carla#TNF",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 2,
@@ -9275,7 +9275,7 @@
                                     "killer_display_name": "spare no4#cid",
                                     "killer_team": "Blue",
                                     "victim_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "victim_display_name": "Vox#TNF",
+                                    "victim_display_name": "Carla#TNF",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -269,
@@ -9765,7 +9765,7 @@
                         "player_locations_on_plant": [
                             {
                                 "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                "player_display_name": "Vox#TNF",
+                                "player_display_name": "Carla#TNF",
                                 "player_team": "Red",
                                 "location": {
                                     "x": 1393,
@@ -9956,7 +9956,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2270,
@@ -10104,7 +10104,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -10144,7 +10144,7 @@
                                     "kill_time_in_round": 1861,
                                     "kill_time_in_match": 687222,
                                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "killer_display_name": "Vox#TNF",
+                                    "killer_display_name": "Carla#TNF",
                                     "killer_team": "Red",
                                     "victim_puuid": "b399b3ee-123c-5989-a6e6-def65c39f39a",
                                     "victim_display_name": "Deadlock to inmo#999",
@@ -10183,7 +10183,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1951,
@@ -10258,7 +10258,7 @@
                                     "kill_time_in_round": 26577,
                                     "kill_time_in_match": 711938,
                                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "killer_display_name": "Vox#TNF",
+                                    "killer_display_name": "Carla#TNF",
                                     "killer_team": "Red",
                                     "victim_puuid": "7d7063d1-03d6-58e2-8fa6-3b9ea9d129e4",
                                     "victim_display_name": "spare no4#cid",
@@ -10277,7 +10277,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1874,
@@ -10441,7 +10441,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1978,
@@ -10664,7 +10664,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "receiver_display_name": "Vox#TNF",
+                                    "receiver_display_name": "Carla#TNF",
                                     "receiver_team": "Red",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -10716,7 +10716,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "receiver_display_name": "Vox#TNF",
+                                    "receiver_display_name": "Carla#TNF",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -10736,7 +10736,7 @@
                                     "killer_display_name": "\u30e1\u30a4\u30b3\u30f3#107",
                                     "killer_team": "Blue",
                                     "victim_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "victim_display_name": "Vox#TNF",
+                                    "victim_display_name": "Carla#TNF",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 2251,
@@ -11037,7 +11037,7 @@
                         "player_locations_on_plant": [
                             {
                                 "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                "player_display_name": "Vox#TNF",
+                                "player_display_name": "Carla#TNF",
                                 "player_team": "Red",
                                 "location": {
                                     "x": -184,
@@ -11250,7 +11250,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -357,
@@ -11356,7 +11356,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -11405,7 +11405,7 @@
                                     "kill_time_in_round": 6694,
                                     "kill_time_in_match": 779210,
                                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "killer_display_name": "Vox#TNF",
+                                    "killer_display_name": "Carla#TNF",
                                     "killer_team": "Red",
                                     "victim_puuid": "7d7063d1-03d6-58e2-8fa6-3b9ea9d129e4",
                                     "victim_display_name": "spare no4#cid",
@@ -11444,7 +11444,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -335,
@@ -11509,7 +11509,7 @@
                                     "kill_time_in_round": 7803,
                                     "kill_time_in_match": 780319,
                                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "killer_display_name": "Vox#TNF",
+                                    "killer_display_name": "Carla#TNF",
                                     "killer_team": "Red",
                                     "victim_puuid": "b399b3ee-123c-5989-a6e6-def65c39f39a",
                                     "victim_display_name": "Deadlock to inmo#999",
@@ -11538,7 +11538,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -159,
@@ -11603,7 +11603,7 @@
                                     "kill_time_in_round": 24043,
                                     "kill_time_in_match": 796559,
                                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "killer_display_name": "Vox#TNF",
+                                    "killer_display_name": "Carla#TNF",
                                     "killer_team": "Red",
                                     "victim_puuid": "9d811ee7-4cef-5c5f-9eda-e03fb1b8889c",
                                     "victim_display_name": "Salitro\u30c4#SAUCE",
@@ -11622,7 +11622,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -554,
@@ -11677,7 +11677,7 @@
                                     "kill_time_in_round": 35207,
                                     "kill_time_in_match": 807723,
                                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "killer_display_name": "Vox#TNF",
+                                    "killer_display_name": "Carla#TNF",
                                     "killer_team": "Red",
                                     "victim_puuid": "823cbcf6-5edb-5a9c-a023-5ec2da5e85bc",
                                     "victim_display_name": "\u30e1\u30a4\u30b3\u30f3#107",
@@ -11696,7 +11696,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": -433,
@@ -11865,7 +11865,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 399,
@@ -12153,7 +12153,7 @@
                         "player_locations_on_plant": [
                             {
                                 "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                "player_display_name": "Vox#TNF",
+                                "player_display_name": "Carla#TNF",
                                 "player_team": "Red",
                                 "location": {
                                     "x": 5548,
@@ -12313,7 +12313,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2459,
@@ -12413,7 +12413,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2661,
@@ -12550,7 +12550,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2539,
@@ -12656,7 +12656,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -12696,7 +12696,7 @@
                                     "kill_time_in_round": 18435,
                                     "kill_time_in_match": 863169,
                                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "killer_display_name": "Vox#TNF",
+                                    "killer_display_name": "Carla#TNF",
                                     "killer_team": "Red",
                                     "victim_puuid": "b399b3ee-123c-5989-a6e6-def65c39f39a",
                                     "victim_display_name": "Deadlock to inmo#999",
@@ -12725,7 +12725,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2445,
@@ -12806,7 +12806,7 @@
                                     "kill_time_in_round": 93968,
                                     "kill_time_in_match": 938702,
                                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "killer_display_name": "Vox#TNF",
+                                    "killer_display_name": "Carla#TNF",
                                     "killer_team": "Red",
                                     "victim_puuid": "80b56775-dfd7-5db8-a8b8-bca5a7d40afa",
                                     "victim_display_name": "Effectx#SIUU",
@@ -12825,7 +12825,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 5716,
@@ -12866,7 +12866,7 @@
                                     "kill_time_in_round": 125807,
                                     "kill_time_in_match": 970541,
                                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "killer_display_name": "Vox#TNF",
+                                    "killer_display_name": "Carla#TNF",
                                     "killer_team": "Red",
                                     "victim_puuid": "7d7063d1-03d6-58e2-8fa6-3b9ea9d129e4",
                                     "victim_display_name": "spare no4#cid",
@@ -12885,7 +12885,7 @@
                                     "player_locations_on_kill": [
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 5864,
@@ -13050,7 +13050,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2464,
@@ -13141,7 +13141,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "receiver_display_name": "Vox#TNF",
+                                    "receiver_display_name": "Carla#TNF",
                                     "receiver_team": "Red",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -13342,7 +13342,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 5359,
@@ -13442,7 +13442,7 @@
                             },
                             {
                                 "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                "player_display_name": "Vox#TNF",
+                                "player_display_name": "Carla#TNF",
                                 "player_team": "Red",
                                 "location": {
                                     "x": 2396,
@@ -13646,7 +13646,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -13677,7 +13677,7 @@
                                     "kill_time_in_round": 14031,
                                     "kill_time_in_match": 1021581,
                                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "killer_display_name": "Vox#TNF",
+                                    "killer_display_name": "Carla#TNF",
                                     "killer_team": "Red",
                                     "victim_puuid": "b399b3ee-123c-5989-a6e6-def65c39f39a",
                                     "victim_display_name": "Deadlock to inmo#999",
@@ -13716,7 +13716,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2444,
@@ -13781,7 +13781,7 @@
                                     "kill_time_in_round": 29750,
                                     "kill_time_in_match": 1037300,
                                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "killer_display_name": "Vox#TNF",
+                                    "killer_display_name": "Carla#TNF",
                                     "killer_team": "Red",
                                     "victim_puuid": "823cbcf6-5edb-5a9c-a023-5ec2da5e85bc",
                                     "victim_display_name": "\u30e1\u30a4\u30b3\u30f3#107",
@@ -13810,7 +13810,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2205,
@@ -13966,7 +13966,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2268,
@@ -14066,7 +14066,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2497,
@@ -14219,7 +14219,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2255,
@@ -14352,7 +14352,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "receiver_display_name": "Vox#TNF",
+                                    "receiver_display_name": "Carla#TNF",
                                     "receiver_team": "Red",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -14517,7 +14517,7 @@
                             },
                             {
                                 "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                "player_display_name": "Vox#TNF",
+                                "player_display_name": "Carla#TNF",
                                 "player_team": "Red",
                                 "location": {
                                     "x": 3337,
@@ -14749,7 +14749,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2122,
@@ -14846,7 +14846,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "damage_events": [],
                             "damage": 0,
@@ -14968,7 +14968,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2670,
@@ -15239,7 +15239,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2063,
@@ -15471,7 +15471,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1936,
@@ -15551,7 +15551,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1915,
@@ -15615,7 +15615,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 1826,
@@ -15690,7 +15690,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3990,
@@ -15915,7 +15915,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -15937,7 +15937,7 @@
                                     "kill_time_in_round": 23001,
                                     "kill_time_in_match": 1188852,
                                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "killer_display_name": "Vox#TNF",
+                                    "killer_display_name": "Carla#TNF",
                                     "killer_team": "Red",
                                     "victim_puuid": "7d7063d1-03d6-58e2-8fa6-3b9ea9d129e4",
                                     "victim_display_name": "spare no4#cid",
@@ -15966,7 +15966,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 2695,
@@ -16121,7 +16121,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4776,
@@ -16225,7 +16225,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3769,
@@ -16325,7 +16325,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3439,
@@ -16477,7 +16477,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3702,
@@ -16624,7 +16624,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3263,
@@ -17008,7 +17008,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6039,
@@ -17094,7 +17094,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -17134,7 +17134,7 @@
                                     "kill_time_in_round": 20726,
                                     "kill_time_in_match": 1246584,
                                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "killer_display_name": "Vox#TNF",
+                                    "killer_display_name": "Carla#TNF",
                                     "killer_team": "Red",
                                     "victim_puuid": "823cbcf6-5edb-5a9c-a023-5ec2da5e85bc",
                                     "victim_display_name": "\u30e1\u30a4\u30b3\u30f3#107",
@@ -17183,7 +17183,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6057,
@@ -17248,7 +17248,7 @@
                                     "kill_time_in_round": 24465,
                                     "kill_time_in_match": 1250323,
                                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "killer_display_name": "Vox#TNF",
+                                    "killer_display_name": "Carla#TNF",
                                     "killer_team": "Red",
                                     "victim_puuid": "9d811ee7-4cef-5c5f-9eda-e03fb1b8889c",
                                     "victim_display_name": "Salitro\u30c4#SAUCE",
@@ -17287,7 +17287,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6039,
@@ -17332,7 +17332,7 @@
                                     "kill_time_in_round": 33346,
                                     "kill_time_in_match": 1259204,
                                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "killer_display_name": "Vox#TNF",
+                                    "killer_display_name": "Carla#TNF",
                                     "killer_team": "Red",
                                     "victim_puuid": "b399b3ee-123c-5989-a6e6-def65c39f39a",
                                     "victim_display_name": "Deadlock to inmo#999",
@@ -17361,7 +17361,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6411,
@@ -17488,7 +17488,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 7305,
@@ -17615,7 +17615,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 6057,
@@ -17913,7 +17913,7 @@
                             },
                             {
                                 "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                "player_display_name": "Vox#TNF",
+                                "player_display_name": "Carla#TNF",
                                 "player_team": "Red",
                                 "location": {
                                     "x": 338,
@@ -18056,7 +18056,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 4540,
@@ -18265,7 +18265,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3224,
@@ -18393,7 +18393,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -18415,7 +18415,7 @@
                                     "kill_time_in_round": 6137,
                                     "kill_time_in_match": 1303137,
                                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "killer_display_name": "Vox#TNF",
+                                    "killer_display_name": "Carla#TNF",
                                     "killer_team": "Red",
                                     "victim_puuid": "7d7063d1-03d6-58e2-8fa6-3b9ea9d129e4",
                                     "victim_display_name": "spare no4#cid",
@@ -18464,7 +18464,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3670,
@@ -18704,7 +18704,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "receiver_display_name": "Vox#TNF",
+                                    "receiver_display_name": "Carla#TNF",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -18765,7 +18765,7 @@
                                 },
                                 {
                                     "receiver_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "receiver_display_name": "Vox#TNF",
+                                    "receiver_display_name": "Carla#TNF",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -18821,7 +18821,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3036,
@@ -18865,7 +18865,7 @@
                                     "killer_display_name": "\u30e1\u30a4\u30b3\u30f3#107",
                                     "killer_team": "Blue",
                                     "victim_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                    "victim_display_name": "Vox#TNF",
+                                    "victim_display_name": "Carla#TNF",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 41,
@@ -19066,7 +19066,7 @@
                                         },
                                         {
                                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                                            "player_display_name": "Vox#TNF",
+                                            "player_display_name": "Carla#TNF",
                                             "player_team": "Red",
                                             "location": {
                                                 "x": 3672,
@@ -19212,7 +19212,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2894,
@@ -19317,7 +19317,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3318,
@@ -19389,7 +19389,7 @@
                     "kill_time_in_match": 100797,
                     "round": 0,
                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "killer_display_name": "Vox#TNF",
+                    "killer_display_name": "Carla#TNF",
                     "killer_team": "Red",
                     "victim_puuid": "823cbcf6-5edb-5a9c-a023-5ec2da5e85bc",
                     "victim_display_name": "\u30e1\u30a4\u30b3\u30f3#107",
@@ -19428,7 +19428,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3364,
@@ -19487,7 +19487,7 @@
                     "killer_display_name": "spare no4#cid",
                     "killer_team": "Blue",
                     "victim_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "victim_display_name": "Vox#TNF",
+                    "victim_display_name": "Carla#TNF",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 2676,
@@ -19821,7 +19821,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1485,
@@ -19936,7 +19936,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1476,
@@ -20041,7 +20041,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2315,
@@ -20100,7 +20100,7 @@
                     "killer_display_name": "spare no4#cid",
                     "killer_team": "Blue",
                     "victim_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "victim_display_name": "Vox#TNF",
+                    "victim_display_name": "Carla#TNF",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 2514,
@@ -20477,7 +20477,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 378,
@@ -20546,7 +20546,7 @@
                     "killer_display_name": "Deadlock to inmo#999",
                     "killer_team": "Blue",
                     "victim_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "victim_display_name": "Vox#TNF",
+                    "victim_display_name": "Carla#TNF",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 360,
@@ -21023,7 +21023,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2595,
@@ -21138,7 +21138,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1707,
@@ -21243,7 +21243,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1530,
@@ -21334,7 +21334,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3523,
@@ -21383,7 +21383,7 @@
                     "killer_display_name": "spare no4#cid",
                     "killer_team": "Blue",
                     "victim_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "victim_display_name": "Vox#TNF",
+                    "victim_display_name": "Carla#TNF",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 5442,
@@ -21571,7 +21571,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "assistant_display_name": "Vox#TNF",
+                            "assistant_display_name": "Carla#TNF",
                             "assistant_team": "Red"
                         }
                     ]
@@ -21675,7 +21675,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": -61,
@@ -21780,7 +21780,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 405,
@@ -21885,7 +21885,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 196,
@@ -21937,7 +21937,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "assistant_display_name": "Vox#TNF",
+                            "assistant_display_name": "Carla#TNF",
                             "assistant_team": "Red"
                         }
                     ]
@@ -21986,7 +21986,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": -128,
@@ -22061,7 +22061,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": -499,
@@ -22136,7 +22136,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": -346,
@@ -22217,7 +22217,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 132,
@@ -22322,7 +22322,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 109,
@@ -22427,7 +22427,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 357,
@@ -22533,7 +22533,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2683,
@@ -22618,7 +22618,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2954,
@@ -22667,7 +22667,7 @@
                     "killer_display_name": "spare no4#cid",
                     "killer_team": "Blue",
                     "victim_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "victim_display_name": "Vox#TNF",
+                    "victim_display_name": "Carla#TNF",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -269,
@@ -23200,7 +23200,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "assistant_display_name": "Vox#TNF",
+                            "assistant_display_name": "Carla#TNF",
                             "assistant_team": "Red"
                         }
                     ]
@@ -23265,7 +23265,7 @@
                     "kill_time_in_match": 687222,
                     "round": 7,
                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "killer_display_name": "Vox#TNF",
+                    "killer_display_name": "Carla#TNF",
                     "killer_team": "Red",
                     "victim_puuid": "b399b3ee-123c-5989-a6e6-def65c39f39a",
                     "victim_display_name": "Deadlock to inmo#999",
@@ -23304,7 +23304,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1951,
@@ -23409,7 +23409,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2270,
@@ -23504,7 +23504,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1978,
@@ -23586,7 +23586,7 @@
                     "kill_time_in_match": 711938,
                     "round": 7,
                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "killer_display_name": "Vox#TNF",
+                    "killer_display_name": "Carla#TNF",
                     "killer_team": "Red",
                     "victim_puuid": "7d7063d1-03d6-58e2-8fa6-3b9ea9d129e4",
                     "victim_display_name": "spare no4#cid",
@@ -23605,7 +23605,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1874,
@@ -23674,7 +23674,7 @@
                     "killer_display_name": "\u30e1\u30a4\u30b3\u30f3#107",
                     "killer_team": "Blue",
                     "victim_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "victim_display_name": "Vox#TNF",
+                    "victim_display_name": "Carla#TNF",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 2251,
@@ -23922,7 +23922,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": -357,
@@ -23998,7 +23998,7 @@
                     "kill_time_in_match": 779210,
                     "round": 8,
                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "killer_display_name": "Vox#TNF",
+                    "killer_display_name": "Carla#TNF",
                     "killer_team": "Red",
                     "victim_puuid": "7d7063d1-03d6-58e2-8fa6-3b9ea9d129e4",
                     "victim_display_name": "spare no4#cid",
@@ -24037,7 +24037,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": -335,
@@ -24103,7 +24103,7 @@
                     "kill_time_in_match": 780319,
                     "round": 8,
                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "killer_display_name": "Vox#TNF",
+                    "killer_display_name": "Carla#TNF",
                     "killer_team": "Red",
                     "victim_puuid": "b399b3ee-123c-5989-a6e6-def65c39f39a",
                     "victim_display_name": "Deadlock to inmo#999",
@@ -24132,7 +24132,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": -159,
@@ -24217,7 +24217,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 399,
@@ -24283,7 +24283,7 @@
                     "kill_time_in_match": 796559,
                     "round": 8,
                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "killer_display_name": "Vox#TNF",
+                    "killer_display_name": "Carla#TNF",
                     "killer_team": "Red",
                     "victim_puuid": "9d811ee7-4cef-5c5f-9eda-e03fb1b8889c",
                     "victim_display_name": "Salitro\u30c4#SAUCE",
@@ -24302,7 +24302,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": -554,
@@ -24358,7 +24358,7 @@
                     "kill_time_in_match": 807723,
                     "round": 8,
                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "killer_display_name": "Vox#TNF",
+                    "killer_display_name": "Carla#TNF",
                     "killer_team": "Red",
                     "victim_puuid": "823cbcf6-5edb-5a9c-a023-5ec2da5e85bc",
                     "victim_display_name": "\u30e1\u30a4\u30b3\u30f3#107",
@@ -24377,7 +24377,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": -433,
@@ -24462,7 +24462,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2539,
@@ -24538,7 +24538,7 @@
                     "kill_time_in_match": 863169,
                     "round": 9,
                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "killer_display_name": "Vox#TNF",
+                    "killer_display_name": "Carla#TNF",
                     "killer_team": "Red",
                     "victim_puuid": "b399b3ee-123c-5989-a6e6-def65c39f39a",
                     "victim_display_name": "Deadlock to inmo#999",
@@ -24567,7 +24567,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2445,
@@ -24678,7 +24678,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2459,
@@ -24779,7 +24779,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2464,
@@ -24864,7 +24864,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2661,
@@ -24939,7 +24939,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 5359,
@@ -24975,7 +24975,7 @@
                     "kill_time_in_match": 938702,
                     "round": 9,
                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "killer_display_name": "Vox#TNF",
+                    "killer_display_name": "Carla#TNF",
                     "killer_team": "Red",
                     "victim_puuid": "80b56775-dfd7-5db8-a8b8-bca5a7d40afa",
                     "victim_display_name": "Effectx#SIUU",
@@ -24994,7 +24994,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 5716,
@@ -25036,7 +25036,7 @@
                     "kill_time_in_match": 970541,
                     "round": 9,
                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "killer_display_name": "Vox#TNF",
+                    "killer_display_name": "Carla#TNF",
                     "killer_team": "Red",
                     "victim_puuid": "7d7063d1-03d6-58e2-8fa6-3b9ea9d129e4",
                     "victim_display_name": "spare no4#cid",
@@ -25055,7 +25055,7 @@
                     "player_locations_on_kill": [
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 5864,
@@ -25136,7 +25136,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2268,
@@ -25208,7 +25208,7 @@
                     "kill_time_in_match": 1021581,
                     "round": 10,
                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "killer_display_name": "Vox#TNF",
+                    "killer_display_name": "Carla#TNF",
                     "killer_team": "Red",
                     "victim_puuid": "b399b3ee-123c-5989-a6e6-def65c39f39a",
                     "victim_display_name": "Deadlock to inmo#999",
@@ -25247,7 +25247,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2444,
@@ -25342,7 +25342,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2497,
@@ -25443,7 +25443,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2255,
@@ -25499,7 +25499,7 @@
                     "kill_time_in_match": 1037300,
                     "round": 10,
                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "killer_display_name": "Vox#TNF",
+                    "killer_display_name": "Carla#TNF",
                     "killer_team": "Red",
                     "victim_puuid": "823cbcf6-5edb-5a9c-a023-5ec2da5e85bc",
                     "victim_display_name": "\u30e1\u30a4\u30b3\u30f3#107",
@@ -25528,7 +25528,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2205,
@@ -25623,7 +25623,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2670,
@@ -25738,7 +25738,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2122,
@@ -25854,7 +25854,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2063,
@@ -25955,7 +25955,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1936,
@@ -26036,7 +26036,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1915,
@@ -26101,7 +26101,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 1826,
@@ -26177,7 +26177,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3990,
@@ -26258,7 +26258,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 4776,
@@ -26363,7 +26363,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3769,
@@ -26464,7 +26464,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3702,
@@ -26559,7 +26559,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3439,
@@ -26650,7 +26650,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3263,
@@ -26696,7 +26696,7 @@
                     "kill_time_in_match": 1188852,
                     "round": 12,
                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "killer_display_name": "Vox#TNF",
+                    "killer_display_name": "Carla#TNF",
                     "killer_team": "Red",
                     "victim_puuid": "7d7063d1-03d6-58e2-8fa6-3b9ea9d129e4",
                     "victim_display_name": "spare no4#cid",
@@ -26725,7 +26725,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 2695,
@@ -26761,7 +26761,7 @@
                     "kill_time_in_match": 1246584,
                     "round": 13,
                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "killer_display_name": "Vox#TNF",
+                    "killer_display_name": "Carla#TNF",
                     "killer_team": "Red",
                     "victim_puuid": "823cbcf6-5edb-5a9c-a023-5ec2da5e85bc",
                     "victim_display_name": "\u30e1\u30a4\u30b3\u30f3#107",
@@ -26810,7 +26810,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 6057,
@@ -26915,7 +26915,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 6057,
@@ -27020,7 +27020,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 6039,
@@ -27076,7 +27076,7 @@
                     "kill_time_in_match": 1250323,
                     "round": 13,
                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "killer_display_name": "Vox#TNF",
+                    "killer_display_name": "Carla#TNF",
                     "killer_team": "Red",
                     "victim_puuid": "9d811ee7-4cef-5c5f-9eda-e03fb1b8889c",
                     "victim_display_name": "Salitro\u30c4#SAUCE",
@@ -27115,7 +27115,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 6039,
@@ -27161,7 +27161,7 @@
                     "kill_time_in_match": 1259204,
                     "round": 13,
                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "killer_display_name": "Vox#TNF",
+                    "killer_display_name": "Carla#TNF",
                     "killer_team": "Red",
                     "victim_puuid": "b399b3ee-123c-5989-a6e6-def65c39f39a",
                     "victim_display_name": "Deadlock to inmo#999",
@@ -27190,7 +27190,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 6411,
@@ -27265,7 +27265,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 7305,
@@ -27301,7 +27301,7 @@
                     "kill_time_in_match": 1303137,
                     "round": 14,
                     "killer_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "killer_display_name": "Vox#TNF",
+                    "killer_display_name": "Carla#TNF",
                     "killer_team": "Red",
                     "victim_puuid": "7d7063d1-03d6-58e2-8fa6-3b9ea9d129e4",
                     "victim_display_name": "spare no4#cid",
@@ -27350,7 +27350,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3670,
@@ -27455,7 +27455,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3672,
@@ -27560,7 +27560,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3224,
@@ -27655,7 +27655,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 4540,
@@ -27740,7 +27740,7 @@
                         },
                         {
                             "player_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                            "player_display_name": "Vox#TNF",
+                            "player_display_name": "Carla#TNF",
                             "player_team": "Red",
                             "location": {
                                 "x": 3036,
@@ -27785,7 +27785,7 @@
                     "killer_display_name": "\u30e1\u30a4\u30b3\u30f3#107",
                     "killer_team": "Blue",
                     "victim_puuid": "a71151dc-f747-5780-af80-1423d7a011df",
-                    "victim_display_name": "Vox#TNF",
+                    "victim_display_name": "Carla#TNF",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 41,
