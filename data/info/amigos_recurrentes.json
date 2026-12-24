@@ -922,7 +922,7 @@
             "nombre": "Bonnie",
             "tag": "4106",
             "region": "eu",
-            "apariciones": 234,
+            "apariciones": 238,
             "amigo_desde": "2026-08-24",
             "ultima_vez": "2026-12-24"
         },
@@ -3870,7 +3870,7 @@
             "nombre": "EFN I Choppe",
             "tag": "1234",
             "region": "eu",
-            "apariciones": 187,
+            "apariciones": 191,
             "amigo_desde": "2026-08-24",
             "ultima_vez": "2026-12-24"
         },
@@ -3893,7 +3893,7 @@
             "nombre": "Capt Per\u00fa",
             "tag": "1604",
             "region": "eu",
-            "apariciones": 11,
+            "apariciones": 12,
             "amigo_desde": "2026-08-24",
             "ultima_vez": "2026-12-24"
         },
@@ -3932,9 +3932,9 @@
             "nombre": "QueridaConchi",
             "tag": "bobok",
             "region": "eu",
-            "apariciones": 102,
+            "apariciones": 104,
             "amigo_desde": "2026-08-24",
-            "ultima_vez": "2026-12-04"
+            "ultima_vez": "2026-12-24"
         },
         {
             "nombre": "ANY3R999",
@@ -4441,9 +4441,9 @@
             "nombre": "sh1ngo",
             "tag": "clyne",
             "region": "eu",
-            "apariciones": 52,
+            "apariciones": 54,
             "amigo_desde": "2026-08-31",
-            "ultima_vez": "2026-12-10"
+            "ultima_vez": "2026-12-24"
         },
         {
             "nombre": "aspirateur",
@@ -4572,7 +4572,7 @@
             "nombre": "marcy",
             "tag": "winx",
             "region": "eu",
-            "apariciones": 163,
+            "apariciones": 168,
             "amigo_desde": "2026-09-02",
             "ultima_vez": "2026-12-24"
         },
@@ -5068,7 +5068,7 @@
             "nombre": "Huh",
             "tag": "FG60",
             "region": "eu",
-            "apariciones": 42,
+            "apariciones": 45,
             "amigo_desde": "2026-09-16",
             "ultima_vez": "2026-12-24"
         },
@@ -5084,9 +5084,9 @@
             "nombre": "KuRu",
             "tag": "420",
             "region": "eu",
-            "apariciones": 57,
+            "apariciones": 61,
             "amigo_desde": "2026-09-17",
-            "ultima_vez": "2026-12-22"
+            "ultima_vez": "2026-12-24"
         },
         {
             "nombre": "SprayNPray\u30c4",
@@ -5327,9 +5327,9 @@
             "nombre": "themaniac",
             "tag": "000",
             "region": "eu",
-            "apariciones": 5,
+            "apariciones": 9,
             "amigo_desde": "2026-09-23",
-            "ultima_vez": "2026-12-22"
+            "ultima_vez": "2026-12-24"
         },
         {
             "nombre": "Marsix",
@@ -5398,9 +5398,9 @@
             "nombre": "EFN I Rizzler",
             "tag": "9323",
             "region": "eu",
-            "apariciones": 67,
+            "apariciones": 73,
             "amigo_desde": "2026-09-25",
-            "ultima_vez": "2026-12-08"
+            "ultima_vez": "2026-12-24"
         },
         {
             "nombre": "goncas165\u30c4",
@@ -8062,8 +8062,9 @@
             "nombre": "lik\u00f6r",
             "tag": "\u6b7b\u306e\u904b\u3073\u624b",
             "region": "eu",
-            "apariciones": 3,
-            "amigo_desde": "2026-12-22"
+            "apariciones": 4,
+            "amigo_desde": "2026-12-22",
+            "ultima_vez": "2026-12-24"
         },
         {
             "nombre": "DoggySanchez",
@@ -8078,6 +8079,13 @@
             "tag": "ILLO",
             "region": "eu",
             "apariciones": 3,
+            "amigo_desde": "2026-12-24"
+        },
+        {
+            "nombre": "fromhell",
+            "tag": "9999",
+            "region": "eu",
+            "apariciones": 4,
             "amigo_desde": "2026-12-24"
         }
     ]
