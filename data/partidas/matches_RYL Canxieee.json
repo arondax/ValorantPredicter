@@ -319,8 +319,8 @@
                     },
                     {
                         "puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                        "name": "LEMAXXX",
-                        "tag": "6909",
+                        "name": "ChickenJoe",
+                        "tag": "42000",
                         "team": "Red",
                         "level": 72,
                         "character": "Sage",
@@ -832,8 +832,8 @@
                     },
                     {
                         "puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                        "name": "LEMAXXX",
-                        "tag": "6909",
+                        "name": "ChickenJoe",
+                        "tag": "42000",
                         "team": "Red",
                         "level": 72,
                         "character": "Sage",
@@ -1546,7 +1546,7 @@
                             "damage_events": [
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -1564,7 +1564,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -1645,7 +1645,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -1798,7 +1798,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -1807,7 +1807,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -1827,7 +1827,7 @@
                                     "killer_display_name": "Abused kitten#his",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 974,
@@ -1885,7 +1885,7 @@
                                     "killer_display_name": "Abused kitten#his",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 525,
@@ -2017,7 +2017,7 @@
                                     "killer_display_name": "Abused kitten#his",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 563,
@@ -2345,7 +2345,7 @@
                                     "killer_display_name": "Abused kitten#his",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -511,
@@ -2368,7 +2368,7 @@
                                     "killer_display_name": "Abused kitten#his",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -1674,
@@ -2931,7 +2931,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                            "assistant_display_name": "LEMAXXX#6909",
+                                            "assistant_display_name": "ChickenJoe#42000",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -3092,7 +3092,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 2,
                                     "headshots": 0,
@@ -3155,7 +3155,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -3164,7 +3164,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -3182,7 +3182,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -3209,7 +3209,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -3308,7 +3308,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -3317,7 +3317,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -3503,7 +3503,7 @@
                                     "killer_display_name": "RYL Canxieee#Andy",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 807,
@@ -3526,7 +3526,7 @@
                                     "killer_display_name": "RYL Canxieee#Andy",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 768,
@@ -3578,7 +3578,7 @@
                                     "killer_display_name": "RYL Canxieee#Andy",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 798,
@@ -3630,7 +3630,7 @@
                                     "killer_display_name": "RYL Canxieee#Andy",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 255,
@@ -3866,7 +3866,7 @@
                                     "killer_display_name": "RYL Canxieee#Andy",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -93,
@@ -3889,7 +3889,7 @@
                                     "killer_display_name": "RYL Canxieee#Andy",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -306,
@@ -4530,7 +4530,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                            "assistant_display_name": "LEMAXXX#6909",
+                                            "assistant_display_name": "ChickenJoe#42000",
                                             "assistant_team": "Red"
                                         },
                                         {
@@ -4753,7 +4753,7 @@
                                 "c_casts": null
                             },
                             "player_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                            "player_display_name": "LEMAXXX#6909",
+                            "player_display_name": "ChickenJoe#42000",
                             "player_team": "Red",
                             "damage_events": [
                                 {
@@ -4892,7 +4892,7 @@
                                     "kill_time_in_round": 24967,
                                     "kill_time_in_match": 54987,
                                     "killer_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "killer_display_name": "LEMAXXX#6909",
+                                    "killer_display_name": "ChickenJoe#42000",
                                     "killer_team": "Red",
                                     "victim_puuid": "77aba918-3346-5e74-8225-f55db71d9898",
                                     "victim_display_name": "RYL Canxieee#Andy",
@@ -4915,7 +4915,7 @@
                                     "kill_time_in_round": 134746,
                                     "kill_time_in_match": 164766,
                                     "killer_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "killer_display_name": "LEMAXXX#6909",
+                                    "killer_display_name": "ChickenJoe#42000",
                                     "killer_team": "Red",
                                     "victim_puuid": "2e352b80-c0c0-5906-9855-08322257e3d5",
                                     "victim_display_name": "Abused kitten#his",
@@ -4938,7 +4938,7 @@
                                     "kill_time_in_round": 160438,
                                     "kill_time_in_match": 190458,
                                     "killer_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "killer_display_name": "LEMAXXX#6909",
+                                    "killer_display_name": "ChickenJoe#42000",
                                     "killer_team": "Red",
                                     "victim_puuid": "e8a38171-f007-5489-9f57-dab588406d9a",
                                     "victim_display_name": "\u653e\u5c41\u5e26\u5c4e#\u811a\u5f88\u81ed",
@@ -4961,7 +4961,7 @@
                                     "kill_time_in_round": 178398,
                                     "kill_time_in_match": 208418,
                                     "killer_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "killer_display_name": "LEMAXXX#6909",
+                                    "killer_display_name": "ChickenJoe#42000",
                                     "killer_team": "Red",
                                     "victim_puuid": "14dde66c-4d3a-5875-b966-6be65b0ed94c",
                                     "victim_display_name": "hypz#420",
@@ -5058,7 +5058,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 1,
@@ -5094,7 +5094,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -5112,7 +5112,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 1,
@@ -5139,7 +5139,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 0,
@@ -5184,7 +5184,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -5247,7 +5247,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -5256,7 +5256,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 3,
                                     "headshots": 1,
@@ -5354,7 +5354,7 @@
                                     "killer_display_name": "hypz#420",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -1541,
@@ -5464,7 +5464,7 @@
                                     "killer_display_name": "hypz#420",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -2614,
@@ -5487,7 +5487,7 @@
                                     "killer_display_name": "hypz#420",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -1013,
@@ -5631,7 +5631,7 @@
                                     "killer_display_name": "hypz#420",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -1585,
@@ -5752,7 +5752,7 @@
                                     "killer_display_name": "hypz#420",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -1435,
@@ -5775,7 +5775,7 @@
                                     "killer_display_name": "hypz#420",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -1031,
@@ -6520,7 +6520,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -6583,7 +6583,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 7,
                                     "headshots": 0,
@@ -6673,7 +6673,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -6691,7 +6691,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 1,
                                     "headshots": 1,
@@ -6709,7 +6709,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -6781,7 +6781,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 0,
                                     "headshots": 1,
@@ -6990,7 +6990,7 @@
                                     "killer_display_name": "JocelynFlores#byXXX",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -2237,
@@ -7169,7 +7169,7 @@
                                     "killer_display_name": "JocelynFlores#byXXX",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -1938,
@@ -7221,7 +7221,7 @@
                                     "killer_display_name": "JocelynFlores#byXXX",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": 1185,
@@ -7267,7 +7267,7 @@
                                     "killer_display_name": "JocelynFlores#byXXX",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -81,
@@ -7394,7 +7394,7 @@
                                     "killer_display_name": "JocelynFlores#byXXX",
                                     "killer_team": "Blue",
                                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "victim_display_name": "LEMAXXX#6909",
+                                    "victim_display_name": "ChickenJoe#42000",
                                     "victim_team": "Red",
                                     "victim_death_location": {
                                         "x": -1013,
@@ -7596,7 +7596,7 @@
                                 },
                                 {
                                     "receiver_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                    "receiver_display_name": "LEMAXXX#6909",
+                                    "receiver_display_name": "ChickenJoe#42000",
                                     "receiver_team": "Red",
                                     "bodyshots": 3,
                                     "headshots": 0,
@@ -8225,7 +8225,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                            "assistant_display_name": "LEMAXXX#6909",
+                                            "assistant_display_name": "ChickenJoe#42000",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -8358,7 +8358,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                            "assistant_display_name": "LEMAXXX#6909",
+                                            "assistant_display_name": "ChickenJoe#42000",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -8415,7 +8415,7 @@
                                         },
                                         {
                                             "assistant_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                            "assistant_display_name": "LEMAXXX#6909",
+                                            "assistant_display_name": "ChickenJoe#42000",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -8490,7 +8490,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                            "assistant_display_name": "LEMAXXX#6909",
+                                            "assistant_display_name": "ChickenJoe#42000",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -8565,7 +8565,7 @@
                                     "assistants": [
                                         {
                                             "assistant_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                                            "assistant_display_name": "LEMAXXX#6909",
+                                            "assistant_display_name": "ChickenJoe#42000",
                                             "assistant_team": "Red"
                                         }
                                     ]
@@ -8875,7 +8875,7 @@
                     "kill_time_in_match": 54987,
                     "round": 0,
                     "killer_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "killer_display_name": "LEMAXXX#6909",
+                    "killer_display_name": "ChickenJoe#42000",
                     "killer_team": "Red",
                     "victim_puuid": "77aba918-3346-5e74-8225-f55db71d9898",
                     "victim_display_name": "RYL Canxieee#Andy",
@@ -8902,7 +8902,7 @@
                     "killer_display_name": "Abused kitten#his",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 974,
@@ -9136,7 +9136,7 @@
                     "killer_display_name": "Abused kitten#his",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 525,
@@ -9262,7 +9262,7 @@
                     "killer_display_name": "hypz#420",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -1541,
@@ -9646,7 +9646,7 @@
                     "killer_display_name": "RYL Canxieee#Andy",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 807,
@@ -9742,7 +9742,7 @@
                     "killer_display_name": "RYL Canxieee#Andy",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 768,
@@ -9922,7 +9922,7 @@
                     "killer_display_name": "RYL Canxieee#Andy",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 798,
@@ -10078,7 +10078,7 @@
                     "killer_display_name": "JocelynFlores#byXXX",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -2237,
@@ -10240,7 +10240,7 @@
                     "killer_display_name": "hypz#420",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -2614,
@@ -10305,7 +10305,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                            "assistant_display_name": "LEMAXXX#6909",
+                            "assistant_display_name": "ChickenJoe#42000",
                             "assistant_team": "Red"
                         }
                     ]
@@ -10400,7 +10400,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                            "assistant_display_name": "LEMAXXX#6909",
+                            "assistant_display_name": "ChickenJoe#42000",
                             "assistant_team": "Red"
                         },
                         {
@@ -10415,7 +10415,7 @@
                     "kill_time_in_match": 164766,
                     "round": 0,
                     "killer_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "killer_display_name": "LEMAXXX#6909",
+                    "killer_display_name": "ChickenJoe#42000",
                     "killer_team": "Red",
                     "victim_puuid": "2e352b80-c0c0-5906-9855-08322257e3d5",
                     "victim_display_name": "Abused kitten#his",
@@ -10442,7 +10442,7 @@
                     "killer_display_name": "RYL Canxieee#Andy",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 255,
@@ -10550,7 +10550,7 @@
                     "killer_display_name": "Abused kitten#his",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 563,
@@ -10676,7 +10676,7 @@
                     "killer_display_name": "hypz#420",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -1013,
@@ -10789,7 +10789,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                            "assistant_display_name": "LEMAXXX#6909",
+                            "assistant_display_name": "ChickenJoe#42000",
                             "assistant_team": "Red"
                         }
                     ]
@@ -10799,7 +10799,7 @@
                     "kill_time_in_match": 190458,
                     "round": 0,
                     "killer_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "killer_display_name": "LEMAXXX#6909",
+                    "killer_display_name": "ChickenJoe#42000",
                     "killer_team": "Red",
                     "victim_puuid": "e8a38171-f007-5489-9f57-dab588406d9a",
                     "victim_display_name": "\u653e\u5c41\u5e26\u5c4e#\u811a\u5f88\u81ed",
@@ -10997,7 +10997,7 @@
                     "kill_time_in_match": 208418,
                     "round": 0,
                     "killer_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "killer_display_name": "LEMAXXX#6909",
+                    "killer_display_name": "ChickenJoe#42000",
                     "killer_team": "Red",
                     "victim_puuid": "14dde66c-4d3a-5875-b966-6be65b0ed94c",
                     "victim_display_name": "hypz#420",
@@ -11035,7 +11035,7 @@
                     "killer_display_name": "JocelynFlores#byXXX",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -1938,
@@ -11323,7 +11323,7 @@
                     "killer_display_name": "JocelynFlores#byXXX",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": 1185,
@@ -11640,7 +11640,7 @@
                     "killer_display_name": "JocelynFlores#byXXX",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -81,
@@ -11814,7 +11814,7 @@
                     "killer_display_name": "hypz#420",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -1585,
@@ -11885,7 +11885,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                            "assistant_display_name": "LEMAXXX#6909",
+                            "assistant_display_name": "ChickenJoe#42000",
                             "assistant_team": "Red"
                         }
                     ]
@@ -11992,7 +11992,7 @@
                         },
                         {
                             "assistant_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                            "assistant_display_name": "LEMAXXX#6909",
+                            "assistant_display_name": "ChickenJoe#42000",
                             "assistant_team": "Red"
                         }
                     ]
@@ -12113,7 +12113,7 @@
                     "killer_display_name": "RYL Canxieee#Andy",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -93,
@@ -12370,7 +12370,7 @@
                     "killer_display_name": "RYL Canxieee#Andy",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -306,
@@ -12483,7 +12483,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                            "assistant_display_name": "LEMAXXX#6909",
+                            "assistant_display_name": "ChickenJoe#42000",
                             "assistant_team": "Red"
                         }
                     ]
@@ -12598,7 +12598,7 @@
                     "killer_display_name": "JocelynFlores#byXXX",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -1013,
@@ -12711,7 +12711,7 @@
                     "assistants": [
                         {
                             "assistant_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                            "assistant_display_name": "LEMAXXX#6909",
+                            "assistant_display_name": "ChickenJoe#42000",
                             "assistant_team": "Red"
                         }
                     ]
@@ -12802,7 +12802,7 @@
                     "killer_display_name": "Abused kitten#his",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -511,
@@ -12904,7 +12904,7 @@
                     "killer_display_name": "Abused kitten#his",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -1674,
@@ -13006,7 +13006,7 @@
                     "killer_display_name": "hypz#420",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -1435,
@@ -13084,7 +13084,7 @@
                     "killer_display_name": "hypz#420",
                     "killer_team": "Blue",
                     "victim_puuid": "20a80156-0b33-5869-b8e1-cba1298a5e08",
-                    "victim_display_name": "LEMAXXX#6909",
+                    "victim_display_name": "ChickenJoe#42000",
                     "victim_team": "Red",
                     "victim_death_location": {
                         "x": -1031,

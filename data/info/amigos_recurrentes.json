@@ -922,7 +922,7 @@
             "nombre": "Bonnie",
             "tag": "4106",
             "region": "eu",
-            "apariciones": 244,
+            "apariciones": 245,
             "amigo_desde": "2026-08-24",
             "ultima_vez": "2026-12-25"
         },
@@ -3846,9 +3846,9 @@
             "nombre": "Uiste",
             "tag": "8653",
             "region": "eu",
-            "apariciones": 191,
+            "apariciones": 195,
             "amigo_desde": "2026-08-24",
-            "ultima_vez": "2026-12-25"
+            "ultima_vez": "2026-12-26"
         },
         {
             "nombre": "Kingsthroat00",
@@ -3870,9 +3870,9 @@
             "nombre": "EFN I Choppe",
             "tag": "1234",
             "region": "eu",
-            "apariciones": 191,
+            "apariciones": 194,
             "amigo_desde": "2026-08-24",
-            "ultima_vez": "2026-12-24"
+            "ultima_vez": "2026-12-26"
         },
         {
             "nombre": "PinkMonster",
@@ -3893,7 +3893,7 @@
             "nombre": "Capt Per\u00fa",
             "tag": "1604",
             "region": "eu",
-            "apariciones": 14,
+            "apariciones": 15,
             "amigo_desde": "2026-08-24",
             "ultima_vez": "2026-12-25"
         },
@@ -4464,9 +4464,9 @@
             "nombre": "MdMedd",
             "tag": "mdor",
             "region": "eu",
-            "apariciones": 51,
+            "apariciones": 53,
             "amigo_desde": "2026-09-01",
-            "ultima_vez": "2026-12-21"
+            "ultima_vez": "2026-12-26"
         },
         {
             "nombre": "alvaatrooss",
@@ -4572,7 +4572,7 @@
             "nombre": "marcy",
             "tag": "winx",
             "region": "eu",
-            "apariciones": 172,
+            "apariciones": 173,
             "amigo_desde": "2026-09-02",
             "ultima_vez": "2026-12-25"
         },
@@ -5068,7 +5068,7 @@
             "nombre": "Huh",
             "tag": "FG60",
             "region": "eu",
-            "apariciones": 47,
+            "apariciones": 48,
             "amigo_desde": "2026-09-16",
             "ultima_vez": "2026-12-25"
         },
@@ -5084,9 +5084,9 @@
             "nombre": "KuRu",
             "tag": "420",
             "region": "eu",
-            "apariciones": 61,
+            "apariciones": 64,
             "amigo_desde": "2026-09-17",
-            "ultima_vez": "2026-12-24"
+            "ultima_vez": "2026-12-25"
         },
         {
             "nombre": "SprayNPray\u30c4",
@@ -6402,9 +6402,9 @@
             "nombre": "mdoor",
             "tag": "mdor",
             "region": "eu",
-            "apariciones": 13,
+            "apariciones": 14,
             "amigo_desde": "2026-10-18",
-            "ultima_vez": "2026-12-21"
+            "ultima_vez": "2026-12-26"
         },
         {
             "nombre": "rxz\u0435",
@@ -7259,8 +7259,9 @@
             "nombre": "GS nekky",
             "tag": "nekky",
             "region": "eu",
-            "apariciones": 4,
-            "amigo_desde": "2026-11-19"
+            "apariciones": 6,
+            "amigo_desde": "2026-11-19",
+            "ultima_vez": "2026-12-25"
         },
         {
             "nombre": "Still loving you",
@@ -7514,9 +7515,9 @@
             "nombre": "I Miss Her\uff92",
             "tag": "5064",
             "region": "eu",
-            "apariciones": 12,
+            "apariciones": 13,
             "amigo_desde": "2026-12-01",
-            "ultima_vez": "2026-12-21"
+            "ultima_vez": "2026-12-25"
         },
         {
             "nombre": "D Bono culturaL",
@@ -7951,9 +7952,9 @@
             "nombre": "god emperor doom",
             "tag": "neqa",
             "region": "eu",
-            "apariciones": 49,
+            "apariciones": 52,
             "amigo_desde": "2026-12-19",
-            "ultima_vez": "2026-12-25"
+            "ultima_vez": "2026-12-26"
         },
         {
             "nombre": "rositofresito",
@@ -8012,9 +8013,9 @@
             "nombre": "Draco 2",
             "tag": "1234",
             "region": "eu",
-            "apariciones": 12,
+            "apariciones": 14,
             "amigo_desde": "2026-12-21",
-            "ultima_vez": "2026-12-24"
+            "ultima_vez": "2026-12-26"
         },
         {
             "nombre": "TT Anima",
@@ -8128,8 +8129,9 @@
             "nombre": "rusha vendetta",
             "tag": "brat",
             "region": "eu",
-            "apariciones": 5,
-            "amigo_desde": "2026-12-25"
+            "apariciones": 10,
+            "amigo_desde": "2026-12-25",
+            "ultima_vez": "2026-12-25"
         },
         {
             "nombre": "nofeelanymore",
@@ -8137,6 +8139,20 @@
             "region": "eu",
             "apariciones": 5,
             "amigo_desde": "2026-12-25"
+        },
+        {
+            "nombre": "zexi",
+            "tag": "sor",
+            "region": "eu",
+            "apariciones": 3,
+            "amigo_desde": "2026-12-26"
+        },
+        {
+            "nombre": "Myke Towers",
+            "tag": "DYG7",
+            "region": "eu",
+            "apariciones": 3,
+            "amigo_desde": "2026-12-26"
         }
     ]
 }
