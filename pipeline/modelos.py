@@ -42,6 +42,11 @@ def guardar_modelo (modelo, nombre:str, ruta:str=os.path.join(config.MODELOS_DIR
     ruta_completa = os.path.join(ruta, f'{nombre}.pkl')
     joblib.dump(modelo, ruta_completa)
     print(f"Modelo guardado en {ruta_completa}")
+
+    if identificador:
+        historial = os.path.join(ruta, 'historial')
+        os.makedirs(historial, exist_ok=True)
+        joblib.dump(modelo, os.path.join(historial, f'{nombre}_{identificador}.pkl'))
     
 def cargar_modelo(nombre: str, ruta: str = os.path.join(config.MODELOS_DIR)):
     """_summary_ Función que se encarga de cargar un modelo de machine learning previamente guardado desde un archivo específico dentro de una carpeta designada para modelos. La función utiliza la biblioteca joblib para deserializar el modelo desde el archivo, utilizando el nombre del modelo y la ruta especificada para localizar el archivo correcto. Si el archivo no existe, se lanza un error indicando que no se encontró el modelo.
@@ -111,10 +116,11 @@ def entrenamiento_regresion(df, identificador):
     tamanyo= len(df)
     archivo.write(f"Dataset: {identificador} | Tamaño: {tamanyo}\n")
     
-    guardar_modelo(preprocessor, 'preprocessor')
+
     scaler.fecha_entrenamiento = identificador
-    guardar_modelo(scaler, 'scaler')
-    guardar_modelo(feature_names, 'feature_names')
+    guardar_modelo(preprocessor, 'preprocessor', identificador=identificador)
+    guardar_modelo(scaler, 'scaler', identificador=identificador)
+    guardar_modelo(feature_names, 'feature_names', identificador=identificador)
     
     for nombre, modelo  in algoritmos.items():
         
@@ -123,7 +129,7 @@ def entrenamiento_regresion(df, identificador):
        #Limpiamos los nombres
        limpiar = lambda texto: "".join(c for c in unicodedata.normalize('NFKD', texto) if unicodedata.category(c) != 'Mn').replace(" ", "")
        modelo.fecha_entrenamiento = identificador
-       guardar_modelo(modelo, limpiar(nombre).lower())
+        guardar_modelo(modelo, limpiar(nombre).lower(), identificador=identificador)
        
        print(f"\n{'='*40}")
        archivo.write(f"\n{'='*40}\n")
