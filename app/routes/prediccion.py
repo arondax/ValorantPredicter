@@ -94,6 +94,10 @@ def predecir(request: PrediccionRequest):
 
     modelo = cargar_modelo(request.modelo)
     preprocessor, scaler, nombres_columnas = cargar_artefactos()
+    fecha_modelo = getattr(modelo, "fecha_entrenamiento", None)
+    fecha_scaler = getattr(scaler, "fecha_entrenamiento", None)
+    if fecha_modelo != fecha_scaler:
+      print(f"[AVISO] Modelo ({fecha_modelo}) y scaler ({fecha_scaler}) de entrenamientos distintos")
     desconocidos = 5 - request.num_amigos
 
  
@@ -109,5 +113,6 @@ def predecir(request: PrediccionRequest):
         rondas_ganadas=resultado["rondas_ganadas"],
         rondas_perdidas=resultado["rondas_perdidas"],
         resultado=resultado["resultado"],
+        fecha_modelo=fecha_modelo,
     )
 

@@ -112,6 +112,7 @@ def entrenamiento_regresion(df, identificador):
     archivo.write(f"Dataset: {identificador} | Tamaño: {tamanyo}\n")
     
     guardar_modelo(preprocessor, 'preprocessor')
+    scaler.fecha_entrenamiento = identificador
     guardar_modelo(scaler, 'scaler')
     guardar_modelo(feature_names, 'feature_names')
     
@@ -121,6 +122,8 @@ def entrenamiento_regresion(df, identificador):
        y_pred = modelo.predict(x_test) 
        #Limpiamos los nombres
        limpiar = lambda texto: "".join(c for c in unicodedata.normalize('NFKD', texto) if unicodedata.category(c) != 'Mn').replace(" ", "")
+       modelo.fecha_entrenamiento = identificador
+       guardar_modelo(modelo, limpiar(nombre).lower())
        
        print(f"\n{'='*40}")
        archivo.write(f"\n{'='*40}\n")

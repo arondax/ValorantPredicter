@@ -70,6 +70,7 @@ def _parsear_log(contenido: str):
                 metricas=metricas,
                 cv_r2_mean=cv_mean,
                 cv_r2_std=cv_std,
+                fecha_modelo=_fecha_modelo(nombre),
             ))
  
     feature_importance = []
@@ -82,7 +83,20 @@ def _parsear_log(contenido: str):
             ))
  
     return identificador, tamanyo_dataset, modelos, feature_importance
+ARCHIVOS_MODELO = {
+    "Regresión Lineal": "regresionlineal",
+    "Árbol de Decisión": "arboldedecision",
+    "Random Forest": "randomforest",
+}
 
+def _fecha_modelo(nombre: str):
+    archivo = ARCHIVOS_MODELO.get(nombre)
+    if not archivo:
+        return None
+    ruta = os.path.join(config.MODELOS_DIR, f"{archivo}.pkl")
+    if not os.path.exists(ruta):
+        return None
+    return getattr(joblib.load(ruta), "fecha_entrenamiento", None)
 
 
 @router.get("/estadisticas-modelo", response_model=EstadisticasModeloResponse)

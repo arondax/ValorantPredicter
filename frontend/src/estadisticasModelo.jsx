@@ -4,7 +4,7 @@ import {
 } from "recharts";
 
 const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:8000";
-
+const formatearFecha = (f) => `${f.slice(6, 8)}/${f.slice(4, 6)}/${f.slice(0, 4)}`;
 const MODELOS = [
   { value: "randomforest",   label: "Random Forest" },
   { value: "arboldedesicion", label: "Árbol de Decisión" },
@@ -77,7 +77,8 @@ function TablaModelo({ modelo }) {
         color: "var(--c-text)",
         marginBottom: 10,
       }}>
-        {modelo.nombre}
+      {modelo.nombre}
+      {modelo.fecha_modelo && ` (Entrenado el ${formatearFecha(modelo.fecha_modelo)})`}
       </p>
 
       {modelo.cv_r2_mean != null && (

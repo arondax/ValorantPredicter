@@ -18,6 +18,7 @@ class PrediccionResponse(BaseModel):
     rondas_perdidas: float
     resultado: str
     confianza: Optional[str] = None
+    fecha_modelo: str | None = None
     
 class StatsMapa(BaseModel):
     mapa: str
