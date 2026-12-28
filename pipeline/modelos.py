@@ -30,7 +30,7 @@ def lectura_csv(identificador):
     df= pd.read_csv(ruta_csv)
     return df
 
-def guardar_modelo (modelo, nombre:str, ruta:str=os.path.join(config.MODELOS_DIR)):
+def guardar_modelo(modelo, nombre: str, ruta: str = config.MODELOS_DIR, identificador: str = None):
     """_summary_ Función que se encarga de guardar un modelo de machine learning entrenado en un archivo específico dentro de una carpeta designada para modelos. La función utiliza la biblioteca joblib para serializar el modelo y guardarlo en un archivo con un nombre basado en el parámetro de entrada, dentro de la ruta especificada. Si la carpeta no existe, se crea automáticamente antes de guardar el modelo.
 
     Args:
@@ -129,7 +129,7 @@ def entrenamiento_regresion(df, identificador):
        #Limpiamos los nombres
        limpiar = lambda texto: "".join(c for c in unicodedata.normalize('NFKD', texto) if unicodedata.category(c) != 'Mn').replace(" ", "")
        modelo.fecha_entrenamiento = identificador
-        guardar_modelo(modelo, limpiar(nombre).lower(), identificador=identificador)
+       guardar_modelo(modelo, limpiar(nombre).lower(), identificador=identificador)
        
        print(f"\n{'='*40}")
        archivo.write(f"\n{'='*40}\n")
