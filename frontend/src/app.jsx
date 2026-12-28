@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { createRoot } from "react-dom/client";
 import Estadisticas from "./estadisticas";
-import EstadisticasGlobales from "./estadisticasGlobales";
-import EstadisticasModelo from "./estadisticasmodelo";
+import EstadisticasGlobales from "./Estadisticasglobales";
+import EstadisticasModelo from "./estadisticasModelo";
 
 
 
