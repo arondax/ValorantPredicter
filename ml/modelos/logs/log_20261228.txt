@@ -76,3 +76,79 @@ Split: random (sin fecha disponible)
     fb: 0.00%
     fd: 0.00%
     es_main: 0.00%
+Dataset: 20261228 | Tamaño: 14409
+
+========================================
+  Regresión Lineal
+========================================
+  [rondas_ganadas] MAE: 2.10
+  [rondas_ganadas] RMSE: 2.54
+  [rondas_ganadas] R²: 0.4591
+  CV R² (5-fold): 0.5112 ± 0.0178
+Muestras totales: 14409 | Train: 10086 | Test: 4323
+Split: random (sin fecha disponible)
+  [rondas_perdidas] MAE: 1.86
+  [rondas_perdidas] RMSE: 2.27
+  [rondas_perdidas] R²: 0.5899
+  CV R² (5-fold): 0.5112 ± 0.0178
+Muestras totales: 14409 | Train: 10086 | Test: 4323
+Split: random (sin fecha disponible)
+
+========================================
+  Árbol de Decisión
+========================================
+  [rondas_ganadas] MAE: 2.17
+  [rondas_ganadas] RMSE: 2.80
+  [rondas_ganadas] R²: 0.3442
+  CV R² (5-fold): 0.4796 ± 0.0142
+Muestras totales: 14409 | Train: 10086 | Test: 4323
+Split: random (sin fecha disponible)
+  [rondas_perdidas] MAE: 1.70
+  [rondas_perdidas] RMSE: 2.19
+  [rondas_perdidas] R²: 0.6181
+  CV R² (5-fold): 0.4796 ± 0.0142
+Muestras totales: 14409 | Train: 10086 | Test: 4323
+Split: random (sin fecha disponible)
+
+========================================
+  Random Forest
+========================================
+  [rondas_ganadas] MAE: 2.13
+  [rondas_ganadas] RMSE: 2.72
+  [rondas_ganadas] R²: 0.3825
+  CV R² (5-fold): 0.5099 ± 0.0132
+Muestras totales: 14409 | Train: 10086 | Test: 4323
+Split: random (sin fecha disponible)
+  [rondas_perdidas] MAE: 1.67
+  [rondas_perdidas] RMSE: 2.13
+  [rondas_perdidas] R²: 0.6371
+  CV R² (5-fold): 0.5099 ± 0.0132
+Muestras totales: 14409 | Train: 10086 | Test: 4323
+Split: random (sin fecha disponible)
+
+  Feature Importances:
+    muertes: 67.82%
+    kills: 24.63%
+    asistencias: 6.53%
+    acs: 0.99%
+    mapa_Lotus: 0.01%
+    rango: 0.01%
+    mapa_Pearl: 0.00%
+    mapa_Haven: 0.00%
+    desconocidos: 0.00%
+    num_amigos: 0.00%
+    headshots: 0.00%
+    mapa_Abyss: 0.00%
+    mapa_Ascent: 0.00%
+    mapa_Bind: 0.00%
+    mapa_Breeze: 0.00%
+    mapa_Corrode: 0.00%
+    mapa_Fracture: 0.00%
+    mapa_Icebox: 0.00%
+    mapa_Split: 0.00%
+    mapa_Sunset: 0.00%
+    mapa_Summit: 0.00%
+    subrango: 0.00%
+    fb: 0.00%
+    fd: 0.00%
+    es_main: 0.00%
