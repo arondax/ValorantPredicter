@@ -74,6 +74,7 @@ class MetricasModelo(BaseModel):
     metricas: List[MetricasObjetivo]
     cv_r2_mean: Optional[float] = None
     cv_r2_std: Optional[float] = None
+    fecha_modelo: str | None = None
  
  
 class FeatureImportance(BaseModel):
